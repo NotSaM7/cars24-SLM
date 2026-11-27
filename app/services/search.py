@@ -103,7 +103,10 @@ def search_vehicles(
     if not os.path.exists(database_file):
         raise FileNotFoundError(f"Inventory database not found at {database_file}")
 
-    conn = sqlite3.connect(database_file)
+    try:
+        conn = sqlite3.connect(f"file:{database_file}?mode=ro", uri=True)
+    except sqlite3.OperationalError:
+        conn = sqlite3.connect(database_file)
     conn.row_factory = sqlite3.Row
     cursor = conn.cursor()
 

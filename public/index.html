@@ -372,7 +372,10 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ query: state.query || 'All cars', force_mock: !state.query })
         });
-        if (!resp.ok) throw new Error('API error');
+        if (!resp.ok) {
+          const errText = await resp.text();
+          throw new Error(`HTTP ${resp.status}: ${errText.slice(0, 180)}`);
+        }
         const data = await resp.json();
         state.cars = data.cars || [];
         state.intent = data.intent || {};
@@ -384,7 +387,7 @@
         }
       } catch (err) {
         document.getElementById('gridContainer').innerHTML =
-          '<div class="empty"><h3>Could not load inventory</h3><p>Please try again in a moment.</p></div>';
+          `<div class="empty"><h3>Could not load inventory</h3><p>${esc(err.message)}</p></div>`;
         document.getElementById('resultsCount').textContent = '0 cars';
       }
     }
