@@ -19,3 +19,5 @@ htmlcov/
 
 # Scratch scripts
 scratch/
+
+.vercel/
