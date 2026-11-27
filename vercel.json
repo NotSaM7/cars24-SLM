@@ -1,14 +1,11 @@
 {
-  "version": 2,
+  "framework": "fastapi",
   "functions": {
-    "api/index.py": {
-      "includeFiles": "data/**"
+    "app/main.py": {
+      "includeFiles": "data/inventory.db"
     }
   },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index.py?__path=/api/$1" },
-    { "source": "/docs", "destination": "/api/index.py?__path=/docs" },
-    { "source": "/redoc", "destination": "/api/index.py?__path=/redoc" },
-    { "source": "/openapi.json", "destination": "/api/index.py?__path=/openapi.json" }
+    { "source": "/", "destination": "/index.html" }
   ]
 }
