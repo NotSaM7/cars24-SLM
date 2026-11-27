@@ -1,0 +1,14 @@
+.env
+.env.*
+.git
+.pytest_cache
+.coverage
+__pycache__/
+*.pyc
+frontend/
+tests/
+scratch/
+data/real_cars24_listings.csv
+data/real_cars24_listings.json
+data/scrape_cars24.py
+data/seed_inventory.py
