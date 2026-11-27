@@ -208,11 +208,15 @@ def listing_markup(car, show_remaining=False):
 @st.dialog("Car details", width="large")
 def show_details(car):
     st.subheader(car["title"])
-    st.caption(f'{car["city"]} · {car["reg_year"]} · {car["rto_code"]} · {car["km_driven"]:,} km')
+    st.caption(
+        f'{car["city"]} · {car["reg_year"]} · {car["rto_code"]} · '
+        f'{car["km_driven"]:,} km · ID: {car["car_id"]}'
+    )
     st.markdown(listing_photo(car), unsafe_allow_html=True)
-    st.markdown(f'**{price_label(car["price_inr"])}** · {car["fuel_type"]} · {car["transmission"]}')
-    if url := safe_url(car.get("cars24_url")):
-        st.link_button("Open CARS24 listing ↗", url, type="primary", width="stretch")
+    st.markdown(
+        f'**{price_label(car["price_inr"])}** · {car["fuel_type"]} · '
+        f'{car["transmission"]} · {car["body_type"]}'
+    )
     if badge := car.get("badge"):
         st.caption(f"Registration estimate · {badge}")
     if warning := car.get("regulatory_warning"):
@@ -220,8 +224,15 @@ def show_details(car):
     if resale := car.get("resale_forecast"):
         st.markdown(
             f'**Estimated resale** · {price_label(resale["estimated_resale_inr"])} '
-            f'after {resale["holding_period_years"]} year(s)'
+            f'({resale["retained_value_pct"]}% retained) after {resale["holding_period_years"]} year(s) '
+            f'· ~₹{resale["monthly_depreciation_inr"]:,}/mo depreciation'
         )
+        if liq := resale.get("liquidity_label"):
+            st.caption(liq)
+    if reasons := car.get("match_reasons"):
+        with st.expander("Why this car fits", expanded=True):
+            for reason in reasons:
+                st.write("•", reason)
     if features := car.get("features"):
         st.markdown("**Listed features**")
         st.write(", ".join(feature.replace("_", " ").capitalize() for feature in features))
@@ -230,6 +241,21 @@ def show_details(car):
             st.write(inspection["overall_rating"])
             for item in inspection.get("highlights", []) + inspection.get("maintenance_flags", []):
                 st.write("•", item)
+    with st.expander("Book test drive / request callback"):
+        with st.form(f'inquiry_{car["car_id"]}', clear_on_submit=True):
+            buyer_name = st.text_input("Your name", placeholder="e.g. Rahul Sharma")
+            buyer_phone = st.text_input("Phone number", placeholder="e.g. +91 98XXXXXX10")
+            if st.form_submit_button("Request callback", type="primary", width="stretch"):
+                if buyer_name.strip() and buyer_phone.strip():
+                    STATE.setdefault("inquiries", []).append({
+                        "car_id": car["car_id"],
+                        "title": car["title"],
+                        "name": buyer_name.strip(),
+                        "phone": buyer_phone.strip(),
+                    })
+                    st.success("Callback requested! Our team will reach out shortly.")
+                else:
+                    st.error("Please enter both your name and phone number.")
 
 
 for key, value in {
