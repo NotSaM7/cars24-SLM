@@ -1,0 +1,21 @@
+# Environment variables & API keys
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases & logs
+*.log
+
+# Scratch scripts
+scratch/
