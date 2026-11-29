@@ -66,19 +66,19 @@ FEATURE_PATTERNS = {
         r"\bsmartkey\b"
     ],
     "rear_camera": [
-        r"\b(?:rear|reverse|reversing|parking|back|360)\s*camera\b",
+        r"\b(?:rear|reverse|reversing|parking|back)\s*camera\b",
         r"\brearcam\b"
     ],
+    "surround_view_camera": [r"\b360(?:\s*-?\s*degree|\s*°)?\s*camera\b", r"\bsurround[ -]view\s*camera\b"],
     "parking_sensors": [
         r"\b(?:parking|reverse)\s*sensors?\b"
     ],
     "touchscreen": [
-        r"\btouch\s*screen\b",
-        r"\btouchscreen\b",
-        r"\binfotainment\b",
-        r"\bapple\s*carplay\b",
-        r"\bandroid\s*auto\b"
+        r"\btouch\s*screen(?:\s+infotainment)?\b"
     ],
+    "infotainment_display": [r"(?<!touchscreen )(?<!touch screen )\binfotainment(?:\s+(?:display|screen|system))?\b"],
+    "apple_carplay": [r"\b(?:apple\s*)?carplay\b"],
+    "android_auto": [r"\bandroid\s*auto\b"],
     "rear_ac": [
         r"\brear\s*ac\b",
         r"\brear\s*ac\s*vents?\b",
@@ -574,6 +574,7 @@ def _rule_based_extract(
     # 8. Prioritized Features extraction
     features_found = []
     excluded_features = []
+    feature_only_query = False
     for feature_key, patterns in FEATURE_PATTERNS.items():
         for pat in patterns:
             if match := re.search(pat, text):
@@ -581,10 +582,11 @@ def _rule_based_extract(
                     excluded_features.append(feature_key)
                 else:
                     features_found.append(feature_key)
+                    feature_only_query |= match.span() == (0, len(text))
                 break
     data["prioritized_features"] = features_found
     data["excluded_features"] = excluded_features
-    if features_found and re.search(r"\b(?:with|must have|needs?)\b", text) and not re.search(
+    if features_found and (feature_only_query or re.search(r"\b(?:with|must have|needs?)\b", text)) and not re.search(
         r"\b(?:prioriti[sz]\w*|prefer\w*|nice to have)\b", text
     ):
         data["required_features"] = features_found

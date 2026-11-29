@@ -25,6 +25,11 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 from bs4 import BeautifulSoup
 
+if __package__:
+    from .listing_features import extract_listing_features
+else:
+    from listing_features import extract_listing_features
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
@@ -93,19 +98,6 @@ CATEGORIES = [
 # Liquidity tier mapping based on Indian used-car market velocity
 HIGH_LIQUIDITY_BRANDS = {"maruti suzuki", "maruti", "hyundai", "honda"}
 MODERATE_LIQUIDITY_BRANDS = {"tata", "mahindra", "kia", "toyota"}
-
-FEATURE_KEYWORDS = {
-    "push_button_start": ["push start", "push-button", "button start", "smart key", "keyless"],
-    "smart_key": ["smart key", "keyless entry"],
-    "rear_camera": ["rear camera", "reverse camera", "reversing camera", "parking camera", "360 camera"],
-    "parking_sensors": ["parking sensor", "reverse sensor"],
-    "touchscreen": ["touchscreen", "touch screen", "infotainment", "carplay", "android auto"],
-    "rear_ac": ["rear ac", "back ac"],
-    "cruise_control": ["cruise control", "cruise"],
-    "paddle_shifters": ["paddle shifter", "paddle shift"],
-    "air_purifier": ["air purifier", "aqi"],
-    "steering_mounted_controls": ["steering mounted", "steering control", "steering audio"]
-}
 
 CITY_RTO_DEFAULTS = {
     "delhi": "DL-3C",
@@ -266,12 +258,8 @@ def extract_car_details(car_stub: Dict[str, str]) -> Optional[Dict[str, Any]]:
     else:
         liquidity_tier = "Niche"
 
-    # 4. Features detection from title and complete page content
-    detected_features = []
-    scan_text = f"{title} {url} {html}".lower()
-    for feat_key, keywords in FEATURE_KEYWORDS.items():
-        if any(kw in scan_text for kw in keywords):
-            detected_features.append(feat_key)
+    # 4. Equipment explicitly enabled in the individual listing's specifications.
+    detected_features = extract_listing_features(html) or []
 
     # 5. 140-point inspection synthesis grounded on vehicle condition
     if km_driven < 45000:

@@ -19,7 +19,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10288979144",
@@ -41,7 +41,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11122391177",
@@ -63,7 +63,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10267470124",
@@ -85,7 +85,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"infotainment_display\", \"parking_sensors\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10328978154",
@@ -107,7 +107,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"rear_ac\", \"rear_camera\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10302474156",
@@ -129,7 +129,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10333378144",
@@ -151,7 +151,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10306176103",
@@ -173,7 +173,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10772279180",
@@ -195,7 +195,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10787298102",
@@ -217,7 +217,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10766391133",
@@ -239,7 +239,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10039172159",
@@ -261,7 +261,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"parking_sensors\"]"
   },
   {
     "car_id": "C24-13202479125",
@@ -283,7 +283,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-13231070103",
@@ -305,7 +305,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13216671184",
@@ -327,7 +327,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\"]"
   },
   {
     "car_id": "C24-13258974169",
@@ -349,7 +349,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-13421894115",
@@ -371,7 +371,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11232979109",
@@ -393,7 +393,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\"]"
   },
   {
     "car_id": "C24-13386161730",
@@ -415,7 +415,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10070974108",
@@ -437,7 +437,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10025977142",
@@ -459,7 +459,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10025770153",
@@ -481,7 +481,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-13306792120",
@@ -503,7 +503,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10063473199",
@@ -525,7 +525,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\", \"surround_view_camera\"]"
   },
   {
     "car_id": "C24-10021077115",
@@ -547,7 +547,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13204091122",
@@ -569,7 +569,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10061691107",
@@ -591,7 +591,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10003275109",
@@ -613,7 +613,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10082474138",
@@ -635,7 +635,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10736994163",
@@ -657,7 +657,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10039478182",
@@ -679,7 +679,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10024277122",
@@ -701,7 +701,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-13838774194",
@@ -723,7 +723,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10343076113",
@@ -745,7 +745,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10157879122",
@@ -767,7 +767,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10370375151",
@@ -789,7 +789,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10041978133",
@@ -811,7 +811,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10022777132",
@@ -833,7 +833,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\"]"
   },
   {
     "car_id": "C24-10089678139",
@@ -855,7 +855,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11234100753",
@@ -877,7 +877,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10026270122",
@@ -899,7 +899,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10799395161",
@@ -921,7 +921,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"rear_ac\", \"rear_camera\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10036573105",
@@ -943,7 +943,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10796878123",
@@ -965,7 +965,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10086697190",
@@ -987,7 +987,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10053576110",
@@ -1009,7 +1009,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10172371194",
@@ -1031,7 +1031,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10183376102",
@@ -1053,7 +1053,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10031071132",
@@ -1075,7 +1075,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10042972157",
@@ -1097,7 +1097,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10049277131",
@@ -1119,7 +1119,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\"]"
   },
   {
     "car_id": "C24-10167196109",
@@ -1141,7 +1141,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\"]"
   },
   {
     "car_id": "C24-10122297131",
@@ -1163,7 +1163,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10046079122",
@@ -1185,7 +1185,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10026171121",
@@ -1207,7 +1207,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"parking_sensors\", \"rear_ac\"]"
   },
   {
     "car_id": "C24-10040474194",
@@ -1229,7 +1229,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\"]"
   },
   {
     "car_id": "C24-44568679118",
@@ -1251,7 +1251,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11047177137",
@@ -1273,7 +1273,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"android_auto\", \"apple_carplay\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10062765781",
@@ -1295,7 +1295,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10002871171",
@@ -1317,7 +1317,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"rear_camera\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10035871173",
@@ -1339,7 +1339,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10059777150",
@@ -1361,7 +1361,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10016778100",
@@ -1383,7 +1383,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10046178123",
@@ -1405,7 +1405,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10005397134",
@@ -1427,7 +1427,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10005778109",
@@ -1449,7 +1449,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10090874124",
@@ -1471,7 +1471,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10150374107",
@@ -1493,7 +1493,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10039912194",
@@ -1515,7 +1515,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10072872174",
@@ -1537,7 +1537,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"parking_sensors\"]"
   },
   {
     "car_id": "C24-10003679102",
@@ -1559,7 +1559,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\"]"
   },
   {
     "car_id": "C24-10015477153",
@@ -1581,7 +1581,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10245979140",
@@ -1603,7 +1603,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"ambient_lighting\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10004890129",
@@ -1625,7 +1625,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[\"parking_sensors\"]"
   },
   {
     "car_id": "C24-10031076152",
@@ -1647,7 +1647,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10085573118",
@@ -1669,7 +1669,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10165678168",
@@ -1691,7 +1691,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10143276145",
@@ -1713,7 +1713,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11068090142",
@@ -1735,7 +1735,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10136772122",
@@ -1757,7 +1757,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10072475141",
@@ -1779,7 +1779,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\"]"
   },
   {
     "car_id": "C24-10079095144",
@@ -1801,7 +1801,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10022976128",
@@ -1823,7 +1823,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10004099183",
@@ -1845,7 +1845,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"paddle_shifters\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10584478143",
@@ -1867,7 +1867,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10514178131",
@@ -1889,7 +1889,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10084376161",
@@ -1911,7 +1911,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10012378143",
@@ -1933,7 +1933,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10052470104",
@@ -1955,7 +1955,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10080671168",
@@ -1977,7 +1977,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[\"rear_ac\"]"
   },
   {
     "car_id": "C24-10060879106",
@@ -1999,7 +1999,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"parking_sensors\"]"
   },
   {
     "car_id": "C24-10072979189",
@@ -2021,7 +2021,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10045879138",
@@ -2043,7 +2043,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"push_button_start\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11612374198",
@@ -2065,7 +2065,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10017275164",
@@ -2087,7 +2087,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10008677188",
@@ -2109,7 +2109,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"parking_sensors\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10011073143",
@@ -2131,7 +2131,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-19758597101",
@@ -2153,7 +2153,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10506773165",
@@ -2175,7 +2175,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11483873144",
@@ -2197,7 +2197,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10015779101",
@@ -2219,7 +2219,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10021371170",
@@ -2241,7 +2241,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11057171162",
@@ -2263,7 +2263,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10020074145",
@@ -2285,7 +2285,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11286678141",
@@ -2307,7 +2307,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10047170149",
@@ -2329,7 +2329,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10008896100",
@@ -2351,7 +2351,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10074978105",
@@ -2373,7 +2373,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10095375173",
@@ -2395,7 +2395,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10111992134",
@@ -2417,7 +2417,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10079077124",
@@ -2439,7 +2439,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10011978123",
@@ -2461,7 +2461,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10003192180",
@@ -2483,7 +2483,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10055470124",
@@ -2505,7 +2505,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10003871144",
@@ -2527,7 +2527,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11220878123",
@@ -2549,7 +2549,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13697872149",
@@ -2571,7 +2571,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10050373125",
@@ -2593,7 +2593,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11009371169",
@@ -2615,7 +2615,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10018975142",
@@ -2637,7 +2637,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10056975122",
@@ -2659,7 +2659,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10057872136",
@@ -2681,7 +2681,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-32894772199",
@@ -2703,7 +2703,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-19161672123",
@@ -2725,7 +2725,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10580774106",
@@ -2747,7 +2747,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15386173173",
@@ -2769,7 +2769,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-12078279158",
@@ -2791,7 +2791,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13822873182",
@@ -2813,7 +2813,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10040494106",
@@ -2835,7 +2835,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15142770174",
@@ -2857,7 +2857,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10556879100",
@@ -2879,7 +2879,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-20005991162",
@@ -2901,7 +2901,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10554274188",
@@ -2923,7 +2923,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13809477128",
@@ -2945,7 +2945,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13811290178",
@@ -2967,7 +2967,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15159476161",
@@ -2989,7 +2989,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15146578170",
@@ -3011,7 +3011,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13820898151",
@@ -3033,7 +3033,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15151696126",
@@ -3055,7 +3055,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-25251978150",
@@ -3077,7 +3077,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10585476146",
@@ -3099,7 +3099,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10053778133",
@@ -3121,7 +3121,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10522472188",
@@ -3143,7 +3143,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10500579140",
@@ -3165,7 +3165,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10040777120",
@@ -3187,7 +3187,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10592874153",
@@ -3209,7 +3209,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11292698181",
@@ -3231,7 +3231,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15164379118",
@@ -3253,7 +3253,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13801394142",
@@ -3275,7 +3275,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13897779120",
@@ -3297,7 +3297,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10010071128",
@@ -3319,7 +3319,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15505597170",
@@ -3341,7 +3341,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10530076101",
@@ -3363,7 +3363,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10037178104",
@@ -3385,7 +3385,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13314767731",
@@ -3407,7 +3407,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11236371131",
@@ -3429,7 +3429,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10074873135",
@@ -3451,7 +3451,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15135577197",
@@ -3473,7 +3473,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13844198119",
@@ -3495,7 +3495,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-19743191124",
@@ -3517,7 +3517,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10055174156",
@@ -3539,7 +3539,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10070479137",
@@ -3561,7 +3561,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13284079117",
@@ -3583,7 +3583,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10559494124",
@@ -3605,7 +3605,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10035175173",
@@ -3627,7 +3627,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11220293156",
@@ -3649,7 +3649,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10016193127",
@@ -3671,7 +3671,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15154473104",
@@ -3693,7 +3693,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10587673126",
@@ -3715,7 +3715,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10531975146",
@@ -3737,7 +3737,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11290976162",
@@ -3759,7 +3759,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10592079145",
@@ -3781,7 +3781,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10020963727",
@@ -3803,7 +3803,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10097295102",
@@ -3825,7 +3825,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10520471139",
@@ -3847,7 +3847,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15168177187",
@@ -3869,7 +3869,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10043096158",
@@ -3891,7 +3891,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10096878199",
@@ -3913,7 +3913,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11225670147",
@@ -3935,7 +3935,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10542278126",
@@ -3957,7 +3957,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10595572105",
@@ -3979,7 +3979,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10055972129",
@@ -4001,7 +4001,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10070871187",
@@ -4023,7 +4023,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10005579150",
@@ -4045,7 +4045,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11269971145",
@@ -4067,7 +4067,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10070771178",
@@ -4089,7 +4089,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10003476167",
@@ -4111,7 +4111,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11261078143",
@@ -4133,7 +4133,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10064673162",
@@ -4155,7 +4155,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10055797157",
@@ -4177,7 +4177,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11294678157",
@@ -4199,7 +4199,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11268893116",
@@ -4221,7 +4221,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10019195177",
@@ -4243,7 +4243,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10147579179",
@@ -4265,7 +4265,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11032472197",
@@ -4287,7 +4287,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11555472121",
@@ -4309,7 +4309,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11201373163",
@@ -4331,7 +4331,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10019172110",
@@ -4353,7 +4353,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10562972129",
@@ -4375,7 +4375,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10084277147",
@@ -4397,7 +4397,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13852890130",
@@ -4419,7 +4419,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10095578143",
@@ -4441,7 +4441,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10107573153",
@@ -4463,7 +4463,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10129077100",
@@ -4485,7 +4485,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10064572122",
@@ -4507,7 +4507,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10555160729",
@@ -4529,7 +4529,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10021264762",
@@ -4551,7 +4551,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10175477117",
@@ -4573,7 +4573,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13886472198",
@@ -4595,7 +4595,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15188273167",
@@ -4617,7 +4617,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13809962749",
@@ -4639,7 +4639,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15197371189",
@@ -4661,7 +4661,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15184172108",
@@ -4683,7 +4683,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10009573162",
@@ -4705,7 +4705,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10523677166",
@@ -4727,7 +4727,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15129179139",
@@ -4749,7 +4749,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11248071124",
@@ -4771,7 +4771,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10021270144",
@@ -4793,7 +4793,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-12830895164",
@@ -4815,7 +4815,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11254579109",
@@ -4837,7 +4837,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10030473192",
@@ -4859,7 +4859,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11266778161",
@@ -4881,7 +4881,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10060376122",
@@ -4903,7 +4903,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11095978117",
@@ -4925,7 +4925,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10529970140",
@@ -4947,7 +4947,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10526095101",
@@ -4969,7 +4969,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10102671199",
@@ -4991,7 +4991,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10006679139",
@@ -5013,7 +5013,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10599077111",
@@ -5035,7 +5035,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10552498184",
@@ -5057,7 +5057,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11259870197",
@@ -5079,7 +5079,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10561595199",
@@ -5101,7 +5101,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10596274179",
@@ -5123,7 +5123,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-31539574191",
@@ -5145,7 +5145,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10059677175",
@@ -5167,7 +5167,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11092873106",
@@ -5189,7 +5189,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16320576153",
@@ -5211,7 +5211,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10051174103",
@@ -5233,7 +5233,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13380376119",
@@ -5255,7 +5255,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10076479120",
@@ -5277,7 +5277,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13316873182",
@@ -5299,7 +5299,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-23390476194",
@@ -5321,7 +5321,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13477179195",
@@ -5343,7 +5343,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10031671189",
@@ -5365,7 +5365,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13362096149",
@@ -5387,7 +5387,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-29640169791",
@@ -5409,7 +5409,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10063096141",
@@ -5431,7 +5431,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-12090471127",
@@ -5453,7 +5453,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10797892135",
@@ -5475,7 +5475,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-12291371120",
@@ -5497,7 +5497,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13369297132",
@@ -5519,7 +5519,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-14780973156",
@@ -5541,7 +5541,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10007299187",
@@ -5563,7 +5563,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10377094168",
@@ -5585,7 +5585,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10136375117",
@@ -5607,7 +5607,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-12040978154",
@@ -5629,7 +5629,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10072778189",
@@ -5651,7 +5651,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10188275114",
@@ -5673,7 +5673,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10091393130",
@@ -5695,7 +5695,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-32894870179",
@@ -5717,7 +5717,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13387976186",
@@ -5739,7 +5739,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16399494115",
@@ -5761,7 +5761,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11598106715",
@@ -5783,7 +5783,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16348292161",
@@ -5805,7 +5805,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16320561730",
@@ -5827,7 +5827,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10218878137",
@@ -5849,7 +5849,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-46390475123",
@@ -5871,7 +5871,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10082173196",
@@ -5893,7 +5893,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-29834393108",
@@ -5915,7 +5915,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"parking_sensors\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10164078177",
@@ -5937,7 +5937,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"rear_camera\", \"touchscreen\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10018978151",
@@ -5959,7 +5959,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13861674176",
@@ -5981,7 +5981,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11084777141",
@@ -6003,7 +6003,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10018640743",
@@ -6025,7 +6025,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10098174149",
@@ -6047,7 +6047,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10051696136",
@@ -6069,7 +6069,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11021094189",
@@ -6091,7 +6091,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10155871134",
@@ -6113,7 +6113,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11054490187",
@@ -6135,7 +6135,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10134074182",
@@ -6157,7 +6157,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10159871168",
@@ -6179,7 +6179,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16368891139",
@@ -6201,7 +6201,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13346364762",
@@ -6223,7 +6223,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10572799106",
@@ -6245,7 +6245,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-46249492145",
@@ -6267,7 +6267,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-44501490156",
@@ -6289,7 +6289,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13380674143",
@@ -6311,7 +6311,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15595104763",
@@ -6333,7 +6333,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16316174180",
@@ -6355,7 +6355,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11432997104",
@@ -6377,7 +6377,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10054893184",
@@ -6399,7 +6399,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10051395100",
@@ -6421,7 +6421,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10796297161",
@@ -6443,7 +6443,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10078877128",
@@ -6465,7 +6465,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10103396138",
@@ -6487,7 +6487,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11053170120",
@@ -6509,7 +6509,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10138376150",
@@ -6531,7 +6531,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10652398101",
@@ -6553,7 +6553,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10123374122",
@@ -6575,7 +6575,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10035199128",
@@ -6597,7 +6597,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16383573197",
@@ -6619,7 +6619,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16334378146",
@@ -6641,7 +6641,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10148590127",
@@ -6663,7 +6663,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10010472109",
@@ -6685,7 +6685,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11603899142",
@@ -6707,7 +6707,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10079871124",
@@ -6729,7 +6729,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11561597110",
@@ -6751,7 +6751,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10590274137",
@@ -6773,7 +6773,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16390778148",
@@ -6795,7 +6795,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10022773197",
@@ -6817,7 +6817,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-41359574139",
@@ -6839,7 +6839,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11050776143",
@@ -6861,7 +6861,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13841375191",
@@ -6883,7 +6883,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10123276138",
@@ -6905,7 +6905,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10056878191",
@@ -6927,7 +6927,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10765994144",
@@ -6949,7 +6949,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16332294167",
@@ -6971,7 +6971,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10718876129",
@@ -6993,7 +6993,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11659291148",
@@ -7015,7 +7015,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-14739072122",
@@ -7037,7 +7037,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16357475126",
@@ -7059,7 +7059,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-14742998108",
@@ -7081,7 +7081,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10138477102",
@@ -7103,7 +7103,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-24996907761",
@@ -7125,7 +7125,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10161273133",
@@ -7147,7 +7147,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10055775103",
@@ -7169,7 +7169,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16331570132",
@@ -7191,7 +7191,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13848778115",
@@ -7213,7 +7213,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10187772137",
@@ -7235,7 +7235,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10159573125",
@@ -7257,7 +7257,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-12025074131",
@@ -7279,7 +7279,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-14733775142",
@@ -7301,7 +7301,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-29626770105",
@@ -7323,7 +7323,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-29600974164",
@@ -7345,7 +7345,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10196174160",
@@ -7367,7 +7367,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10041871108",
@@ -7389,7 +7389,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11050576137",
@@ -7411,7 +7411,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-18563770193",
@@ -7433,7 +7433,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15564994150",
@@ -7455,7 +7455,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13844495189",
@@ -7477,7 +7477,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15164878157",
@@ -7499,7 +7499,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10000796157",
@@ -7521,7 +7521,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"touchscreen\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-32888796162",
@@ -7543,7 +7543,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13882590123",
@@ -7565,7 +7565,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13226665760",
@@ -7587,7 +7587,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-41124570158",
@@ -7609,7 +7609,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13450494168",
@@ -7631,7 +7631,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13830772134",
@@ -7653,7 +7653,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10087590188",
@@ -7675,7 +7675,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15151874104",
@@ -7697,7 +7697,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-25253395108",
@@ -7719,7 +7719,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11274879180",
@@ -7741,7 +7741,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15156597142",
@@ -7763,7 +7763,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13558195133",
@@ -7785,7 +7785,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13872379121",
@@ -7807,7 +7807,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13813878130",
@@ -7829,7 +7829,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15570372127",
@@ -7851,7 +7851,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13837197149",
@@ -7873,7 +7873,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15113776130",
@@ -7895,7 +7895,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13838978185",
@@ -7917,7 +7917,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"rear_camera\", \"touchscreen\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10029573149",
@@ -7939,7 +7939,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15164699122",
@@ -7961,7 +7961,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15171690165",
@@ -7983,7 +7983,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11230578162",
@@ -8005,7 +8005,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11216862732",
@@ -8027,7 +8027,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11245772141",
@@ -8049,7 +8049,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10034699156",
@@ -8071,7 +8071,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10041695104",
@@ -8093,7 +8093,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10074794168",
@@ -8115,7 +8115,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10522975172",
@@ -8137,7 +8137,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-15181696161",
@@ -8159,7 +8159,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11299778141",
@@ -8181,7 +8181,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11225271128",
@@ -8203,7 +8203,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11299273146",
@@ -8225,7 +8225,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11230571135",
@@ -8247,7 +8247,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11065074124",
@@ -8269,7 +8269,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10026890141",
@@ -8291,7 +8291,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11249575142",
@@ -8313,7 +8313,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11258077108",
@@ -8335,7 +8335,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11247463701",
@@ -8357,7 +8357,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11225872129",
@@ -8379,7 +8379,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10089576109",
@@ -8401,7 +8401,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10026595148",
@@ -8423,7 +8423,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10016273198",
@@ -8445,7 +8445,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11269474147",
@@ -8467,7 +8467,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10061177179",
@@ -8489,7 +8489,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10095971120",
@@ -8511,7 +8511,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11252578127",
@@ -8533,7 +8533,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11229777148",
@@ -8555,7 +8555,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11239178123",
@@ -8577,7 +8577,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11231470136",
@@ -8599,7 +8599,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11250475151",
@@ -8621,7 +8621,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11282177129",
@@ -8643,7 +8643,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11211375145",
@@ -8665,7 +8665,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10012770138",
@@ -8687,7 +8687,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11260673124",
@@ -8709,7 +8709,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11227371127",
@@ -8731,7 +8731,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11252470135",
@@ -8753,7 +8753,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11201470127",
@@ -8775,7 +8775,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10593491160",
@@ -8797,7 +8797,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11218793126",
@@ -8819,7 +8819,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10068978103",
@@ -8841,7 +8841,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11019477156",
@@ -8863,7 +8863,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10017492120",
@@ -8885,7 +8885,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11286874160",
@@ -8907,7 +8907,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10588778125",
@@ -8929,7 +8929,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10049872146",
@@ -8951,7 +8951,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10017893149",
@@ -8973,7 +8973,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11248476175",
@@ -8995,7 +8995,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10080090147",
@@ -9017,7 +9017,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10065869760",
@@ -9039,7 +9039,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10044175176",
@@ -9061,7 +9061,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13858074121",
@@ -9083,7 +9083,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10517173138",
@@ -9105,7 +9105,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11227373106",
@@ -9127,7 +9127,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10578877141",
@@ -9149,7 +9149,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10027273154",
@@ -9171,7 +9171,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10097978138",
@@ -9193,7 +9193,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10096571127",
@@ -9215,7 +9215,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10047570147",
@@ -9237,7 +9237,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10512979146",
@@ -9259,7 +9259,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11269978150",
@@ -9281,7 +9281,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10536579154",
@@ -9303,7 +9303,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10564974184",
@@ -9325,7 +9325,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10536095159",
@@ -9347,7 +9347,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10071870146",
@@ -9369,7 +9369,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10082374142",
@@ -9391,7 +9391,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10022478102",
@@ -9413,7 +9413,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16324478193",
@@ -9435,7 +9435,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11246877178",
@@ -9457,7 +9457,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13862678111",
@@ -9479,7 +9479,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10561870163",
@@ -9501,7 +9501,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13393473113",
@@ -9523,7 +9523,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16343695199",
@@ -9545,7 +9545,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13390565784",
@@ -9567,7 +9567,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-29826776123",
@@ -9589,7 +9589,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10008378155",
@@ -9611,7 +9611,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10028372146",
@@ -9633,7 +9633,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10096576127",
@@ -9655,7 +9655,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-16345275136",
@@ -9677,7 +9677,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13312474151",
@@ -9699,7 +9699,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10193874150",
@@ -9721,7 +9721,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11074771130",
@@ -9743,7 +9743,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10104679157",
@@ -9765,7 +9765,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-46231275189",
@@ -9787,7 +9787,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11017297143",
@@ -9809,7 +9809,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10797264706",
@@ -9831,7 +9831,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13304992135",
@@ -9853,7 +9853,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11065472106",
@@ -9875,7 +9875,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10121073105",
@@ -9897,7 +9897,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-13382879154",
@@ -9919,7 +9919,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10032472106",
@@ -9941,7 +9941,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10136877121",
@@ -9963,7 +9963,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10146979124",
@@ -9985,7 +9985,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10165675108",
@@ -10007,7 +10007,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-46247178161",
@@ -10029,7 +10029,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-29586294175",
@@ -10051,7 +10051,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10081898109",
@@ -10073,7 +10073,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10115018192",
@@ -10095,7 +10095,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11081495105",
@@ -10117,7 +10117,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10077274163",
@@ -10139,7 +10139,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10168974149",
@@ -10161,7 +10161,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11056373129",
@@ -10183,7 +10183,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11001678125",
@@ -10205,7 +10205,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11033274123",
@@ -10227,7 +10227,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10044706713",
@@ -10249,7 +10249,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11006674127",
@@ -10271,7 +10271,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11030675136",
@@ -10293,7 +10293,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11095276136",
@@ -10315,7 +10315,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11062473133",
@@ -10337,7 +10337,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10115617196",
@@ -10359,7 +10359,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11018278181",
@@ -10381,7 +10381,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10111178186",
@@ -10403,7 +10403,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11067273130",
@@ -10425,7 +10425,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11040874144",
@@ -10447,7 +10447,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11001471127",
@@ -10469,7 +10469,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11001876176",
@@ -10491,7 +10491,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10120979154",
@@ -10513,7 +10513,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11070072168",
@@ -10535,7 +10535,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10080076103",
@@ -10557,7 +10557,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10088071187",
@@ -10579,7 +10579,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10112273146",
@@ -10601,7 +10601,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11019879169",
@@ -10623,7 +10623,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10104178163",
@@ -10645,7 +10645,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11042172141",
@@ -10667,7 +10667,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11067073130",
@@ -10689,7 +10689,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10155875169",
@@ -10711,7 +10711,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11015974126",
@@ -10733,7 +10733,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11003577129",
@@ -10755,7 +10755,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10141371127",
@@ -10777,7 +10777,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10185070176",
@@ -10799,7 +10799,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11014177131",
@@ -10821,7 +10821,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11094277121",
@@ -10843,7 +10843,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10194377155",
@@ -10865,7 +10865,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11099478111",
@@ -10887,7 +10887,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10154371134",
@@ -10909,7 +10909,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10032175155",
@@ -10931,7 +10931,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10115776159",
@@ -10953,7 +10953,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10110274128",
@@ -10975,7 +10975,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11058479108",
@@ -10997,7 +10997,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11016676103",
@@ -11019,7 +11019,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10503978132",
@@ -11041,7 +11041,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10193973162",
@@ -11063,7 +11063,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10158673169",
@@ -11085,7 +11085,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"rear_camera\", \"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11041675124",
@@ -11107,7 +11107,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10174976121",
@@ -11129,7 +11129,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10044672108",
@@ -11151,7 +11151,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10078079183",
@@ -11173,7 +11173,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10009598131",
@@ -11195,7 +11195,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11073677130",
@@ -11217,7 +11217,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11011571121",
@@ -11239,7 +11239,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11214173105",
@@ -11261,7 +11261,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11090475165",
@@ -11283,7 +11283,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"push_button_start\", \"rear_camera\", \"touchscreen\", \"cruise_control\", \"air_purifier\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10133373104",
@@ -11305,7 +11305,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"touchscreen\", \"rear_ac\", \"cruise_control\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-10120179142",
@@ -11327,7 +11327,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"rear_camera\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   },
   {
     "car_id": "C24-11007460760",
@@ -11349,6 +11349,6 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"touchscreen\", \"rear_ac\", \"cruise_control\", \"paddle_shifters\", \"air_purifier\", \"steering_mounted_controls\"]"
+    "features": "[]"
   }
 ]
