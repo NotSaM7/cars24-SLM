@@ -123,6 +123,7 @@ Analyze the buyer's natural language request and extract a valid JSON object mat
 }
 
 Guidelines:
+- Include a "spelling_corrections" object mapping misspelled individual words in the request to their intended automotive or city terms. Use context to resolve spelling and infer the buyer's purpose. Leave ambiguous words unchanged.
 - If a specific model is requested (e.g., "swift", "thar", "creta", "baleno", "city", "nexon"), extract "preferred_model" and its brand as "preferred_make".
 - If a holding period range is given (e.g., "1-2 years"), return the upper bound (2) to ensure regulatory compliance throughout ownership.
 - Purpose mappings:
@@ -672,6 +673,34 @@ def _rule_based_extract(
     return data
 
 
+COMMON_TYPOS = {
+    "automtic": "automatic", "automic": "automatic", "automaitc": "automatic",
+    "autometic": "automatic", "mannual": "manual", "deisel": "diesel",
+    "petorl": "petrol", "crusie": "cruise", "camrea": "camera",
+    "touchscreeen": "touchscreen", "delih": "delhi", "swfit": "swift",
+}
+
+
+def _correct_spelling(query, catalog, suggestions=None):
+    from difflib import SequenceMatcher
+
+    corrections = COMMON_TYPOS.copy()
+    if isinstance(suggestions, dict) and suggestions:
+        names = [*POPULAR_MAKES, *POPULAR_MODELS, *ALL_KNOWN_CITIES, *FEATURE_PATTERNS]
+        names.extend(value for row in catalog for value in row if value)
+        terms = set(normalize(" ".join(names)).split())
+        terms.update("automatic manual petrol diesel electric hatchback sedan lakh lakhs".split())
+        for word, replacement in suggestions.items():
+            if not isinstance(replacement, str):
+                continue
+            word, replacement = word.lower(), replacement.lower()
+            if (len(word) >= 4 and word not in terms and replacement in terms
+                    and word[:1] == replacement[:1]
+                    and SequenceMatcher(None, word, replacement).ratio() >= 0.75):
+                corrections.setdefault(word, replacement)
+    return re.sub(r"\b[a-zA-Z]+\b", lambda m: corrections.get(m[0].lower(), m[0]), query)
+
+
 def extract_intent(
     query: str,
     force_mock: bool = False,
@@ -687,17 +716,20 @@ def extract_intent(
     - If API key is absent, force_mock=True, or API request fails: falls back to rule-based parser.
     """
     clean_query = query.strip()
-    rule_data = _rule_based_extract(clean_query, catalog)
+    corrected_query = _correct_spelling(clean_query, catalog)
+    rule_data = _rule_based_extract(corrected_query, catalog)
     api_key = groq_api_key or os.getenv("GROQ_API_KEY")
     selected_model = model or os.getenv("GROQ_MODEL", DEFAULT_GROQ_MODEL)
 
     def merge_cloud_intent(parsed_json: dict) -> UserCarIntent:
+        interpreted = _correct_spelling(clean_query, catalog, parsed_json.get("spelling_corrections"))
+        fields = rule_data if interpreted == corrected_query else _rule_based_extract(interpreted, catalog)
         # The SLM may enrich the recommendation purpose. Hard filters and listing
         # keywords come from the query itself, so cloud output cannot invent bounds.
-        purpose = rule_data["primary_purpose"] or parsed_json.get("primary_purpose")
+        purpose = fields["primary_purpose"] or parsed_json.get("primary_purpose")
         if purpose not in ("learner", "daily_commute", "elderly_family", "rough_roads"):
             purpose = None
-        return UserCarIntent(**{**rule_data, "primary_purpose": purpose},
+        return UserCarIntent(**{**fields, "primary_purpose": purpose},
                              raw_query=clean_query, extraction_source="groq_slm")
 
     # The registration-life grammar is explicit. Keep it separate from the model's
