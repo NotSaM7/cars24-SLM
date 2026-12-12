@@ -8,7 +8,7 @@ Unit and integration tests for FastAPI REST Gateway:
 
 import pytest
 from fastapi.testclient import TestClient
-from app.main import app
+from app.main import MAX_QUERY_LENGTH, app
 
 client = TestClient(app)
 
@@ -100,6 +100,25 @@ def test_search_endpoint_empty_query():
     response = client.post("/api/v1/search", json={"query": "   "})
     assert response.status_code == 400
     assert "cannot be empty" in response.json()["detail"]
+
+
+@pytest.mark.parametrize("endpoint", ["search", "intent"])
+def test_api_rejects_long_query_without_echoing_it(endpoint):
+    query = "a" * (MAX_QUERY_LENGTH + 1)
+    response = client.post(f"/api/v1/{endpoint}", json={"query": query})
+    assert response.status_code == 422
+    assert str(MAX_QUERY_LENGTH) in response.json()["detail"]
+    assert query not in response.text
+
+
+def test_search_limits_response_lists_and_preserves_totals(monkeypatch):
+    monkeypatch.setattr("app.main.MAX_RETURNED_CARS", 1)
+    monkeypatch.setattr("app.main.MAX_REPORTED_EXCLUSIONS", 1)
+    response = client.post("/api/v1/search", json={"query": "car under 4L", "force_mock": True})
+    assert response.status_code == 200
+    data = response.json()
+    assert len(data["cars"]) == len(data["excluded_vehicles"]) == 1
+    assert data["total_found"] > 1 and data["excluded_count"] > 1
 
 
 @pytest.mark.parametrize("query", ["cars for 0 years", "cars to keep for 25 years"])

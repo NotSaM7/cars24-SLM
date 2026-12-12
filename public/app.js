@@ -45,6 +45,7 @@ const state = {
     query: "",
     view: "browse",
     cars: [],
+    totalFound: 0,
     intent: {},
     visible: pageSize,
     saved: loadSaved(),
@@ -306,6 +307,9 @@ function render() {
         target.replaceChildren(grid);
         pagination.hidden = false;
         byId("page-count").textContent = `Showing ${number.format(visible.length)} of ${number.format(cars.length)} cars`;
+        if (browsing && state.totalFound > state.cars.length) {
+            byId("page-count").textContent += ` · ${number.format(state.totalFound)} total matches. Refine your search to see other cars.`;
+        }
         byId("more").hidden = visible.length >= cars.length;
     }
 }
@@ -322,7 +326,7 @@ async function runSearch(input, fromChat = false) {
     const query = input.trim();
     state.request?.abort();
     const request = new AbortController();
-    Object.assign(state, { query, view: "browse", cars: [], intent: {}, visible: pageSize, error: "", invalidQuery: false, request });
+    Object.assign(state, { query, view: "browse", cars: [], totalFound: 0, intent: {}, visible: pageSize, error: "", invalidQuery: false, request });
     byId("search-input").value = query;
     byId("city").value = "";
     if (fromChat) chatMessage("user", query);
@@ -338,14 +342,20 @@ async function runSearch(input, fromChat = false) {
             body: JSON.stringify({ query: query || "All cars", force_mock: !query }),
             signal: request.signal,
         });
+        if (state.request !== request) return;
+        if (response.status === 429) {
+            state.error = "Too many searches. Wait a minute and try again.";
+            return;
+        }
         const data = await response.json();
         if (state.request !== request) return;
-        if (response.status === 400 && typeof data.detail === "string") {
+        if ((response.status === 400 || response.status === 422) && typeof data.detail === "string") {
             Object.assign(state, { error: data.detail, invalidQuery: true });
         } else if (!response.ok || !Array.isArray(data.cars)) {
             throw new Error("Unexpected search response");
         } else {
             state.cars = data.cars;
+            state.totalFound = data.total_found ?? data.cars.length;
             state.intent = data.intent || {};
             if (state.intent.sort_by && sorting[state.intent.sort_by]) byId("sort").value = state.intent.sort_by;
             reply = data.summary;
@@ -358,7 +368,7 @@ async function runSearch(input, fromChat = false) {
         if (state.request === request) {
             state.request = null;
             if (fromChat) chatMessage("assistant",
-                reply || (state.invalidQuery ? state.error : "I couldn’t load the inventory. Please try again."));
+                reply || state.error || "I couldn't load the inventory. Please try again.");
             render();
         }
     }

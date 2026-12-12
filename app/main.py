@@ -10,14 +10,20 @@ Exposes:
 import os
 import sqlite3
 from typing import Dict, Any, Optional
-from fastapi import FastAPI, HTTPException, status
+from fastapi import FastAPI, HTTPException, Request, status
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from app.schemas.intent import UserCarIntent, UserIntentRequest
 from app.schemas.response import SearchResponse
 from app.services.search import load_catalog, search_by_query, DEFAULT_DB_PATH
 from app.services.extractor import InvalidSearchQuery, extract_intent
+
+MAX_QUERY_LENGTH = 300
+MAX_RETURNED_CARS = 600
+MAX_REPORTED_EXCLUSIONS = 25
 
 app = FastAPI(
     title="Cars24 SLM Discovery & Recommendation Engine",
@@ -54,6 +60,7 @@ class SearchQueryRequest(BaseModel):
     """Payload for natural language car search."""
     query: str = Field(
         ...,
+        max_length=MAX_QUERY_LENGTH,
         description="Unstructured search query from user.",
         json_schema_extra={"example": "I live in Noida, need a car for 1-2 years to learn driving under 4L"}
     )
@@ -61,6 +68,16 @@ class SearchQueryRequest(BaseModel):
         default=False,
         description="If True, skips Groq cloud SLM and executes local rule-based extractor."
     )
+
+
+@app.exception_handler(RequestValidationError)
+async def invalid_request(request: Request, exc: RequestValidationError) -> JSONResponse:
+    """Return a short validation error without echoing submitted data."""
+    detail = "Provide a search query as text."
+    if any(error["loc"] == ("body", "query") and error["type"] == "string_too_long"
+           for error in exc.errors()):
+        detail = f"Search queries can contain at most {MAX_QUERY_LENGTH} characters."
+    return JSONResponse(status_code=status.HTTP_422_UNPROCESSABLE_ENTITY, content={"detail": detail})
 
 
 @app.get("/", tags=["General"])
@@ -128,6 +145,8 @@ def search_cars(request: SearchQueryRequest) -> SearchResponse:
             query=clean_query,
             force_mock=request.force_mock
         )
+        response.cars = response.cars[:MAX_RETURNED_CARS]
+        response.excluded_vehicles = response.excluded_vehicles[:MAX_REPORTED_EXCLUSIONS]
         return response
     except InvalidSearchQuery as exc:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc

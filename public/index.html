@@ -26,7 +26,7 @@
             <div class="messages" id="messages" role="log" aria-label="Search conversation" hidden></div>
             <form id="assistant-form">
               <label class="visually-hidden" for="assistant-input">Ask about a car</label>
-              <input type="search" id="assistant-input" placeholder="Automatic for commuting under ₹8 lakh" required>
+              <input type="search" id="assistant-input" maxlength="300" placeholder="Automatic for commuting under ₹8 lakh" required>
               <button class="primary" type="submit">Send</button>
             </form>
           </section>
@@ -42,7 +42,7 @@
         </div>
         <form class="search-form" id="search-form" role="search">
           <label class="visually-hidden" for="search-input">Search cars</label>
-          <input type="search" id="search-input" placeholder="Try ‘Swift under ₹6 lakh’ or ‘automatic in Delhi’">
+          <input type="search" id="search-input" maxlength="300" placeholder="Try ‘Swift under ₹6 lakh’ or ‘automatic in Delhi’">
           <button type="submit"><span class="search-icon" aria-hidden="true"></span> Search</button>
         </form>
         <span class="hero-credit">Tata Curvv <span>·</span> Inventory photo</span>
