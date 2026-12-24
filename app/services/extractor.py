@@ -15,12 +15,6 @@ from typing import Optional, Dict, Any, Sequence, Tuple
 import requests
 from dotenv import load_dotenv
 
-try:
-    from groq import Groq
-    _GROQ_SDK_AVAILABLE = True
-except ImportError:
-    _GROQ_SDK_AVAILABLE = False
-
 from app.schemas.intent import UserCarIntent
 from app.core.rules import NCR_DISTRICTS
 from app.core.search_text import contains_phrase, normalize, normalize_city, normalize_make, normalize_model
@@ -108,31 +102,17 @@ FEATURE_PATTERNS = {
 EXTRACTION_SYSTEM_PROMPT = """You are an expert automotive search intent extractor for Cars24 India.
 Analyze the buyer's natural language request and extract a valid JSON object matching this schema:
 {
-  "buyer_city": string or null (e.g., "Noida", "Delhi", "Gurugram", "Jaipur", "Mumbai", "Bengaluru"),
-  "max_budget_inr": integer or null (e.g., 400000 for 4L / 4 Lakhs, 750000 for 7.5L),
-  "min_budget_inr": integer or null,
+  "spelling_corrections": object,
   "primary_purpose": string or null ("learner", "daily_commute", "elderly_family", "rough_roads"),
-  "intended_holding_period_years": integer (e.g., 2 for "1-2 years", 3 for "3 years", default to 1 if not stated),
-  "preferred_transmission": string or null ("Manual", "Automatic"),
-  "preferred_fuel_type": string or null ("Petrol", "Diesel", "CNG", "Electric"),
-  "preferred_body_type": string or null ("Hatchback", "Sedan", "SUV"),
-  "preferred_make": string or null (e.g. "Maruti", "Tata", "Hyundai", "Mahindra", "Honda", "Toyota", "KIA", "Volkswagen", "Ford", "MG"),
-  "preferred_model": string or null (e.g. "Swift", "Thar", "Creta", "City", "Nexon", "Baleno", "Innova", "Seltos", "Scorpio", "Wagon R", "Altroz", "Verna"),
-  "prioritized_features": list of strings (e.g., ["push_button_start", "smart_key", "rear_camera", "touchscreen", "cruise_control", "rear_ac", "paddle_shifters"]),
-  "search_keywords": list of strings
 }
 
 Guidelines:
 - Include a "spelling_corrections" object mapping misspelled individual words in the request to their intended automotive or city terms. Use context to resolve spelling and infer the buyer's purpose. Leave ambiguous words unchanged.
-- If a specific model is requested (e.g., "swift", "thar", "creta", "baleno", "city", "nexon"), extract "preferred_model" and its brand as "preferred_make".
-- If a holding period range is given (e.g., "1-2 years"), return the upper bound (2) to ensure regulatory compliance throughout ownership.
 - Purpose mappings:
   - "learn driving", "first car", "practice", "learner" -> "learner"
   - "office commute", "daily drive", "heavy traffic" -> "daily_commute"
   - "parents", "elderly", "knee issues", "easy entry" -> "elderly_family"
   - "bad roads", "potholes", "rough terrain", "high clearance" -> "rough_roads"
-- Budget: "4L" / "4 Lakh" = 400000 INR.
-- Prioritized features: detect tech/convenience features like "push start button", "rear camera", "cruise control", "touchscreen", "smart key".
 - Return ONLY the JSON object, no explanation.
 """
 
@@ -738,46 +718,32 @@ def extract_intent(
     if not force_mock and api_key and not has_remaining_filter:
         try:
             logger.info("Attempting SLM extraction via Groq cloud API (%s)...", selected_model)
-            if _GROQ_SDK_AVAILABLE:
-                client = Groq(api_key=api_key, timeout=4.0, max_retries=0)
-                chat_completion = client.chat.completions.create(
-                    model=selected_model,
-                    messages=[
+            response = requests.post(
+                GROQ_API_URL,
+                headers={
+                    "Authorization": f"Bearer {api_key}",
+                    "Content-Type": "application/json"
+                },
+                json={
+                    "model": selected_model,
+                    "messages": [
                         {"role": "system", "content": EXTRACTION_SYSTEM_PROMPT},
                         {"role": "user", "content": clean_query}
                     ],
-                    response_format={"type": "json_object"},
-                    temperature=0.1
-                )
-                content = chat_completion.choices[0].message.content
+                    "response_format": {"type": "json_object"},
+                    "temperature": 0.1
+                },
+                timeout=4.0
+            )
+            if response.status_code == 200:
+                payload = response.json()
+                content = payload["choices"][0]["message"]["content"]
                 return merge_cloud_intent(json.loads(content))
             else:
-                response = requests.post(
-                    GROQ_API_URL,
-                    headers={
-                        "Authorization": f"Bearer {api_key}",
-                        "Content-Type": "application/json"
-                    },
-                    json={
-                        "model": selected_model,
-                        "messages": [
-                            {"role": "system", "content": EXTRACTION_SYSTEM_PROMPT},
-                            {"role": "user", "content": clean_query}
-                        ],
-                        "response_format": {"type": "json_object"},
-                        "temperature": 0.1
-                    },
-                    timeout=4.0
+                logger.warning(
+                    "Groq API returned status %d: %s. Falling back to local parser.",
+                    response.status_code, response.text
                 )
-                if response.status_code == 200:
-                    payload = response.json()
-                    content = payload["choices"][0]["message"]["content"]
-                    return merge_cloud_intent(json.loads(content))
-                else:
-                    logger.warning(
-                        "Groq API returned status %d: %s. Falling back to local parser.",
-                        response.status_code, response.text
-                    )
         except Exception as exc:
             logger.warning("Groq SLM call failed with error: %s. Falling back to local parser.", exc)
 

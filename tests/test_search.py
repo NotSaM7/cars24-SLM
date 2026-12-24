@@ -88,10 +88,11 @@ def test_price_comparisons(query, lower, upper, strict_lower, strict_upper):
 
 
 def test_explicit_minimum_price_clears_conflicting_groq_ceiling():
-    with patch("app.services.extractor.Groq") as groq:
-        completion = groq.return_value.chat.completions.create.return_value
-        completion.choices = [MagicMock()]
-        completion.choices[0].message.content = '{"min_budget_inr": 800000, "max_budget_inr": 800000}'
+    with patch("app.services.extractor.requests.post") as groq:
+        groq.return_value.status_code = 200
+        groq.return_value.json.return_value = {
+            "choices": [{"message": {"content": '{"min_budget_inr": 800000, "max_budget_inr": 800000}'}}]
+        }
         result = search_by_query("car above 8 lakh", groq_api_key="mock_key")
     assert result.intent.min_budget_inr == 800000
     assert result.intent.max_budget_inr is None
@@ -200,17 +201,11 @@ def test_intent_extractor_variations():
 
 def test_intent_extractor_groq_dual_mode():
     """Tests Groq cloud SLM response parsing and graceful fallback on network error."""
-    mock_choice = MagicMock()
-    mock_choice.message.content = '{"buyer_city": "Noida", "max_budget_inr": 400000, "min_budget_inr": null, "primary_purpose": "learner", "intended_holding_period_years": 2, "preferred_transmission": null, "preferred_fuel_type": null, "preferred_body_type": null}'
-    mock_chat_completion = MagicMock()
-    mock_chat_completion.choices = [mock_choice]
-
-    # 1. Test simulated successful Groq SLM response via Groq SDK
-    with patch("app.services.extractor.Groq") as mock_groq_class:
-        mock_client = MagicMock()
-        mock_client.chat.completions.create.return_value = mock_chat_completion
-        mock_groq_class.return_value = mock_client
-
+    with patch("app.services.extractor.requests.post") as post:
+        post.return_value.status_code = 200
+        post.return_value.json.return_value = {
+            "choices": [{"message": {"content": '{"primary_purpose": "learner", "spelling_corrections": {}}'}}]
+        }
         intent = extract_intent(
             "I live in Noida, need a car for 1-2 years to learn driving under 4L",
             force_mock=False,
@@ -221,7 +216,7 @@ def test_intent_extractor_groq_dual_mode():
         assert intent.extraction_source == "groq_slm"
 
     # 2. Test graceful fallback when Groq API encounters an error
-    with patch("app.services.extractor.Groq", side_effect=Exception("Connection timed out")):
+    with patch("app.services.extractor.requests.post", side_effect=Exception("Connection timed out")):
         intent_fallback = extract_intent(
             "I live in Noida, need a car for 1-2 years to learn driving under 4L",
             force_mock=False,
