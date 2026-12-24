@@ -478,8 +478,41 @@ def search_vehicles(
     )
 
 
+def _rank_by_preferences(result: SearchResponse, api_key: str, model: str) -> None:
+    # A full listing prompt can exceed Groq's token budget. Apply one set of
+    # query-specific weights to every eligible car on the same scale.
+    prompt = (
+        "Choose ranking weights for this used-car buyer. Return only a JSON object "
+        'like {"fit": 50, "price": 25, "mileage": 15, "year": 10}. '
+        "Each weight must be an integer from 0 to 100. Fit captures requested features, "
+        "purpose and location. Higher price weight favors cheaper cars, higher mileage "
+        "weight favors lower mileage, and higher year weight favors newer cars. "
+        "Keep fit positive. Unless the buyer specifies other priorities, use the example "
+        "weights to balance fit and value. Required filters have already been applied."
+    )
+    weights = groq_json(prompt, result.intent.raw_query, api_key, model)
+    keys = ("fit", "price", "mileage", "year")
+    if any(type(weights[key]) is not int or not 0 <= weights[key] <= 100 for key in keys) or not weights["fit"]:
+        raise ValueError("Invalid ranking weights")
+
+    def factors(car):
+        return car.match_score, -car.price_inr, -car.km_driven, car.reg_year
+
+    columns = list(zip(*(factors(car) for car in result.cars)))
+    spans = [max(column) - min(column) for column in columns]
+    scales = [weights[key] / span if span else 0 for key, span in zip(keys, spans)]
+    result.cars.sort(key=lambda car: sum(value * scale for value, scale in zip(factors(car), scales)), reverse=True)
+
+
 def _rank_with_groq(result: SearchResponse, api_key: str) -> None:
-    candidates = result.cars[:30]
+    candidates = result.cars
+    model = os.getenv("GROQ_MODEL", DEFAULT_GROQ_MODEL)
+    if len(candidates) > 30:
+        try:
+            _rank_by_preferences(result, api_key, model)
+        except Exception as exc:
+            logger.warning("Groq ranking unavailable, retaining local order: %s", exc)
+        return
     listings = [
         [index, car.title, car.city, car.price_inr, car.km_driven, car.fuel_type,
          car.transmission, car.features, car.match_score]
@@ -495,12 +528,12 @@ def _rank_with_groq(result: SearchResponse, api_key: str) -> None:
     )
     try:
         payload = json.dumps({"query": result.intent.raw_query, "listings": listings})
-        order = groq_json(prompt, payload, api_key, os.getenv("GROQ_MODEL", DEFAULT_GROQ_MODEL))["order"]
+        order = groq_json(prompt, payload, api_key, model)["order"]
         if not isinstance(order, list) or any(type(i) is not int for i in order):
             raise ValueError("Expected integer ranking indices")
         if sorted(order) != list(range(len(candidates))):
             raise ValueError("Incomplete or invalid ranking")
-        result.cars[:len(candidates)] = [candidates[i] for i in order]
+        result.cars = [candidates[i] for i in order]
     except Exception as exc:
         logger.warning("Groq ranking unavailable, retaining local order: %s", exc)
 

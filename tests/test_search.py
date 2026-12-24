@@ -117,7 +117,7 @@ def test_groq_ranks_only_eligible_inventory(valid, setup_test_database, tmp_path
     conn.close()
     query = "car with alloy wheels"
     local = search_by_query(query, force_mock=True, db_path=str(database))
-    count = min(len(local.cars), 30)
+    count = len(local.cars)
     assert count > 1
     order = list(reversed(range(count)))
     if not valid:
@@ -129,6 +129,21 @@ def test_groq_ranks_only_eligible_inventory(valid, setup_test_database, tmp_path
     expected = local.cars[:count][::-1] + local.cars[count:] if valid else local.cars
     assert [car.car_id for car in result.cars] == [car.car_id for car in expected]
     assert all("alloy_wheels" in car.features for car in result.cars)
+
+
+def test_groq_weights_can_promote_a_car_from_outside_the_first_30():
+    from app.services.search import _rank_with_groq
+
+    result = search_by_query("all cars", force_mock=True)
+    car = result.cars[0]
+    result.cars = [car.model_copy(update={"price_inr": 500000 + i}) for i in range(31)]
+    result.cars.append(car.model_copy(update={"price_inr": 250000}))
+    with patch("app.services.search.groq_json", return_value={
+        "fit": 50, "price": 25, "mileage": 15, "year": 10
+    }):
+        _rank_with_groq(result, "mock")
+    assert len(result.cars) == 32
+    assert result.cars[0].price_inr == 250000
 
 
 def test_explicit_minimum_price_clears_conflicting_groq_ceiling():
