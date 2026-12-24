@@ -105,12 +105,16 @@ Analyze the buyer's natural language request and extract a valid JSON object mat
 {
   "spelling_corrections": object,
   "primary_purpose": string or null ("learner", "daily_commute", "elderly_family", "rough_roads"),
+  "listing_keywords": array of strings
 }
 
 Guidelines:
+- Include only explicitly requested make, model or trim words in listing_keywords.
+  Return [] for ordinary prose, intended use, preferences and registration age.
+  Example: "a car for learning with one year left" has no listing keywords.
 - Include a "spelling_corrections" object mapping misspelled individual words in the request to their intended automotive or city terms. Use context to resolve spelling and infer the buyer's purpose. Leave ambiguous words unchanged.
 - Purpose mappings:
-  - "learn driving", "first car", "practice", "learner" -> "learner"
+  - "learn driving", "first car", "practice", "learner", "leaning purpose" -> "learner"
   - "office commute", "daily drive", "heavy traffic" -> "daily_commute"
   - "parents", "elderly", "knee issues", "easy entry" -> "elderly_family"
   - "bad roads", "potholes", "rough terrain", "high clearance" -> "rough_roads"
@@ -498,7 +502,9 @@ def _rule_based_extract(
         raise InvalidSearchQuery("Enter a planned ownership period between 1 and 15 years.")
 
     # 4. Primary purpose
-    if any(k in text for k in ["learn", "learner", "learning", "first car", "beginner", "new driver", "scratch"]):
+    if any(k in text for k in ["learn", "first car", "beginner", "new driver", "scratch"]) or re.search(
+        r"\bleaning\s+purpose\b", text
+    ):
         data["primary_purpose"] = "learner"
     elif any(k in text for k in ["office", "commute", "daily", "traffic", "work"]):
         data["primary_purpose"] = "daily_commute"
@@ -730,7 +736,17 @@ def extract_intent(
         purpose = fields["primary_purpose"] or parsed_json.get("primary_purpose")
         if purpose not in ("learner", "daily_commute", "elderly_family", "rough_roads"):
             purpose = None
-        return UserCarIntent(**{**fields, "primary_purpose": purpose},
+        # Only narrow residual words. Explicit model trims and local filters stay intact.
+        keywords = fields["search_keywords"]
+        requested = parsed_json.get("listing_keywords")
+        if not fields.get("preferred_model") and isinstance(requested, list) and all(
+            isinstance(word, str) for word in requested
+        ):
+            terms = set(normalize(" ".join(requested)).split())
+            keywords = [word for word in keywords if word in terms]
+        elif purpose and not fields.get("preferred_model"):
+            keywords = []
+        return UserCarIntent(**{**fields, "primary_purpose": purpose, "search_keywords": keywords},
                              raw_query=clean_query, extraction_source="groq_slm")
 
     if not force_mock and api_key:

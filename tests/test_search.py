@@ -60,6 +60,26 @@ def test_remaining_registration_life_is_distinct_from_tenure(query, min_left, ma
     assert not intent.search_keywords
 
 
+@pytest.mark.parametrize("purpose", ["leaning", "learning"])
+def test_learner_query_keeps_exact_age_without_prose_keywords(purpose):
+    query = f"a car which can be used only for {purpose} purpose and has remaining age of 1 year"
+    intent = extract_intent(query, force_mock=True)
+    assert intent.primary_purpose == "learner"
+    assert intent.min_remaining_years == intent.max_remaining_years == 1
+    assert not intent.search_keywords
+
+
+def test_groq_distinguishes_prose_from_listing_terms():
+    with patch("app.services.extractor.groq_json", return_value={"listing_keywords": []}):
+        intent = extract_intent("a car which can be used for weekend trips", groq_api_key="mock")
+        assert not intent.search_keywords
+        trim = extract_intent("Swift VXI", groq_api_key="mock")
+        assert trim.search_keywords == ["vxi"]
+    with patch("app.services.extractor.groq_json", return_value={"listing_keywords": ["phantom", "invented"]}):
+        intent = extract_intent("a car called phantom", groq_api_key="mock")
+        assert intent.search_keywords == ["phantom"]
+
+
 def test_search_filters_remaining_registration_life():
     response = search_by_query("Diesel in Delhi with 2 years or less remaining", force_mock=True)
     assert {car.car_id for car in response.cars} == {"C24-1007"}
