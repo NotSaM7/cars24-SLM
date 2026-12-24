@@ -1,5 +1,5 @@
 """
-Unit tests for Resale Predictor, 140-Point Inspection Summarizer,
+Unit tests for Resale Predictor, Inspection report grading,
 and end-to-end analytics integration in Cars24 SLM.
 """
 
@@ -83,66 +83,27 @@ def test_resale_predictor_asset_floor_and_make_inference():
     assert bmw_val["liquidity_tier"] == "Niche"
 
 
-def test_inspection_summarizer_excellent_car():
-    """Verifies conversion of technical checkmarks for an Excellent condition car."""
-    summary = summarize_inspection_report(
-        tyre_life_pct=90,
-        engine_health="Excellent",
-        scratches=0,
-        non_accidental_cert=1
-    )
-
-    assert summary["overall_rating"] == "Excellent"
-    assert "Certified Mint" in summary["mechanic_verdict"]
-    assert summary["non_accidental"] is True
-    assert len(summary["highlights"]) == 3
-    assert "100% Non-Accidental Certified" in summary["highlights"][0]
-    assert "Excellent health" in summary["highlights"][1]
-    assert "Zero scratch marks" in summary["highlights"][2]
-    assert any("Healthy tyres" in flag for flag in summary["maintenance_flags"])
-
-
-def test_inspection_summarizer_tyre_maintenance_flag():
-    """Verifies that tyre_life_pct < 50 triggers an explicit maintenance cost warning."""
-    # Mahindra Scorpio with 40% tyre tread and 4 minor touchups
-    summary = summarize_inspection_report(
-        tyre_life_pct=40,
-        engine_health="Good",
-        scratches=4,
-        non_accidental_cert=True
-    )
-
-    assert summary["overall_rating"] == "Fair"
-    assert "Service Advised" in summary["mechanic_verdict"]
-    assert summary["scratches_count"] == 4
-    assert "4 light touchups" in summary["highlights"][2]
-    assert len(summary["maintenance_flags"]) == 1
-    assert "expect replacement within 5,000" in summary["maintenance_flags"][0]
-    assert "budget ₹7,000 for front tyres in 6 months" in summary["maintenance_flags"][0]
-    assert "12,000" in summary["maintenance_flags"][0]
-
-
-def test_inspection_summarizer_service_and_structural_notice():
-    """Verifies routine engine service flag and non-accidental failure notice."""
-    summary = summarize_inspection_report(
-        tyre_life_pct=60,
-        engine_health="Requires Service",
-        scratches=2,
-        non_accidental_cert=False
-    )
-
-    assert summary["non_accidental"] is False
-    assert "Structural Notice" in summary["highlights"][0]
-    assert any("Scheduled general maintenance" in flag for flag in summary["maintenance_flags"])
+@pytest.mark.parametrize("findings,flags,grade", [
+    ([], [], "Excellent"),
+    (["Door: Minor scratches"], ["Exteriors"], "Good"),
+    (["Spare wheel: Spare tyre has major damage"], ["Exteriors"], "Good"),
+    (["Brakes: Major Worn out"], ["Steering, Suspension & Brakes"], "Poor"),
+])
+def test_inspection_grade(findings, flags, grade):
+    summary = summarize_inspection_report({
+        "findings": findings, "flags": flags, "minimum_tyre_life_km": 30000, "repainted": False,
+    })
+    assert summary["overall_rating"] == grade
+    assert summary["minimum_tyre_life_km"] == 30000
 
 
 def test_search_integration_with_resale_and_inspection():
     """
     End-to-end integration test:
     Queries learner cars in Noida and validates that:
-    1. Every VehicleCard is enriched with ResaleForecast and InspectionSummary.
+    1. Every VehicleCard has a resale forecast and missing reports remain unknown.
     2. Cars24 direct URLs and image URLs are present.
-    3. Match reasons include both Resale & TCO and 140-Point Inspection highlights.
+    3. Match reasons include resale information.
     """
     response = search_by_query(
         "I live in Noida, need a car for 1-2 years to learn driving under 4L",
@@ -160,12 +121,7 @@ def test_search_integration_with_resale_and_inspection():
         assert card.resale_forecast.liquidity_tier in ["High", "Moderate"]
         assert "Sellable in" in card.resale_forecast.liquidity_label
 
-        # Check Inspection Summary
-        assert card.inspection_summary is not None
-        assert card.inspection_summary.overall_rating in ["Excellent", "Good", "Fair"]
-        assert card.inspection_summary.mechanic_verdict is not None
-        assert card.inspection_summary.non_accidental is True
-        assert len(card.inspection_summary.highlights) >= 2
+        assert card.inspection_summary is None
 
         # Check Direct Cars24 URLs and Images
         assert card.cars24_url.startswith("https://www.cars24.com/buy-used-")
@@ -174,25 +130,19 @@ def test_search_integration_with_resale_and_inspection():
         # Check match reasons contain analytics
         reasons_text = " ".join(card.match_reasons)
         assert "Resale & TCO:" in reasons_text
-        assert "140-Point Inspection" in reasons_text
+        assert "140-Point Inspection" not in reasons_text
 
 
-def test_search_maintenance_notice_scorpio_jaipur():
-    """
-    Verifies that when Mahindra Scorpio is recommended in Jaipur,
-    its 40% tyre life generates an explicit maintenance notice in match_reasons.
-    """
-    intent = UserCarIntent(
-        buyer_city="Jaipur",
-        max_budget_inr=800000,
-        preferred_fuel_type="Diesel",
-        intended_holding_period_years=2
-    )
-    response = search_vehicles(intent)
+def test_search_filters_by_report_grade(setup_test_database, tmp_path):
+    import json
+    from shutil import copyfile
 
-    scorpio_card = next((c for c in response.cars if c.car_id == "C24-1010"), None)
-    assert scorpio_card is not None
-    assert scorpio_card.inspection_summary.tyre_life_pct == 40
-
-    reasons_text = " ".join(scorpio_card.match_reasons)
-    assert "Maintenance Notice: Tyre life is at 40%" in reasons_text
+    database = tmp_path / "inventory.db"
+    copyfile(setup_test_database, database)
+    report = {"findings": ["Brakes: Major Worn out"], "flags": ["Steering, Suspension & Brakes"],
+              "repainted": False, "minimum_tyre_life_km": 20000}
+    (tmp_path / "inspection_reports.json").write_text(json.dumps({"C24-1006": report}))
+    result = search_by_query("poor condition", db_path=str(database), force_mock=True)
+    assert [car.car_id for car in result.cars] == ["C24-1006"]
+    assert result.cars[0].inspection_summary.overall_rating == "Poor"
+    assert not search_by_query("poor condition under 1.5 lakhs", db_path=str(database), force_mock=True).cars

@@ -184,13 +184,15 @@ function showDetails(car) {
     if (car.inspection_summary) {
         const inspection = car.inspection_summary;
         const report = element("details");
-        report.append(element("summary", "", "Inspection summary"), element("p", "", inspection.overall_rating));
+        report.append(element("summary", "", "Inspection summary"), element("p", "", `App grade: ${inspection.overall_rating}`));
         const notes = element("ul");
         for (const item of [...list(inspection.highlights), ...list(inspection.maintenance_flags)]) {
             notes.append(element("li", "", item));
         }
         if (notes.childElementCount) report.append(notes);
         body.append(report);
+    } else {
+        body.append(element("p", "", "Condition unknown: inspection report unavailable."));
     }
     details.showModal();
 }
@@ -210,6 +212,7 @@ function intentTags(intent) {
     const tags = [
         intent.preferred_model || intent.preferred_make,
         intent.preferred_body_type,
+        intent.condition_grade && `${intent.condition_grade} condition`,
         intent.preferred_transmission,
         intent.preferred_fuel_type,
         intent.buyer_city,

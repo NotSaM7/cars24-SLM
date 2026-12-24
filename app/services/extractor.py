@@ -435,6 +435,11 @@ def _rule_based_extract(
     Uses regex and domain heuristics to parse buyer criteria.
     """
     text = query.lower()
+    grade = r"(?P<grade>poor|bad|good|great|excellent|mint|pristine)"
+    condition = re.search(
+        rf"\b{grade}\s+(?:(?:overall|mechanical|physical|running|engine|body)\s+)?condition\b",
+        text,
+    ) or re.search(rf"\bcondition\s*(?:is|of|:|=)?\s*{grade}\b", text)
     data: Dict[str, Any] = {
         "buyer_city": None,
         "max_budget_inr": None,
@@ -449,6 +454,13 @@ def _rule_based_extract(
         "search_keywords": [],
         "prioritized_features": []
     }
+
+    if condition:
+        grade = condition["grade"]
+        data["condition_grade"] = {
+            "bad": "Poor", "great": "Good", "mint": "Excellent", "pristine": "Excellent"
+        }.get(grade, grade.title())
+        text = text[:condition.start()] + " " + text[condition.end():]
 
     remaining_age_bounds, text = _extract_remaining_age(text)
     data.update(remaining_age_bounds)
@@ -645,7 +657,7 @@ def _rule_based_extract(
             "cheap affordable automatic automatics manual manuals amt cvt dsg ivt dct auto transmission gearbox "
             "stick petrol gasoline diesel cng hybrid hybrids electric ev evs fuel hatchback hatchbacks hatch sedan sedans suv suvs "
             "crossover crossovers ncr india nationwide hold keep ownership no not without except exclude "
-            "best popular top rated good suitable friendly these those".split()
+            "best popular top rated good suitable friendly these those which that has have maximum".split()
         )
         if re.search(r"\bcity\s+cars?\b", remaining):
             remaining = re.sub(r"\bcity\b", " ", remaining)

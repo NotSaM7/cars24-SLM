@@ -20,24 +20,12 @@ class ResaleForecast(BaseModel):
 
 
 class InspectionSummary(BaseModel):
-    """Summarized 140-point technical inspection findings and maintenance forecaster."""
-    overall_rating: str = Field(..., description="Overall mechanical condition score: 'Excellent', 'Good', or 'Fair'.")
-    mechanic_verdict: Optional[str] = Field(
-        default=None,
-        description="Plain-English mechanic verdict summarizing condition."
-    )
-    non_accidental: bool = Field(..., description="Whether vehicle passes 100% non-accidental structural integrity checks.")
-    tyre_life_pct: int = Field(..., description="Remaining tyre tread depth percentage.")
-    engine_health: str = Field(..., description="Powertrain assessment: 'Excellent', 'Good', or 'Requires Service'.")
-    scratches_count: int = Field(..., description="Count of minor paint scratches / touchup spots.")
-    highlights: List[str] = Field(
-        default_factory=list,
-        description="2-3 plain-English bullet points summarizing structural, engine, and exterior condition."
-    )
-    maintenance_flags: List[str] = Field(
-        default_factory=list,
-        description="Upcoming service or parts replacement cost flags (e.g., tyre replacement)."
-    )
+    """App grade and findings from the listing's published inspection report."""
+    overall_rating: str
+    highlights: List[str]
+    maintenance_flags: List[str] = Field(default_factory=list)
+    minimum_tyre_life_km: Optional[int] = None
+    repainted: Optional[bool] = None
 
 
 class VehicleCard(BaseModel):
@@ -74,7 +62,7 @@ class VehicleCard(BaseModel):
     )
     inspection_summary: Optional[InspectionSummary] = Field(
         default=None,
-        description="Plain-English 140-point inspection summary and upcoming maintenance flags."
+        description="Published inspection findings, when available."
     )
 
     # Feature Intelligence

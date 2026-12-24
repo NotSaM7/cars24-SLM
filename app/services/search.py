@@ -1,11 +1,12 @@
 """
 Search and Recommendation Service for Cars24 Used Cars.
 Combines inventory querying, statutory NGT regulatory validation,
-resale value & TCO prediction, and 140-point technical inspection summarization.
+resale value & TCO prediction, and published inspection summarization.
 """
 
 import os
 import sqlite3
+from pathlib import Path
 import json
 import logging
 from typing import List, Optional, Dict, Tuple
@@ -70,7 +71,7 @@ MODEL_HIGHLIGHTS: Dict[str, str] = {
 
 STATUTORY_DISCLAIMERS = [
     "Under orders of the National Green Tribunal (NGT) and Central Motor Vehicles Rules, diesel vehicles older than 10 years and petrol vehicles older than 15 years cannot be driven or parked in Delhi-NCR.",
-    "All recommended cars are certified under Cars24 140-point quality inspection and verified against national Vahan de-registration records.",
+    "Condition grades are calculated by this app from published Cars24 inspection findings. Missing reports are ungraded.",
     "Inter-state RC transfer NOC and re-registration road tax vary by state jurisdiction."
 ]
 
@@ -113,16 +114,19 @@ def search_vehicles(
     conn.row_factory = sqlite3.Row
     cursor = conn.cursor()
 
-    # Query inventory with 140-point inspection, resale liquidity, and feature fields
+    # Inspection snapshots are stored separately from the legacy mileage estimates.
     cursor.execute("""
         SELECT car_id, title, reg_year, fuel_type, transmission, body_type,
                km_driven, price_inr, city, rto_code, image_url, cars24_url, make, model,
-               tyre_life_pct, engine_health, scratches, non_accidental_cert, liquidity_tier,
+               liquidity_tier,
                features
         FROM cars
     """)
     rows = cursor.fetchall()
     conn.close()
+
+    report_file = Path(database_file).with_name("inspection_reports.json")
+    reports = json.loads(report_file.read_text(encoding="utf8")) if report_file.exists() else {}
 
     buyer_city = normalize_city(intent.buyer_city).title() if intent.buyer_city else None
     buyer_in_ncr = intent.is_buyer_in_ncr
@@ -269,14 +273,13 @@ def search_vehicles(
         )
         resale_forecast = ResaleForecast(**resale_data)
 
-        # 7. Analytics: 140-Point Technical Inspection Summarization
-        inspection_data = summarize_inspection_report(
-            tyre_life_pct=car.get("tyre_life_pct", 80),
-            engine_health=car.get("engine_health", "Excellent"),
-            scratches=car.get("scratches", 1),
-            non_accidental_cert=car.get("non_accidental_cert", 1),
-        )
-        inspection_summary = InspectionSummary(**inspection_data)
+        report = reports.get(car_id)
+        inspection_summary = InspectionSummary(**summarize_inspection_report(report)) if report else None
+        if intent.condition_grade and (
+            not inspection_summary or inspection_summary.overall_rating != intent.condition_grade
+        ):
+            exclude("Inspection grade does not match." if report else "Inspection report unavailable.")
+            continue
 
         # 8. Compute Match Score and Personalized Explanations
         score = 65
@@ -342,13 +345,10 @@ def search_vehicles(
             f"(~₹{resale_forecast.monthly_depreciation_inr:,}/month depreciation). {resale_forecast.liquidity_label}."
         )
 
-        # Inspection Highlight
-        match_reasons.append(
-            f"140-Point Inspection ({inspection_summary.overall_rating}): {inspection_summary.highlights[0]}"
-        )
-        if inspection_summary.maintenance_flags:
-            for flag in inspection_summary.maintenance_flags:
-                match_reasons.append(f"Maintenance Notice: {flag}")
+        if inspection_summary:
+            match_reasons.append(
+                f"Condition ({inspection_summary.overall_rating}): {inspection_summary.highlights[0]}"
+            )
 
         # Location proximity
         if buyer_city and normalize_city(car_city) == normalize_city(buyer_city):
@@ -453,6 +453,8 @@ def search_vehicles(
 
     # Build executive summary
     model_str = f" {intent.preferred_model}" if intent.preferred_model else (" cars" if not intent.preferred_make else f" {intent.preferred_make} cars")
+    if intent.condition_grade:
+        model_str += f" in {intent.condition_grade.lower()} condition"
     purpose_str = f" for '{intent.primary_purpose.replace('_', ' ')}'" if intent.primary_purpose else ""
     loc_str = " in Delhi NCR" if buyer_in_ncr and not intent.exact_city_match else f" in {buyer_city}" if buyer_city else ""
     budget_str = ""

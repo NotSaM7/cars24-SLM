@@ -81,18 +81,26 @@ def test_search_endpoint_learner_noida():
     assert rf["liquidity_tier"] in ["High", "Moderate"]
     assert "Resells in" in (rf.get("liquidity_score") or rf.get("liquidity_label"))
 
-    # Check Inspection Summary
-    assert "inspection_summary" in first_car
-    ins = first_car["inspection_summary"]
-    assert ins["overall_rating"] in ["Excellent", "Good", "Fair"]
-    assert ins["non_accidental"] is True
-    assert ins["mechanic_verdict"] is not None
-    assert len(ins["highlights"]) >= 2
+    assert first_car["inspection_summary"] is None
 
     # Check Match Reasons
     reasons_text = " ".join(first_car["match_reasons"])
     assert "Resale & TCO:" in reasons_text
-    assert "140-Point Inspection" in reasons_text
+    assert "140-Point Inspection" not in reasons_text
+
+
+@pytest.mark.parametrize("query,grade", [
+    ("poor condition", "Poor"),
+    ("a car which has poor condition and the remaining life is 1 year only and maximum budget is 1.5 lakhs", "Poor"),
+    ("cars in good condition", "Good"),
+    ("condition: excellent", "Excellent"),
+])
+def test_condition_filter_excludes_missing_reports(query, grade):
+    response = client.post("/api/v1/search", json={"query": query, "force_mock": True})
+    assert response.status_code == 200
+    data = response.json()
+    assert data["intent"]["condition_grade"] == grade
+    assert data["cars"] == []
 
 
 def test_search_endpoint_empty_query():
@@ -171,8 +179,8 @@ def test_search_endpoint_diesel_tenure_conflict_ncr():
     assert "does not meet your intended usage period of 3 year(s)" in excluded_map["C24-1007"]
 
 
-def test_search_endpoint_non_ncr_allowance_and_tyre_flag():
-    """Verifies non-NCR diesel allowance and tyre replacement flag in Jaipur."""
+def test_search_endpoint_non_ncr_allowance_without_report():
+    """Verifies non-NCR diesel allowance without a published report in Jaipur."""
     payload = {
         "query": "Need a diesel SUV in Jaipur under 8L for 2 years",
         "force_mock": True
@@ -184,9 +192,7 @@ def test_search_endpoint_non_ncr_allowance_and_tyre_flag():
     scorpio = next((c for c in data["cars"] if c["car_id"] == "C24-1010"), None)
     assert scorpio is not None
     assert scorpio["regulatory_status"] == "COMPLIANT_NON_NCR"
-    assert scorpio["inspection_summary"]["tyre_life_pct"] == 40
-    # Maintenance notice should be present in match reasons
-    assert any("budget ₹7,000 for front tyres" in flag for flag in scorpio["inspection_summary"]["maintenance_flags"])
+    assert scorpio["inspection_summary"] is None
 
 
 def test_api_error_handling_and_edge_cases():

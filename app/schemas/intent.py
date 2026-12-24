@@ -68,6 +68,7 @@ class UserCarIntent(BaseModel):
         description="Specific vehicle model requested (e.g., 'Swift', 'Thar', 'Creta', 'City', 'Nexon', 'Baleno')."
     )
     model_options: List[tuple[str, str]] = Field(default_factory=list)
+    condition_grade: Optional[Literal["Poor", "Good", "Excellent"]] = None
     search_keywords: List[str] = Field(
         default_factory=list,
         description="Keywords extracted from the user query for search relevance."

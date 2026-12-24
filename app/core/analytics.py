@@ -2,7 +2,7 @@
 Analytics and Domain Evaluation Engine for Used Cars.
 Includes:
 1. Resale Value and Compound Depreciation Predictor.
-2. 140-Point Technical Inspection Summarizer and Maintenance Forecaster.
+2. Published inspection report grading.
 """
 
 from typing import Dict, Any, List, Optional
@@ -71,103 +71,32 @@ def predict_resale_and_depreciation(
     }
 
 
-
-def summarize_inspection_report(
-    tyre_life_pct: int,
-    engine_health: str,
-    scratches: int,
-    non_accidental_cert: bool | int,
-) -> Dict[str, Any]:
-    """
-    Translates raw 140-point inspection checkmarks into 2-3 plain-English bullet points,
-    a plain-English mechanic verdict, and flags upcoming maintenance expenses (e.g. tyre budget).
-    """
-    is_non_accidental = bool(non_accidental_cert)
-    scratch_count = max(0, int(scratches or 0))
-
-    # Standardize engine health status
-    engine_raw = (engine_health or "Good").strip()
-    engine_lower = engine_raw.lower()
-    if "service" in engine_lower:
-        engine_status = "Requires Service"
-    elif "excel" in engine_lower:
-        engine_status = "Excellent"
-    elif "fair" in engine_lower:
-        engine_status = "Fair"
-    else:
-        engine_status = "Good"
-
-    # Overall inspection score rating
-    if is_non_accidental and tyre_life_pct >= 70 and engine_status == "Excellent" and scratch_count <= 2:
-        overall_rating = "Excellent"
-        mechanic_verdict = "Certified Mint: Zero structural defects, healthy compression, and ready for immediate long-distance driving."
-    elif is_non_accidental and tyre_life_pct >= 50 and engine_status in ["Excellent", "Good"]:
-        overall_rating = "Good"
-        mechanic_verdict = "Mechanically Sound: Verified accident-free with healthy powertrain and typical cosmetic touchups."
-    else:
-        overall_rating = "Fair"
-        mechanic_verdict = "Service Advised: Non-critical wear identified on consumables or structural notice requires buyer review."
-
-    highlights: List[str] = []
-
-    # 1. Structural Integrity Check
-    if is_non_accidental:
-        highlights.append(
-            "100% Non-Accidental Certified: Chassis, A/B/C pillars, and engine apron pass laser structural alignment tests."
-        )
-    else:
-        highlights.append(
-            "Structural Notice: Repaired structural panel identified during 140-point inspection."
-        )
-
-    # 2. Engine & Powertrain Performance
-    if engine_status == "Excellent":
-        highlights.append(
-            "Engine & Powertrain: Excellent health with smooth idle, crisp throttle response, and zero oil seepage."
-        )
-    elif engine_status == "Good":
-        highlights.append(
-            "Engine & Powertrain: Healthy running condition with normal operational wear and tested compression."
-        )
-    else:
-        highlights.append(
-            f"Engine & Powertrain: {engine_status} condition; routine inspection of belts and spark plugs advised."
-        )
-
-    # 3. Exterior & Cosmetic Condition
-    if scratch_count == 0:
-        highlights.append(
-            "Pristine Exterior: Zero scratch marks or dents; original factory paint finish intact across all panels."
-        )
-    else:
-        touchup_str = "light touchup" if scratch_count == 1 else "light touchups"
-        highlights.append(
-            f"Exterior Condition: Minor cosmetic wear ({scratch_count} {touchup_str}); all original metal body panels intact."
-        )
-
-    # Upcoming Maintenance Flags
-    maintenance_flags: List[str] = []
-    if tyre_life_pct < 50:
-        maintenance_flags.append(
-            f"Tyre life is at {tyre_life_pct}% — expect replacement within 5,000–8,000 km (budget ₹7,000 for front tyres in 6 months, ~₹12,000–₹16,000 for full set)."
-        )
-    else:
-        maintenance_flags.append(
-            f"Healthy tyres ({tyre_life_pct}% tread life remaining) — good for 25,000+ km without replacement."
-        )
-
-    if engine_status in ["Requires Service", "Fair"]:
-        maintenance_flags.append(
-            "Scheduled general maintenance (engine oil and filter change) recommended within 1,500 km (~₹3,500)."
-        )
-
+def summarize_inspection_report(report: dict) -> Dict[str, Any]:
+    """Grade published findings using the app's rules, not a Cars24 rating."""
+    findings = report["findings"]
+    flags = report["flags"]
+    serious = [
+        item for item in findings
+        if not item.casefold().startswith("spare wheel:") and any(term in item.casefold() for term in (
+            "major worn", "major damage", "oil leakage", "brake failure", "critical lights glowing",
+            "structural damage", "chassis damage", "engine overhaul"
+        ))
+    ]
+    grade = "Poor" if serious else "Good" if flags or findings else "Excellent"
+    highlights = serious + [item for item in findings if item not in serious]
+    if not highlights and not flags:
+        highlights = ["No issues flagged in the published inspection categories."]
+    if not highlights:
+        highlights.append("Flagged categories: " + ", ".join(flags))
+    if report["repainted"]:
+        highlights.append("The report lists repainted parts.")
+    tyre_km = report["minimum_tyre_life_km"]
+    if tyre_km is not None:
+        highlights.append(f"Minimum estimated tyre life: {tyre_km:,} km.")
     return {
-        "overall_rating": overall_rating,
-        "mechanic_verdict": mechanic_verdict,
-        "non_accidental": is_non_accidental,
-        "tyre_life_pct": tyre_life_pct,
-        "engine_health": engine_status,
-        "scratches_count": scratch_count,
+        "overall_rating": grade,
         "highlights": highlights,
-        "maintenance_flags": maintenance_flags
+        "maintenance_flags": flags,
+        "minimum_tyre_life_km": tyre_km,
+        "repainted": report["repainted"],
     }

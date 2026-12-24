@@ -65,6 +65,8 @@ def fetch_results(query):
                 API_URL, json={"query": query or "All cars", "force_mock": not query},
                 timeout=12,
             )
+            if response.status_code == 400 and isinstance(detail := response.json().get("detail"), str):
+                raise InvalidSearchQuery(detail)
             response.raise_for_status()
             return response.json()
         except (requests.RequestException, ValueError):
@@ -126,6 +128,7 @@ def intent_tags(intent):
     tags = [
         intent.get("preferred_model") or intent.get("preferred_make"),
         intent.get("preferred_body_type"),
+        f"{intent['condition_grade']} condition" if intent.get("condition_grade") else None,
         intent.get("preferred_transmission"),
         intent.get("preferred_fuel_type"),
         intent.get("buyer_city"),
@@ -227,9 +230,11 @@ def show_details(car):
         st.write(", ".join(feature.replace("_", " ").capitalize() for feature in features))
     if inspection := car.get("inspection_summary"):
         with st.expander("Inspection summary"):
-            st.write(inspection["overall_rating"])
+            st.write(f"App grade: {inspection['overall_rating']}")
             for item in inspection.get("highlights", []) + inspection.get("maintenance_flags", []):
                 st.write("•", item)
+    else:
+        st.write("Condition unknown: inspection report unavailable.")
 
 
 for key, value in {

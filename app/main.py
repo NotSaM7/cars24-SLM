@@ -30,7 +30,7 @@ app = FastAPI(
     description=(
         "AI/SLM-powered discovery engine for used cars in India. Combines natural language understanding, "
         "statutory Delhi-NCR National Green Tribunal (NGT) age rules, compound resale & depreciation forecasting, "
-        "and 140-point technical inspection summaries with direct Cars24 inventory links."
+        "and published inspection summaries with direct Cars24 inventory links."
     ),
     version="1.0.0",
     docs_url="/docs",
@@ -141,7 +141,7 @@ def search_cars(request: SearchQueryRequest) -> SearchResponse:
     """
     Primary discovery endpoint.
     Parses unstructured user input into structured intent, applies Delhi-NCR NGT statutory rules,
-    enriches with compound resale depreciation & 140-point inspection summaries, and returns ranked cars.
+    enriches with compound resale depreciation & published inspection summaries, and returns ranked cars.
     """
     clean_query = _clean_query(request)
     try:
