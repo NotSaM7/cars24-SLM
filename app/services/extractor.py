@@ -682,6 +682,26 @@ def _correct_spelling(query, catalog, suggestions=None):
     return re.sub(r"\b[a-zA-Z]+\b", lambda m: corrections.get(m[0].lower(), m[0]), query)
 
 
+def groq_json(prompt: str, query: str, api_key: str, model: str) -> dict:
+    response = requests.post(
+        GROQ_API_URL,
+        headers={"Authorization": f"Bearer {api_key}"},
+        json={
+            "model": model,
+            "messages": [
+                {"role": "system", "content": prompt},
+                {"role": "user", "content": query},
+            ],
+            "response_format": {"type": "json_object"},
+            "temperature": 0.1,
+        },
+        timeout=4.0,
+    )
+    if response.status_code != 200:
+        raise ValueError(f"Groq returned HTTP {response.status_code}")
+    return json.loads(response.json()["choices"][0]["message"]["content"])
+
+
 def extract_intent(
     query: str,
     force_mock: bool = False,
@@ -713,38 +733,10 @@ def extract_intent(
         return UserCarIntent(**{**fields, "primary_purpose": purpose},
                              raw_query=clean_query, extraction_source="groq_slm")
 
-    # The registration-life grammar is explicit. Keep it separate from the model's
-    # interpretation of phrases such as "for 2 years" as an ownership period.
-    has_remaining_filter = "min_remaining_years" in rule_data or "max_remaining_years" in rule_data
-    if not force_mock and api_key and not has_remaining_filter:
+    if not force_mock and api_key:
         try:
-            logger.info("Attempting SLM extraction via Groq cloud API (%s)...", selected_model)
-            response = requests.post(
-                GROQ_API_URL,
-                headers={
-                    "Authorization": f"Bearer {api_key}",
-                    "Content-Type": "application/json"
-                },
-                json={
-                    "model": selected_model,
-                    "messages": [
-                        {"role": "system", "content": EXTRACTION_SYSTEM_PROMPT},
-                        {"role": "user", "content": clean_query}
-                    ],
-                    "response_format": {"type": "json_object"},
-                    "temperature": 0.1
-                },
-                timeout=4.0
-            )
-            if response.status_code == 200:
-                payload = response.json()
-                content = payload["choices"][0]["message"]["content"]
-                return merge_cloud_intent(json.loads(content))
-            else:
-                logger.warning(
-                    "Groq API returned status %d: %s. Falling back to local parser.",
-                    response.status_code, response.text
-                )
+            parsed = groq_json(EXTRACTION_SYSTEM_PROMPT, clean_query, api_key, selected_model)
+            return merge_cloud_intent(parsed)
         except Exception as exc:
             logger.warning("Groq SLM call failed with error: %s. Falling back to local parser.", exc)
 
