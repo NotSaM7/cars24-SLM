@@ -10,14 +10,9 @@ from typing import Dict, Any, List, Optional
 
 def predict_resale_and_depreciation(
     current_price_inr: int,
-    reg_year: int,
     make: str,
-    model: str,
     tenure_years: int = 1,
-    km_driven: int = 0,
     liquidity_tier: Optional[str] = None,
-    fuel_type: str = "Petrol",
-    is_ncr: bool = False
 ) -> Dict[str, Any]:
     """
     Calculates estimated resale price after user's tenure, monthly depreciation cost,
@@ -76,16 +71,12 @@ def predict_resale_and_depreciation(
     }
 
 
-# Backwards compatibility alias
-predict_resale_and_tco = predict_resale_and_depreciation
-
 
 def summarize_inspection_report(
     tyre_life_pct: int,
     engine_health: str,
     scratches: int,
     non_accidental_cert: bool | int,
-    car_title: Optional[str] = None
 ) -> Dict[str, Any]:
     """
     Translates raw 140-point inspection checkmarks into 2-3 plain-English bullet points,
@@ -180,7 +171,3 @@ def summarize_inspection_report(
         "highlights": highlights,
         "maintenance_flags": maintenance_flags
     }
-
-
-# Backwards compatibility alias
-summarize_inspection = summarize_inspection_report

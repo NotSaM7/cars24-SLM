@@ -8,7 +8,7 @@ import os
 import sqlite3
 import json
 import logging
-from typing import List, Optional, Dict, Any, Tuple
+from typing import List, Optional, Dict, Tuple
 from app.schemas.intent import UserCarIntent
 from app.schemas.response import (
     VehicleCard,
@@ -21,9 +21,7 @@ from app.core.rules import evaluate_vehicle_validity, PURPOSE_CRITERIA, is_ncr_r
 from app.core.search_text import contains_phrase, normalize, normalize_city, normalize_make, normalize_model
 from app.core.analytics import (
     predict_resale_and_depreciation,
-    predict_resale_and_tco,
     summarize_inspection_report,
-    summarize_inspection
 )
 from app.services.extractor import extract_intent
 
@@ -152,83 +150,44 @@ def search_vehicles(
         car_city = car["city"]
         car_in_ncr = is_ncr_region(car_city)
 
+        def exclude(reason: str) -> None:
+            excluded_vehicles.append(ExcludedVehicle(
+                car_id=car_id, title=title, reg_year=reg_year, fuel_type=fuel_type,
+                price_inr=price_inr, exclusion_reason=reason
+            ))
+
         # 1. Filter: Budget Check
         if intent.max_budget_inr is not None and (
             price_inr > intent.max_budget_inr
             or (intent.max_budget_exclusive and price_inr == intent.max_budget_inr)
         ):
-            excluded_vehicles.append(
-                ExcludedVehicle(
-                    car_id=car_id,
-                    title=title,
-                    reg_year=reg_year,
-                    fuel_type=fuel_type,
-                    price_inr=price_inr,
-                    exclusion_reason=f"Exceeds max budget of ₹{intent.max_budget_inr:,} (price: ₹{price_inr:,})"
-                )
-            )
+            exclude(f"Exceeds max budget of ₹{intent.max_budget_inr:,} (price: ₹{price_inr:,})")
             continue
 
         if intent.min_budget_inr is not None and (
             price_inr < intent.min_budget_inr
             or (intent.min_budget_exclusive and price_inr == intent.min_budget_inr)
         ):
-            excluded_vehicles.append(
-                ExcludedVehicle(
-                    car_id=car_id,
-                    title=title,
-                    reg_year=reg_year,
-                    fuel_type=fuel_type,
-                    price_inr=price_inr,
-                    exclusion_reason=f"Below min budget of ₹{intent.min_budget_inr:,}"
-                )
-            )
+            exclude(f"Below min budget of ₹{intent.min_budget_inr:,}")
             continue
 
         # 2. Filter: Transmission preference (if user explicitly specified)
         if intent.preferred_transmission and transmission.lower() != intent.preferred_transmission.lower():
-            excluded_vehicles.append(
-                ExcludedVehicle(
-                    car_id=car_id,
-                    title=title,
-                    reg_year=reg_year,
-                    fuel_type=fuel_type,
-                    price_inr=price_inr,
-                    exclusion_reason=f"Transmission mismatch: required {intent.preferred_transmission}, car is {transmission}"
-                )
-            )
+            exclude(f"Transmission mismatch: required {intent.preferred_transmission}, car is {transmission}")
             continue
 
         # 3. Filter: Fuel preference (if user explicitly specified)
         if (intent.preferred_fuel_type and fuel_type.casefold() != intent.preferred_fuel_type.casefold()) or (
             allowed_fuels and fuel_type.casefold() not in allowed_fuels
         ) or fuel_type.casefold() in excluded_fuels:
-            excluded_vehicles.append(
-                ExcludedVehicle(
-                    car_id=car_id,
-                    title=title,
-                    reg_year=reg_year,
-                    fuel_type=fuel_type,
-                    price_inr=price_inr,
-                    exclusion_reason=f"Fuel mismatch: {fuel_type} is outside the requested fuel criteria"
-                )
-            )
+            exclude(f"Fuel mismatch: {fuel_type} is outside the requested fuel criteria")
             continue
 
         # 4. Filter: Body style preference (if explicitly specified)
         if (intent.preferred_body_type and body_type.casefold() != intent.preferred_body_type.casefold()) or (
             body_options and body_type.casefold() not in body_options
         ):
-            excluded_vehicles.append(
-                ExcludedVehicle(
-                    car_id=car_id,
-                    title=title,
-                    reg_year=reg_year,
-                    fuel_type=fuel_type,
-                    price_inr=price_inr,
-                    exclusion_reason=f"Body type mismatch: {body_type} is outside the requested body types"
-                )
-            )
+            exclude(f"Body type mismatch: {body_type} is outside the requested body types")
             continue
 
         # 4b. Filter: Specific Model preference (e.g. Swift, Thar, Creta, City, Baleno)
@@ -240,31 +199,13 @@ def search_vehicles(
                 or any(make == option_make and _matches_model(model, option_model)
                        for option_make, option_model in model_options)
             ):
-                excluded_vehicles.append(
-                    ExcludedVehicle(
-                        car_id=car_id,
-                        title=title,
-                        reg_year=reg_year,
-                        fuel_type=fuel_type,
-                        price_inr=price_inr,
-                        exclusion_reason=f"Model mismatch: {car['model']} is outside the requested models"
-                    )
-                )
+                exclude(f"Model mismatch: {car['model']} is outside the requested models")
                 continue
 
         # 4c. Filter: Specific Make/Brand preference (e.g. Maruti, Tata, Mahindra, Honda)
         if requested_make:
             if make != requested_make:
-                excluded_vehicles.append(
-                    ExcludedVehicle(
-                        car_id=car_id,
-                        title=title,
-                        reg_year=reg_year,
-                        fuel_type=fuel_type,
-                        price_inr=price_inr,
-                        exclusion_reason=f"Make mismatch: looking for {intent.preferred_make}, car is {car['make']}"
-                    )
-                )
+                exclude(f"Make mismatch: looking for {intent.preferred_make}, car is {car['make']}")
                 continue
 
         # 4d. NCR cities share a regional inventory. Other cities use their local inventory.
@@ -276,25 +217,13 @@ def search_vehicles(
                 or (buyer_city and normalized_city == normalize_city(buyer_city))
             )
             if not matches_location:
-                excluded_vehicles.append(
-                    ExcludedVehicle(
-                        car_id=car_id,
-                        title=title,
-                        reg_year=reg_year,
-                        fuel_type=fuel_type,
-                        price_inr=price_inr,
-                        exclusion_reason=f"City mismatch: {car_city} is outside the requested locations"
-                    )
-                )
+                exclude(f"City mismatch: {car_city} is outside the requested locations")
                 continue
 
         if keywords and not keywords.issubset(normalize(
             f"{title} {car['make']} {car['model']} {reg_year}"
         ).split()):
-            excluded_vehicles.append(ExcludedVehicle(
-                car_id=car_id, title=title, reg_year=reg_year, fuel_type=fuel_type,
-                price_inr=price_inr, exclusion_reason="Listing text does not match the search."
-            ))
+            exclude("Listing text does not match the search.")
             continue
 
         km = car["km_driven"]
@@ -305,10 +234,7 @@ def search_vehicles(
             or (intent.max_km_driven is not None and km > intent.max_km_driven)
         )
         if outside_vehicle_range:
-            excluded_vehicles.append(ExcludedVehicle(
-                car_id=car_id, title=title, reg_year=reg_year, fuel_type=fuel_type,
-                price_inr=price_inr, exclusion_reason="Outside requested registration year or mileage."
-            ))
+            exclude("Outside requested registration year or mileage.")
             continue
 
         # 5. Core Regulatory Validity Check (Delhi NGT 10/15 year rules)
@@ -330,29 +256,15 @@ def search_vehicles(
             reason = validity.get("warning") if not validity["is_eligible"] else (
                 f"Remaining registration life is {remaining} year(s), outside the requested range."
             )
-            excluded_vehicles.append(
-                ExcludedVehicle(
-                    car_id=car_id,
-                    title=title,
-                    reg_year=reg_year,
-                    fuel_type=fuel_type,
-                    price_inr=price_inr,
-                    exclusion_reason=reason or f"Regulatory restriction: {validity.get('status')}"
-                )
-            )
+            exclude(reason or f"Regulatory restriction: {validity.get('status')}")
             continue
 
         # 6. Analytics: Resale Forecast & TCO
         resale_data = predict_resale_and_depreciation(
             current_price_inr=price_inr,
-            reg_year=reg_year,
             make=car["make"],
-            model=car["model"],
             tenure_years=intent.intended_holding_period_years,
-            km_driven=car["km_driven"],
             liquidity_tier=car.get("liquidity_tier", "High"),
-            fuel_type=fuel_type,
-            is_ncr=assessment_in_ncr
         )
         resale_forecast = ResaleForecast(**resale_data)
 
@@ -362,7 +274,6 @@ def search_vehicles(
             engine_health=car.get("engine_health", "Excellent"),
             scratches=car.get("scratches", 1),
             non_accidental_cert=car.get("non_accidental_cert", 1),
-            car_title=title
         )
         inspection_summary = InspectionSummary(**inspection_data)
 
@@ -467,10 +378,7 @@ def search_vehicles(
         if (intent.required_features and not set(intent.required_features).issubset(car_features)) or (
             intent.excluded_features and not set(intent.excluded_features).isdisjoint(car_features)
         ):
-            excluded_vehicles.append(ExcludedVehicle(
-                car_id=car_id, title=title, reg_year=reg_year, fuel_type=fuel_type,
-                price_inr=price_inr, exclusion_reason="The car does not meet the requested feature criteria."
-            ))
+            exclude("The car does not meet the requested feature criteria.")
             continue
 
         # Feature-Aware Intelligence, Scoring (+25) & Badging

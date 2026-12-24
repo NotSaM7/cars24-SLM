@@ -5,7 +5,7 @@ and maps purchase intents to vehicle specifications.
 """
 
 from datetime import datetime
-from typing import Dict, Any, List, Optional
+from typing import Dict, Any
 
 # Complete list of districts legally defined under National Capital Region (NCR)
 NCR_DISTRICTS = {

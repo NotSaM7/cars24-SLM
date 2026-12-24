@@ -6,9 +6,7 @@ and end-to-end analytics integration in Cars24 SLM.
 import pytest
 from app.core.analytics import (
     predict_resale_and_depreciation,
-    predict_resale_and_tco,
     summarize_inspection_report,
-    summarize_inspection
 )
 from app.services.search import search_by_query, search_vehicles
 from app.schemas.intent import UserCarIntent
@@ -19,9 +17,7 @@ def test_resale_predictor_high_liquidity():
     # Maruti Wagon R: ₹3,75,000 for 2 years tenure
     result = predict_resale_and_depreciation(
         current_price_inr=375000,
-        reg_year=2018,
         make="Maruti Suzuki",
-        model="Wagon R",
         tenure_years=2,
         liquidity_tier="High"
     )
@@ -42,9 +38,7 @@ def test_resale_predictor_moderate_liquidity():
     # Honda City: ₹7,80,000 for 3 years tenure
     result = predict_resale_and_depreciation(
         current_price_inr=780000,
-        reg_year=2019,
         make="Honda",
-        model="City",
         tenure_years=3,
         liquidity_tier="Moderate"
     )
@@ -63,9 +57,7 @@ def test_resale_predictor_asset_floor_and_make_inference():
     # Extremely long tenure on cheap car
     low_val = predict_resale_and_depreciation(
         current_price_inr=60000,
-        reg_year=2010,
         make="Maruti Suzuki",
-        model="800",
         tenure_years=10,
         liquidity_tier=None  # Should infer "High" from Maruti
     )
@@ -75,9 +67,7 @@ def test_resale_predictor_asset_floor_and_make_inference():
     # Inferred Moderate for Tata
     tata_val = predict_resale_and_depreciation(
         current_price_inr=500000,
-        reg_year=2020,
         make="Tata",
-        model="Punch",
         tenure_years=1,
         liquidity_tier=""
     )
@@ -86,9 +76,7 @@ def test_resale_predictor_asset_floor_and_make_inference():
     # Inferred Niche for luxury brand
     bmw_val = predict_resale_and_depreciation(
         current_price_inr=1500000,
-        reg_year=2015,
         make="BMW",
-        model="3 Series",
         tenure_years=1,
         liquidity_tier="Other"
     )
