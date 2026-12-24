@@ -2,7 +2,7 @@
   "framework": "fastapi",
   "functions": {
     "app/main.py": {
-      "includeFiles": "data/inventory.db"
+      "includeFiles": "data/{inventory.db,inspection_reports.json}"
     }
   },
   "rewrites": [

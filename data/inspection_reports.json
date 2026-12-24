@@ -1,0 +1,6264 @@
+{
+  "C24-10000796157": {
+    "findings": [
+      "Tail Light RHS: Tail Light scratches"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10002871171": {
+    "findings": [
+      "Dashboard: Dashboard Noise",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-10003192180": {
+    "findings": [
+      "Bonnet (hood): Slightly dented",
+      "Steering wheel: Horn not functional",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10003275109": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10003476167": {
+    "findings": [
+      "Rear left door: Scratched minor",
+      "Front passenger door: Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10003679102": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Front windshield: Minor spot on windshield",
+      "Right front tyre: Wheel hub cap is missing or damaged"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10003871144": {
+    "findings": [
+      "Interior - 360: ORVM switch has minor damage",
+      "Front passenger door: Paint has faded",
+      "Rear left door: Paint has faded",
+      "Roof: Slightly dented",
+      "Right rear-view mirror: Folding motor not working",
+      "Right tail light: Tail light broken"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10004099183": {
+    "findings": [
+      "Front bumper: Chrome strip damage",
+      "Dicky (Boot door): Boot Carpet not available",
+      "Roof: Slightly dented",
+      "Front windshield: Minor spot on windshield",
+      "Left rear window switch / handle: Power window makes a noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10004890129": {
+    "findings": [
+      "Roof: Slightly dented",
+      "AC Unit: Minor issue in the heater switch"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10005397134": {
+    "findings": [
+      "Front bumper: Tow hook cover is missing, Minor scratches, Size > 1 Inch",
+      "Left A pillar: Paint is slightly faded",
+      "Right B pillar: Slightly dented",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Right headlight: Minor scratches, Indicator Light not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10005579150": {
+    "findings": [
+      "Infotainment system: Front speakers missing / not working"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10005778109": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10006679139": {
+    "findings": [
+      "Right rear-view mirror: Folding motor not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10007299187": {
+    "findings": [
+      "Infotainment system: Reverse camera not working",
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10008378155": {
+    "findings": [
+      "Left tail light: Minor damage, Minor scratches",
+      "Front windshield: Noise From Wiper System, Minor spot on windshield",
+      "Rear windshield: Noise From Wiper System"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10008677188": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10008896100": {
+    "findings": [
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10009573162": {
+    "findings": [
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Right fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10009598131": {
+    "findings": [
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Left tail light: Minor damage",
+      "Front windshield: Front wiper rubber needs replacement",
+      "AC Unit: AC Filter Dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10010071128": {
+    "findings": [
+      "Driver-side door: Scratched minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10010472109": {
+    "findings": [
+      "Front passenger door: Slightly dented, Minor Scratches",
+      "Rear left door: Paint has faded",
+      "Right rear door: Slightly Dented",
+      "Left fender: Minor scratches",
+      "Left quarter panel: Slightly dented",
+      "Right quarter panel: Slightly dented",
+      "Front windshield: Minor damage, Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10011073143": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Left fender: Minor scratches",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10011978123": {
+    "findings": [
+      "Right rear-view mirror: Minor folding noise"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10012378143": {
+    "findings": [
+      "Right rear-view mirror: Minor scratches",
+      "Instrument cluster: Non-critical warning light is on",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10015477153": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Right headlight: Faded",
+      "Infotainment system: Front speakers missing / not working, Rear speakers missing / not working",
+      "Dashboard: CNG switch not functional",
+      "Flooring: Central console trim is loose",
+      "AC Unit: AC cooling is less effective",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10015779101": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Bonnet (hood): Bonnet stay rod lock is damaged but supports the bonnet",
+      "Left tail light: Minor damage",
+      "Ceiling: Roof lining minor dirty",
+      "Lock system: Door Handle LHS Rear chrome rusted"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10016193127": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Right headlight: Clamp has minor damage",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10016273198": {
+    "findings": [
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10016778100": {
+    "findings": [
+      "Left fender: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10017275164": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Right quarter panel: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10017492120": {
+    "findings": [
+      "Engine: Engine cover missing"
+    ],
+    "flags": [
+      "Engine & Transmission",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10017893149": {
+    "findings": [
+      "Right headlight: Scratches minor / faded minor",
+      "Dicky (Boot door): Boot shocker is weak"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10018640743": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches",
+      "Left fender: Minor scratches",
+      "Right fender: Minor scratches",
+      "Bonnet (hood): Minor scratches",
+      "Left quarter panel: Minor scratches",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10018975142": {
+    "findings": [
+      "Road Test Drive: Steering column noise",
+      "Right fender: Slightly dented",
+      "Left A pillar: Paint is slightly faded",
+      "Right A pillar: Slightly dented, Paint is slightly faded",
+      "Roof: Slightly dented",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10018978151": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches",
+      "Left fender: Minor scratches",
+      "Flooring: Floor mat is missing or torn",
+      "Gear lever: Hand brake lever cover torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10019172110": {
+    "findings": [
+      "Rear left door: Slightly dented, Minor scratches",
+      "Right fender: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10019195177": {
+    "findings": [
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10020074145": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches",
+      "Left headlight: Minor scratches",
+      "Right front window switch / handle: Switch/handle not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10020963727": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Left headlight: Faded, Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10021077115": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches, LHS Rear Reflector Broken",
+      "Dicky (Boot door): Parcel tray missing, Slightly rusted, Minor scratches",
+      "Boot floor: Slight discoloration",
+      "Front windshield: Minor spot on windshield, within 1 in,ch range of the blacked edge; not open ended"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10021264762": {
+    "findings": [
+      "Front passenger door: Trim damaged",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10021270144": {
+    "findings": [
+      "Driver-side door: Scratched minor",
+      "Right headlight: Parking light bulb is fused",
+      "Infotainment system: Reverse Camera Display Blurred"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10021371170": {
+    "findings": [
+      "Front bumper: Bumper chrome strip damage",
+      "Right rear door: Slightly dented",
+      "Dicky (Boot door): Trim lock has minor damage",
+      "Right fender: Lining loose",
+      "Right front tyre: Mudfalps Broken",
+      "AC Unit: Front vent has minor damage, Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-10022478102": {
+    "findings": [
+      "Front passenger door: Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10022773197": {
+    "findings": [
+      "Front windshield: Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10022777132": {
+    "findings": [
+      "Left front tyre: Wheel hub cap is missing or damaged",
+      "Right front tyre: Wheel hub cap is missing or damaged",
+      "Left rear tyre: Wheel hub cap is missing or damaged",
+      "Right rear tyre: Wheel hub cap is missing or damaged"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10022976128": {
+    "findings": [
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10024277122": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10025770153": {
+    "findings": [
+      "Instrument cluster: Low fuel warning is on, Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)",
+      "Brakes: Major Worn out"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10025977142": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10026270122": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10026595148": {
+    "findings": [
+      "Left tail light: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10026890141": {
+    "findings": [
+      "Dicky (Boot door): Boot space light has minor damage, Slightly dented, Boot door chrome is broken",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10027273154": {
+    "findings": [
+      "Dicky (Boot door): Monogram missing / broken"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10028372146": {
+    "findings": [
+      "Driver-side door: Paint has faded, Minor scratches",
+      "Rear windshield: Rear wiper blade is broken or rusted"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10029573149": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10030473192": {
+    "findings": [
+      "Driver-side door: Minor scratches, Slightly dented",
+      "Roof: Slightly dented",
+      "Left tail light: Minor damage",
+      "Driver seat: Armrest has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10031071132": {
+    "findings": [
+      "Dicky (Boot door): Slightly rusted",
+      "Right fender: Lining loose",
+      "Spare wheel: Spare tyre has major damage",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter",
+      "Third-row left seat: Armrest has minor damage",
+      "Steering wheel: Horn not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10031076152": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Front bumper: Minor damage",
+      "Rear bumper: Minor scratches",
+      "Left headlight: Faded",
+      "Front windshield: Front wiper rubber needs replacement"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10031671189": {
+    "findings": [
+      "Front passenger door: COMPLEETLY Broken & NOT PRESENT",
+      "Rear left door: Minor scratches",
+      "Driver-side door: Paint has faded",
+      "Right rear door: Trim damaged, Hinges are slightly loose.",
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken, Parcel tray missing, Boot trim is broken",
+      "Left quarter panel: Fuel lid lock has slight discoloration",
+      "Roof: Antenna Broken, Slightly dented",
+      "Front windshield: Minor spot on windshield",
+      "Ceiling: Roof lining minor dirty",
+      "Dashboard: Dashboard minor damage, Cup holder minor damage, Minor scratches, CNG switch not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10032175155": {
+    "findings": [
+      "Front passenger door: Slightly dented",
+      "Front bumper: Minor damage",
+      "Rear bumper: Rear bumper has an external repair",
+      "Dicky (Boot door): Minor scratches",
+      "Left rear-view mirror: Indicator light has minor damage"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10032472106": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10034699156": {
+    "findings": [
+      "Right rear-view mirror: Minor scratches",
+      "Flooring: Floor mat is missing or torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10035175173": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10035199128": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Left front tyre: Tyre has a minor cut or chip",
+      "Right front tyre: Tyre tread is below 1 mm"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-10035871173": {
+    "findings": [
+      "Rear left door: Minor scratches",
+      "Driver-side door: Slightly dented",
+      "Dicky (Boot door): Minor scratches, Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10036573105": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10037178104": {
+    "findings": [
+      "Front passenger door: Paint has faded",
+      "Driver-side door: Slightly dented",
+      "Front windshield: Wiper nozzle not functional",
+      "Spare wheel: Spare tyre has major damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10039172159": {
+    "findings": [
+      "Front windshield: Minor damage",
+      "Spare wheel: Spare tyre has major damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10039478182": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Right headlight: Minor scratches",
+      "Front windshield: Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10039912194": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10040474194": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10040494106": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10040777120": {
+    "findings": [
+      "Driver-side door: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10041695104": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10041871108": {
+    "findings": [
+      "AC Unit: Damaged vent, Direction switch hard"
+    ],
+    "flags": [
+      "Air-Conditioning"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10041978133": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Infotainment system: Front speakers missing / not working, Rear speakers missing / not working",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10042972157": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Roof: Antenna Broken",
+      "Engine: Diesel Tuning box - external device installed"
+    ],
+    "flags": [
+      "Exteriors",
+      "Engine & Transmission",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10043096158": {
+    "findings": [
+      "Front bumper: Tow hook cover is missing",
+      "Rear bumper: Slightly dented",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Left fender: Slightly dented",
+      "Front windshield: Minor spot on windshield",
+      "Dashboard: CNG switch not functional",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10044175176": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10044672108": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right quarter panel: Minor scratches, Lining is missing",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10044706713": {
+    "findings": [
+      "AC Unit: Damaged vent, Damaged vent",
+      "Flooring: Mat missing",
+      "Front windshield: Minor spot / scratch",
+      "Driver-side door: Scratched minor",
+      "Left rear-view mirror: Scratches",
+      "Right fender: Fender Scratched",
+      "Driver-side door: Minor scratches",
+      "Bonnet (hood): Slightly dented",
+      "Rear windshield: Rear wiper blade is broken or rusted"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10045879138": {
+    "findings": [
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10046079122": {
+    "findings": [
+      "Boot floor: Slight discoloration",
+      "Right rear-view mirror: Mirror has minor damage",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10047170149": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10047570147": {
+    "findings": [
+      "Right fender: Fender Scratched",
+      "Rear left door: Minor scratches",
+      "Driver-side door: Paint has faded, Minor scratches",
+      "Right rear door: Paint has faded, Minor scratches",
+      "Left fender: Slightly dented, Minor scratches",
+      "Left quarter panel: Minor scratches",
+      "Left rear-view mirror: ORVM knob broken and not working, ORVM motor makes a noise",
+      "Right rear-view mirror: Minor noise",
+      "Front windshield: Front wiper rubber needs replacement",
+      "Ceiling: Roof lining minor dirty",
+      "Right front window switch / handle: Power window makes minor noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10049277131": {
+    "findings": [
+      "Rear left door: Slightly dented",
+      "Dicky (Boot door): Slightly dented",
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10049872146": {
+    "findings": [
+      "Flooring: Mat missing",
+      "Left headlight: Minor scratched / minor faded",
+      "Front windshield: Minor spot / scratch",
+      "Right running board: Running Board Minor Scratched",
+      "Front passenger door: Scratched",
+      "Bonnet (hood): Minor scratches",
+      "Right headlight: Faded"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10050373125": {
+    "findings": [
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Left headlight: Clamp has minor damage",
+      "Right tail light: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10051174103": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Right rear-view mirror: Minor noise",
+      "Front windshield: Minor damage, Minor spot on windshield",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10051395100": {
+    "findings": [
+      "Front left seat (passenger seat): Seat cover minor torn"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10051696136": {
+    "findings": [
+      "Front passenger door: Minor Scratches",
+      "Right front suspension: Strut noise, Excessive Bouncing"
+    ],
+    "flags": [
+      "Exteriors",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10052470104": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Left fender: Slightly dented, Minor scratches",
+      "Right fender: Slightly dented, Minor scratches",
+      "Bonnet (hood): Minor scratches",
+      "Roof: Roof damaged/repaired"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10053576110": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right rear door: Minor scratches",
+      "Front bumper: Repaired",
+      "Left tail light: Tail light broken"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10053778133": {
+    "findings": [
+      "Bonnet (hood): Minor scratches",
+      "Left headlight: Minor scratches",
+      "Right tail light: Number plate light bulb is fused, Minor scratches",
+      "Ceiling: Roof lining minor dirty",
+      "Left front window switch / handle: Switch/handle not functional, Power window makes minor noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10054893184": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10055174156": {
+    "findings": [
+      "Infotainment system: Front speakers missing / not working",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Electricals & Interior"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10055470124": {
+    "findings": [
+      "Dicky (Boot door): Slightly rusted",
+      "Boot floor: Slight discoloration",
+      "Roof: >3 inch diameter",
+      "Left rear-view mirror: Mirror motor not working",
+      "Left front tyre: Tyre tread is below 1 mm"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10055775103": {
+    "findings": [
+      "Left running board: Slightly dented",
+      "Right rear-view mirror: Minor noise",
+      "Lock system: Door Handle RHS Front Sensor not working, Door Handle LHS Front Sensor not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10055797157": {
+    "findings": [
+      "Left fender: Lining missing",
+      "Right fender: Lining missing",
+      "Ceiling: Roof lining minor dirty",
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10055972129": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented, Boot door chrome is broken, Slightly rusted",
+      "Boot floor: Slightly dented",
+      "Right headlight: Clamp has minor damage",
+      "Right tail light: Tail light broken",
+      "Infotainment system: Reverse camera not working, MP3 player - Not Working, Not working, Music system missing",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10056878191": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Driver-side door: Minor scratches",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Boot floor: Slight discoloration",
+      "Left A pillar: Minor scratches",
+      "Left headlight: Minor scratches, Minor damage",
+      "Front windshield: Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10056975122": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10057872136": {
+    "findings": [
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Infotainment system: Reverse Camera Display Blurred"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10059677175": {
+    "findings": [
+      "Rear bumper: RHS Rear Reflector Broken",
+      "Dicky (Boot door): Jack missing",
+      "Dashboard: Dashboard Noise",
+      "Right front window switch / handle: Power window makes minor noise, Window glass alignment not proper",
+      "Right rear window switch / handle: Switch/handle not functional",
+      "AC Unit: AC cooling is less effective",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10059777150": {
+    "findings": [
+      "Instrument cluster: MIL light  due to CNG outside fitment",
+      "Lock system: Remote key not working",
+      "Steering wheel: Sound system control not functional",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-10060376122": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10060879106": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10061177179": {
+    "findings": [
+      "Left rear-view mirror: Orvm Motor Noise"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10061691107": {
+    "findings": [
+      "Front bumper: Minor damage, Minor scratches, Fins broken",
+      "Rear bumper: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10062765781": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Left rear-view mirror: Cover has minor damage, Trim missing",
+      "Left headlight: Faded, Clamp has minor damage",
+      "Right headlight: Minor scratches",
+      "Left tail light: Reverse gear light not functional",
+      "Right tail light: Parking light bulb is fused"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10063096141": {
+    "findings": [
+      "Rear left door: Slightly dented, Hinges are slightly loose.",
+      "Driver-side door: Slightly dented",
+      "Right running board: Slightly dented",
+      "Infotainment system: Music system missing",
+      "Driver seat: Seat cover minor torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-10063473199": {
+    "findings": [
+      "Left headlight: Daytime running light not functional",
+      "Right headlight: Parking light bulb is fused",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)",
+      "Flooring: Very dirty (eg. coolant,window Glass on the floor)",
+      "Transmission: Oil Leakage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Engine & Transmission",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10064572122": {
+    "findings": [
+      "Right rear-view mirror: Minor scratches",
+      "Right headlight: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10064673162": {
+    "findings": [
+      "Driver-side door: Slightly dented",
+      "Left headlight: Minor scratches, Faded",
+      "Front windshield: Noise From Wiper System",
+      "Left fog light: Not fixed properly",
+      "Ceiling: Roof lining minor dirty",
+      "Engine: Air Filter Dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Engine & Transmission",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10065869760": {
+    "findings": [
+      "Left rear-view mirror: Scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10068978103": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10070479137": {
+    "findings": [
+      "Right headlight: Scratches minor / faded minor",
+      "Left headlight: Minor scratched / minor faded",
+      "Front windshield: Minor spot / scratch",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Right rear-view mirror: Scratches",
+      "Left rear-view mirror: Scratches",
+      "Dicky (Boot door): Dicky cover missing",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10070771178": {
+    "findings": [
+      "Dashboard: Dashboard scratched / faded",
+      "Tail Light LHS: Light minor broken",
+      "Left headlight: Minor scratched / minor faded",
+      "Right rear-view mirror: Scratches",
+      "Rear left door: Scratched minor",
+      "Right fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10070871187": {
+    "findings": [
+      "Front passenger door: Slightly dented, Minor Scratches",
+      "Rear left door: Minor scratches",
+      "Driver-side door: Minor scratches",
+      "Right rear door: Slightly dented, Minor scratches",
+      "Dicky (Boot door): Slightly dented",
+      "Left fender: Minor scratches",
+      "Bonnet (hood): Slightly dented, Minor scratches",
+      "Left quarter panel: Minor scratches",
+      "Right quarter panel: Minor scratches",
+      "Right headlight: Minor scratches",
+      "Front windshield: Minor damage",
+      "Left front tyre: Minor crack",
+      "Right front tyre: Minor tyre crack",
+      "Left rear tyre: Minor tyre crack",
+      "Right rear tyre: Minor tyre crack"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10070974108": {
+    "findings": [
+      "Right fender: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10071870146": {
+    "findings": [
+      "Front windshield: Minor spot / scratch"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10072475141": {
+    "findings": [
+      "Rear left door: Slightly dented, Minor scratches",
+      "Driver-side door: Minor scratches, Slightly dented",
+      "Left fender: Minor scratches",
+      "Right fender: Minor scratches",
+      "Left A pillar: Paint is slightly faded",
+      "Right A pillar: Paint is slightly faded",
+      "Left quarter panel: Slightly dented, Minor scratches",
+      "Right quarter panel: Minor scratches",
+      "Right running board: Minor scratches",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Lock system: Door Handle LHS Rear chrome rusted"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10072778189": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "AC Unit: AC panel minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10072872174": {
+    "findings": [
+      "Lock system: Door Handle LHS Rear chrome rusted"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10072979189": {
+    "findings": [
+      "Spare wheel: Spare tyre tread is below 1 mm"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10074794168": {
+    "findings": [
+      "Right rear-view mirror: Scratches",
+      "Left rear-view mirror: Scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10074873135": {
+    "findings": [
+      "Dicky (Boot door): Boot shocker makes a noise",
+      "Left front window switch / handle: Power window makes minor noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 60000
+  },
+  "C24-10074978105": {
+    "findings": [
+      "Front windshield: Minor spot on windshield",
+      "AC Unit: directional Switch not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10076479120": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Infotainment system: Reverse camera not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10077274163": {
+    "findings": [
+      "Right A pillar: Slightly dented",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10078079183": {
+    "findings": [
+      "Front passenger door: Slightly dented, Minor scratches",
+      "Rear left door: Slightly dented",
+      "Right rear door: Paint has faded, Minor scratches",
+      "Boot floor: Slight discoloration",
+      "Right quarter panel: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10078877128": {
+    "findings": [
+      "Dashboard: Dashboard faded",
+      "Bonnet (hood): Bonnet stay rod lock is damaged but supports the bonnet",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10079077124": {
+    "findings": [
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10079095144": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10079871124": {
+    "findings": [
+      "Dicky (Boot door): Boot shocker makes a noise",
+      "Right fender: Slightly dented",
+      "Roof: Slightly dented",
+      "Right rear-view mirror: Mirror has minor damage",
+      "Front windshield: Minor spot on windshield",
+      "Instrument cluster: Non-critical warning light is on",
+      "AC Unit: Rear vent has minor damage, Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10080076103": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10080090147": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10080671168": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10081898109": {
+    "findings": [
+      "Front passenger door: Slight discoloration",
+      "Front windshield: Wiper Blade Broken/Rusted",
+      "Infotainment system: AM/FM Radio - Not Working",
+      "Ceiling: Sun visor cover minor torn",
+      "Steering wheel: Horn pad has a crack but works"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10082173196": {
+    "findings": [
+      "Rear bumper: Minor scratches",
+      "Roof: >3 inch diameter",
+      "Front windshield: Wiper blade not fixed properly, Nozzle alignment"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10082374142": {
+    "findings": [
+      "Right rear-view mirror: Orvm Motor Noise, Scratches",
+      "Rear left door: Dented minor, Scratched minor",
+      "Front passenger door: Minor dented, Scratched",
+      "Left fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10082474138": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10084277147": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10084376161": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10085573118": {
+    "findings": [
+      "Dashboard: CNG switch not functional"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10086697190": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Front bumper: Fins broken",
+      "Left fog light: Cover missing",
+      "Infotainment system: Rear speakers missing / not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10087590188": {
+    "findings": [
+      "Flooring: Mat missing"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10088071187": {
+    "findings": [
+      "Rear bumper: Minor scratches",
+      "Left A pillar: Paint is slightly faded, Slight discoloration",
+      "Left headlight: Daytime running light not functional"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 60000
+  },
+  "C24-10089576109": {
+    "findings": [
+      "Dicky (Boot door): Jack missing"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10089678139": {
+    "findings": [],
+    "flags": [],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10091393130": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10095375173": {
+    "findings": [
+      "Left running board: Running Board Minor Scratched",
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Bonnet (hood): Minor scratches",
+      "Roof: Minor scratches, Roof damaged/repaired",
+      "Front windshield: Minor damage"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10095578143": {
+    "findings": [
+      "Road Test Drive: Steering column noise",
+      "Right rear door: Minor scratches",
+      "Dicky (Boot door): Minor scratches",
+      "Left headlight: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10095971120": {
+    "findings": [
+      "Infotainment system: Mp3 player not working",
+      "Dashboard: Headup display not working",
+      "Ceiling: Vanity mirror / light damage"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-10096571127": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10096576127": {
+    "findings": [
+      "Right rear door: Slightly dented",
+      "Left quarter panel: Slightly dented, Minor scratches",
+      "Right rear-view mirror: Cover has minor damage",
+      "Front windshield: Minor damage",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10096878199": {
+    "findings": [
+      "Left headlight: Minor scratched / minor faded"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10097295102": {
+    "findings": [
+      "Right fender: Lining loose",
+      "Front windshield: Minor damage",
+      "Spare wheel: Spare tyre has major damage",
+      "Infotainment system: Reverse camera not working",
+      "Right front window switch / handle: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": null
+  },
+  "C24-10097978138": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray missing",
+      "Right rear-view mirror: Cover has minor damage, ORVM knob broken and not working",
+      "Right headlight: Minor scratches",
+      "Right tail light: Minor damage",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10098174149": {
+    "findings": [
+      "Right rear door: Minor scratches",
+      "Right fender: Slightly dented, Minor scratches",
+      "Bonnet (hood): Minor scratches",
+      "Left quarter panel: Minor scratches",
+      "Infotainment system: Reverse camera not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10102671199": {
+    "findings": [
+      "Left quarter panel: Minor scratches",
+      "Roof: Slightly dented",
+      "Left rear-view mirror: Minor scratches",
+      "Gear lever: Boot cover slightly torn",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10103396138": {
+    "findings": [
+      "Roof: Slightly dented",
+      "Left rear-view mirror: Mirror motor not working",
+      "Right rear-view mirror: Folding motor not working, Mirror motor not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-10104178163": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10104679157": {
+    "findings": [
+      "Front bumper: Bumper chrome strip damage",
+      "Left rear-view mirror: Minor scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Left headlight: Daytime running light not functional",
+      "Right headlight: Indicator Light not working",
+      "Instrument cluster: Some cluster lights are not working",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10107573153": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right headlight: Minor scratches, Clamp has minor damage",
+      "Front windshield: Minor spot on windshield",
+      "Instrument cluster: Idle Stop/Start not working",
+      "Ceiling: Roof lining minor dirty",
+      "Dashboard: Headlight height adjustment not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10110274128": {
+    "findings": [
+      "Front passenger door: Paint has faded, Minor scratches",
+      "Driver-side door: Slightly dented",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10111178186": {
+    "findings": [
+      "Right fender: Slightly dented",
+      "Left rear-view mirror: ORVM has multiple scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10111992134": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10112273146": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Rear left door: Minor scratches",
+      "Driver-side door: Minor scratches",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken, Boot trim is broken",
+      "Left quarter panel: Minor scratches",
+      "Right running board: Paint has minor damage",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Front windshield: Minor spot on windshield",
+      "Right front tyre: Minor tyre crack",
+      "Infotainment system: Reverse camera not working",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10115018192": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10115617196": {
+    "findings": [
+      "Right quarter panel: Slightly dented",
+      "Left front tyre: Minor crack, Tyre tread is below 1 mm",
+      "Right front tyre: Minor tyre crack, Tyre tread is below 1 mm",
+      "Right rear tyre: Minor tyre crack",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10115776159": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Roof: Roof minor rusted",
+      "Combination switch: Headlights Switch not working",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10120179142": {
+    "findings": [
+      "Right running board: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10120979154": {
+    "findings": [
+      "Roof: Sunroof / Moonroof-Motor / Control module noise but working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10121073105": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Bonnet (hood): Bonnet stay rod lock is damaged but supports the bonnet"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10122297131": {
+    "findings": [
+      "Driver-side door: Door handle has minor damage",
+      "Right rear door: Paint has faded",
+      "Dicky (Boot door): Slightly dented, Minor scratches",
+      "Right fender: Minor scratches, Slightly dented",
+      "Bonnet (hood): Slightly dented",
+      "Left running board: Minor scratches",
+      "Right running board: Minor scratches",
+      "Right rear-view mirror: Cover has minor damage",
+      "Left front tyre: Wheel hub cap is missing or damaged"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10123276138": {
+    "findings": [
+      "Roof: Beading has minor damage",
+      "Left headlight: Faded, Minor scratches",
+      "Right headlight: Faded, Minor scratches",
+      "Front windshield: Minor spot on windshield",
+      "Ceiling: Roof lining minor dirty",
+      "Right front window switch / handle: Power window makes minor noise",
+      "AC Unit: AC cooling is less effective, Car heater not working",
+      "Brakes: Pins worn out"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10123374122": {
+    "findings": [
+      "Instrument cluster: MIL light  due to CNG outside fitment, Non-critical warning light is on"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10129077100": {
+    "findings": [
+      "Front windshield: Minor spot / scratch",
+      "Driver-side door: Scratched minor",
+      "Left rear-view mirror: Scratches",
+      "Ceiling: Vanity mirror is broken",
+      "Dashboard: Ambient light not functional",
+      "Lock system: Remote key not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10133373104": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Roof: Beading has minor damage",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10134074182": {
+    "findings": [
+      "Driver-side door: Cladding has minor damage",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)",
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10136375117": {
+    "findings": [
+      "Front passenger door: Paint has faded, Trim has minor damage",
+      "Left front tyre: Tyre wear",
+      "Right front tyre: Tyre wear",
+      "Right rear tyre: Tyre wear",
+      "Instrument cluster: Non-critical warning light is on",
+      "Lock system: Mechanical key missing, Door lock knob has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10136772122": {
+    "findings": [
+      "Left quarter panel: Slightly dented",
+      "Right quarter panel: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10136877121": {
+    "findings": [
+      "Front passenger door: Slightly dented",
+      "Dicky (Boot door): Slightly dented",
+      "Driver seat: Seat minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10138376150": {
+    "findings": [
+      "Front bumper: Bumper scratched",
+      "Front bumper: Minor damage, Minor scratches",
+      "Left rear-view mirror: Cover has minor damage",
+      "Front windshield: Rubber blade broken or missing",
+      "Infotainment system: Front speakers missing / not working",
+      "Steering wheel: Horn not functional",
+      "Left front window switch / handle: Window making noise/ moving slow, Power window makes minor noise",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10138477102": {
+    "findings": [
+      "Left headlight: Minor scratches, LED not working"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10141371127": {
+    "findings": [],
+    "flags": [],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10143276145": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right rear door: Minor scratches",
+      "Bonnet (hood): Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10146979124": {
+    "findings": [
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Electricals & Interior"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10147579179": {
+    "findings": [
+      "Rear left door: Slightly dented",
+      "Left quarter panel: Quarter Panel damaged/repaired",
+      "Front windshield: Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10148590127": {
+    "findings": [
+      "Steering wheel: Sound system control not functional",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10150374107": {
+    "findings": [
+      "Roof: Slightly dented",
+      "Left rear-view mirror: Folding motor not working",
+      "Ceiling: Rear view mirror minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10154371134": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Right rear door: Minor scratches",
+      "Roof: Sunroof / Moonroof-Motor / Control module noise but working",
+      "Right tail light: Faded",
+      "Ceiling: Roof lining minor dirty",
+      "Steering wheel: Cluster meter control is broken",
+      "AC Unit: Rear vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10155871134": {
+    "findings": [
+      "Front windshield: Noise From Wiper System",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10155875169": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches",
+      "Right rear tyre: Wheel hub cap is missing or damaged"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 60000
+  },
+  "C24-10157879122": {
+    "findings": [
+      "Front windshield: Wiper bottle cap missing, Front wiper rubber needs replacement",
+      "Left front tyre: Tyre wear",
+      "Right front tyre: Tyre wear",
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-10158673169": {
+    "findings": [
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Left front tyre: Mudfalps Broken"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10159573125": {
+    "findings": [
+      "Rear left door: Paint has faded, Hinges are slightly loose.",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10159871168": {
+    "findings": [
+      "Bonnet (hood): Minor scratches",
+      "Left headlight: Minor scratches",
+      "Front windshield: Noise From Wiper System, Minor spot on windshield",
+      "Infotainment system: Reverse Camera Display Blurred"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10161273133": {
+    "findings": [
+      "Front windshield: Minor spot on windshield, Wiper blade not fixed properly, Noise From Wiper System"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10164078177": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented, Boot shocker makes a noise",
+      "Right quarter panel: Slightly dented",
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10165675108": {
+    "findings": [
+      "Dicky (Boot door): Boot floor cover is damaged",
+      "Engine: Air Filter Dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Engine & Transmission",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10165678168": {
+    "findings": [
+      "Left fender: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10167196109": {
+    "findings": [
+      "Right C pillar: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10168974149": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10172371194": {
+    "findings": [
+      "Infotainment system: Reverse Camera Display Blurred"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10174976121": {
+    "findings": [
+      "Front bumper: Bumper scratched",
+      "Rear left door: Door visor damaged",
+      "Left rear-view mirror: Mirror broken, Slight misalignment",
+      "AC Unit: AC cooling is less effective",
+      "Brakes: Major Worn out"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10175477117": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10183376102": {
+    "findings": [
+      "Front windshield: Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10185070176": {
+    "findings": [
+      "Left headlight: Minor scratched / minor faded",
+      "Front windshield: Minor spot / scratch",
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Driver-side door: Scratched minor"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10187772137": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Driver-side door: Slightly dented",
+      "Right rear door: Slightly Dented",
+      "Dicky (Boot door): Size <= 2 inch, Slightly dented",
+      "Front windshield: Minor spot on windshield",
+      "Right front window switch / handle: Switch/handle not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10188275114": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10193874150": {
+    "findings": [
+      "Driver-side door: Slightly rusted, Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10193973162": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Steering wheel: Sound system control not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10194377155": {
+    "findings": [
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10196174160": {
+    "findings": [
+      "Dicky (Boot door): Tool missing",
+      "Front windshield: Wiper nozzle not functional"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10218878137": {
+    "findings": [
+      "Front passenger door: Quarter Glass-Dark Glass Film on windows, Hinges are slightly loose",
+      "Driver-side door: Quarter Glass-Dark Glass Film on windows, Hinges are slightly loose",
+      "Left headlight: Minor scratches, Minor damage",
+      "Right headlight: Minor scratches, Minor damage",
+      "Front windshield: Noise From Wiper System, Minor spot on windshield",
+      "Right front window switch / handle: Minor damage, Window making noise/ moving slow, Window glass alignment not proper, Power window makes minor noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10245979140": {
+    "findings": [
+      "Left rear-view mirror: ORVM motor makes a noise, ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10267470124": {
+    "findings": [
+      "Dicky (Boot door): Dicky Scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10288979144": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10302474156": {
+    "findings": [
+      "Right rear door: Paint has faded",
+      "Roof: <3 inch diameter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-10306176103": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Rear left door: Minor scratches",
+      "Driver-side door: Minor scratches",
+      "Right rear door: Minor scratches",
+      "Dicky (Boot door): Minor scratches",
+      "Right fender: Minor scratches",
+      "Left quarter panel: Minor scratches",
+      "Right quarter panel: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10328978154": {
+    "findings": [
+      "Rear left door: Minor scratches",
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Dicky (Boot door): Minor scratches, Slightly rusted",
+      "Bonnet (hood): Minor scratches",
+      "Right A pillar: Minor scratches",
+      "Left quarter panel: Minor scratches",
+      "Roof: Minor scratches, Slightly dented",
+      "Right rear-view mirror: Indicator light not working, Minor scratches",
+      "Left headlight: Minor scratches",
+      "Right headlight: Faded, Minor scratches",
+      "Infotainment system: Display has spot on screen",
+      "Dashboard: Dashboard trim missing"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10333378144": {
+    "findings": [
+      "Rear left door: Minor scratches",
+      "Driver-side door: Minor scratches",
+      "Right rear door: Minor scratches",
+      "Dicky (Boot door): Slightly dented",
+      "Right fender: Minor scratches",
+      "Bonnet (hood): Slightly dented, Minor scratches, Cowl vent panel has minor damage",
+      "Roof: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10343076113": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10370375151": {
+    "findings": [
+      "Right fender: Slightly dented",
+      "Right headlight: Faded",
+      "Left tail light: Parking light bulb is fused",
+      "Right tail light: Parking light bulb is fused",
+      "Infotainment system: Parking sensor not working",
+      "AC Unit: directional Switch not functional",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10377094168": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)",
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10500579140": {
+    "findings": [
+      "Left headlight: Minor scratches",
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10503978132": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Right fender: Slightly dented",
+      "Right running board: Slight misalignement, Cladding has minor damage",
+      "Left rear-view mirror: ORVM has multiple scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10506773165": {
+    "findings": [
+      "Ceiling: Roof handle cap missing",
+      "Right headlight: Scratches minor / faded minor",
+      "Left headlight: Minor scratched / minor faded",
+      "Front windshield: Minor spot / scratch",
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Right rear-view mirror: Scratches",
+      "Rear left door: Scratched minor",
+      "Right rear door: Scratched minor",
+      "Driver-side door: Scratched minor",
+      "Left rear-view mirror: Scratches",
+      "Dicky (Boot door): Dicky Scratched",
+      "Front passenger door: Scratched",
+      "Left fender: Fender Scratched",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10512979146": {
+    "findings": [
+      "Flooring: Mat missing",
+      "Left headlight: Minor scratched / minor faded",
+      "Front windshield: Minor spot / scratch",
+      "Right rear-view mirror: Scratches",
+      "Left rear-view mirror: Scratches",
+      "Dicky (Boot door): Dicky Scratched",
+      "Left fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10514178131": {
+    "findings": [
+      "Brakes: Pins worn out"
+    ],
+    "flags": [
+      "Steering, Suspension & Brakes"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10517173138": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10522472188": {
+    "findings": [
+      "Front passenger door: Slightly dented",
+      "Driver-side door: Minor scratches",
+      "Front bumper: Slightly dented",
+      "Left headlight: LED not working"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10522975172": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10523677166": {
+    "findings": [
+      "Right rear-view mirror: Scratches",
+      "Left rear-view mirror: Scratches",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10526095101": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10529970140": {
+    "findings": [
+      "Driver-side door: Trim has minor damage",
+      "Right rear-view mirror: Minor folding noise, Minor scratches",
+      "Left headlight: Minor scratches",
+      "Left tail light: Parking light bulb is fused",
+      "Right tail light: Number plate light bulb is broken or missing",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10530076101": {
+    "findings": [
+      "Left headlight: Parking light bulb is fused, Minor scratches",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10536095159": {
+    "findings": [
+      "Gear lever: Gear Knob faded",
+      "Tail Light LHS: Tail Light scratches",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Front passenger door: Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10536579154": {
+    "findings": [
+      "Right A pillar: Slightly dented",
+      "AC Unit: Front vent has minor damage, Minor issues in the main switch"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-10542278126": {
+    "findings": [
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Right rear-view mirror: Scratches",
+      "Right rear door: Scratched minor",
+      "Driver-side door: Scratched minor",
+      "Left rear-view mirror: Scratches",
+      "Right fender: Fender Scratched",
+      "Left fender: Fender Scratched",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10552498184": {
+    "findings": [
+      "Instrument cluster: Low fuel warning is on, Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10554274188": {
+    "findings": [
+      "Right headlight: Scratches minor / faded minor",
+      "Left headlight: Minor scratched / minor faded",
+      "Right quarter panel: Quarter Panel Scratched Minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10555160729": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10556879100": {
+    "findings": [
+      "Right rear door: Scratched minor",
+      "Driver-side door: Scratched minor",
+      "Right fender: Fender Scratched",
+      "Dicky (Boot door): Dicky Scratched",
+      "Left fender: Fender Scratched",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10559494124": {
+    "findings": [
+      "AC Unit: Damaged vent",
+      "Left headlight: Minor scratched / minor faded",
+      "Bonnet (hood): Minor scratched",
+      "Right rear door: Minor scratches",
+      "Bonnet (hood): Slightly dented, Minor scratches",
+      "Front windshield: Wiper nozzle not functional",
+      "Right front window switch / handle: Switch/handle not functional, Window making noise/ moving slow"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10561870163": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10562972129": {
+    "findings": [
+      "Front windshield: Minor spot / scratch",
+      "Right rear door: Scratched minor",
+      "Driver-side door: Scratched minor, Scratched minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10564974184": {
+    "findings": [
+      "Right headlight: Scratches minor / faded minor"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10572799106": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Rear bumper: Slightly dented, Minor scratches",
+      "Dicky (Boot door): Boot shocker makes a noise",
+      "Roof: Antenna Broken",
+      "Right rear-view mirror: Minor scratches",
+      "Right headlight: Minor scratches",
+      "Front windshield: Noise From Wiper System",
+      "AC Unit: Minor issue in the heater switch, Car heater not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10578877141": {
+    "findings": [
+      "Right rear-view mirror: Scratches",
+      "Left rear-view mirror: Scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10580774106": {
+    "findings": [
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10584478143": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10585476146": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right headlight: LED not working",
+      "Right front window switch / handle: Power window makes minor noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10588778125": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10590274137": {
+    "findings": [
+      "Front windshield: Noise From Wiper System, Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10592079145": {
+    "findings": [
+      "Left rear tyre: Minor tyre crack"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-10592874153": {
+    "findings": [
+      "Rear left door: Door handle has minor damage",
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Right rear-view mirror: Cover has minor damage",
+      "Infotainment system: Music system not functional",
+      "Steering wheel: Horn not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10593491160": {
+    "findings": [
+      "Right fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-10595572105": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-10596274179": {
+    "findings": [
+      "AC Unit: Damaged vent",
+      "Flooring: Mat missing",
+      "Driver-side door: Scratched minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10599077111": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches",
+      "Front windshield: Minor spot on windshield",
+      "Driver seat: Seat cover minor torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10652398101": {
+    "findings": [
+      "Dicky (Boot door): Boot shocker is weak, Parcel tray missing"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10718876129": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Right B pillar: Slightly dented",
+      "Right rear-view mirror: Minor folding noise",
+      "Left tail light: Minor damage",
+      "Left front window switch / handle: Window glass alignment not proper"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10736994163": {
+    "findings": [
+      "Right headlight: Headlight not working",
+      "Rear windshield: Wiper arm not available",
+      "Steering wheel: Horn not functional",
+      "AC Unit: AC cooling is less effective, Directional switch has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-10765994144": {
+    "findings": [
+      "Front windshield: Noise From Wiper System",
+      "AC Unit: AC cooling is less effective, AC Filter Dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10766391133": {
+    "findings": [
+      "Boot floor: Slight discoloration"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10772279180": {
+    "findings": [
+      "Right rear-view mirror: Mirror has minor damage",
+      "Gear lever: Hand brake lever cover torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-10787298102": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-10796297161": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Left fender: Slightly dented",
+      "Left headlight: Minor scratches",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-10796878123": {
+    "findings": [
+      "AC Unit: Blower motor makes a noise"
+    ],
+    "flags": [
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10797264706": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-10797892135": {
+    "findings": [
+      "Front bumper: Bumper chrome strip damage",
+      "Front bumper: Minor scratches, Slightly dented",
+      "Front windshield: Noise From Wiper System, Minor spot on windshield",
+      "Instrument cluster: Non-critical warning light is on",
+      "Ceiling: Roof lining is minor torn, Auto dimming is not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-10799395161": {
+    "findings": [
+      "Right quarter panel: Minor scratches",
+      "Left headlight: Minor scratches",
+      "Right headlight: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11001876176": {
+    "findings": [
+      "Driver-side door: Slightly dented, Slightly rusted",
+      "Right rear door: Slightly Dented, Minor scratches",
+      "Bonnet (hood): Slightly dented, Minor scratches",
+      "Left quarter panel: Rusted, Minor scratches",
+      "Right quarter panel: Slightly dented, Minor scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Ceiling: Roof lining minor dirty",
+      "Driver seat: Seat ventilators not working",
+      "Steering wheel: Horn pad has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11007460760": {
+    "findings": [
+      "Driver-side door: Paint has faded, Paint minor damage",
+      "Rear windshield: Rear wiper blade is broken or rusted",
+      "Ceiling: Roof lining minor dirty",
+      "AC Unit: AC Filter Dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11009371169": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Lock system: Door Handle LHS Rear chrome rusted"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11011571121": {
+    "findings": [
+      "Flooring: Mat missing",
+      "Driver-side door: Slightly rusted, Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11016676103": {
+    "findings": [
+      "Roof: Slightly dented",
+      "Front windshield: Minor spot on windshield, Rubber blade broken or missing",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11017297143": {
+    "findings": [
+      "AC Unit: Damaged vent",
+      "Right headlight: Scratches minor / faded minor",
+      "Left rear-view mirror: Scratches",
+      "Front passenger door: Door visor damaged",
+      "Ceiling: Roof lining minor dirty",
+      "Left rear window switch / handle: Switch/handle not functional, Power window makes a noise, Window making noise/ moving slow",
+      "Right front window switch / handle: Power window makes minor noise",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11019477156": {
+    "findings": [
+      "Bonnet (hood): Clip Missing"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11019879169": {
+    "findings": [
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11021094189": {
+    "findings": [
+      "Right rear-view mirror: Scratches",
+      "Left front tyre: Tyre has a minor cut or chip",
+      "Right front tyre: Minor Bulge < 0.5 inch (End to end measurement)",
+      "Left rear tyre: Tyre has a minor cut or chip",
+      "Right rear tyre: Tyre has a minor bulge"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-11032472197": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches, Boot floor cover is damaged",
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-11040874144": {
+    "findings": [
+      "Front passenger door: Slightly dented, Minor scratches",
+      "Driver-side door: Paint has faded, Minor scratches",
+      "Right rear door: Paint has faded, Minor scratches",
+      "Left quarter panel: Slightly dented, Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11041675124": {
+    "findings": [
+      "Driver-side door: Paint has faded, Minor scratches",
+      "Driver seat: Seat cover minor torn",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11042172141": {
+    "findings": [
+      "Front windshield: Minor spot / scratch"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11047177137": {
+    "findings": [
+      "Rear left door: Cladding has minor damage",
+      "Right rear door: Cladding has minor damage",
+      "Left tail light: Parking light bulb is fused",
+      "Dashboard: CNG switch not functional",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11050576137": {
+    "findings": [
+      "Front bumper: Bumper chrome strip damage",
+      "Front passenger door: Slightly dented",
+      "Left fender: Minor scratches, Slightly dented",
+      "Left tail light: Tail light broken",
+      "Left front tyre: Tyre wear",
+      "Right front tyre: Tyre wear"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-11050776143": {
+    "findings": [
+      "Left headlight: Minor scratches",
+      "Left fog light: Not fixed properly",
+      "Infotainment system: Reverse Camera Display Blurred",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11053170120": {
+    "findings": [
+      "Infotainment system: Music system missing",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11054490187": {
+    "findings": [
+      "Driver-side door: Slightly dented",
+      "Right fender: Slightly dented",
+      "Bonnet (hood): Minor scratches",
+      "Right quarter panel: Slightly dented",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Front windshield: Rubber blade broken or missing, Wiper Blade Broken/Rusted, Noise From Wiper System",
+      "Ceiling: Vanity mirror light is not working",
+      "Dashboard: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11057171162": {
+    "findings": [
+      "Front passenger door: Paint minor damage",
+      "Rear left door: Paint minor damage",
+      "Driver-side door: Paint minor damage",
+      "Left fender: Paint has minor damage",
+      "Bonnet (hood): Paint has minor damage",
+      "Roof: Slightly dented",
+      "Right headlight: Fender Indicator light - Broken",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11058479108": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Dicky (Boot door): Slightly rusted",
+      "Left fender: Slight discoloration",
+      "Roof: <3 inch diameter, Minor scratches",
+      "Front windshield: Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11065074124": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-11065472106": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-11067073130": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11068090142": {
+    "findings": [
+      "Dashboard: Dashboard scratched / faded",
+      "Front windshield: Minor spot / scratch",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Dicky (Boot door): Dicky Scratched",
+      "Front bumper: Bumper scratched",
+      "Left running board: Slight misalignement",
+      "Left headlight: LED not working, Parking light bulb is fused",
+      "Right tail light: Parking light bulb is fused",
+      "Rear windshield: Rear wiper rubber scratches the glass and makes a noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11070072168": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-11073677130": {
+    "findings": [
+      "Front bumper: Bumper chrome strip damage",
+      "Left C pillar: Paint is slightly faded",
+      "Left tail light: Minor scratches",
+      "Left front window switch / handle: Switch/handle not functional, Power window makes minor noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11074771130": {
+    "findings": [
+      "Left quarter panel: Quarter Panel Scratched Minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11081495105": {
+    "findings": [
+      "Flooring: Mat missing",
+      "Left fender: Fender Scratched",
+      "Right rear door: Minor scratches, Paint has faded, Slightly rusted",
+      "Left rear-view mirror: Slight misalignment"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11084777141": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Rear left door: Slightly dented",
+      "Front windshield: Minor damage, Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11090475165": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11092873106": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-11095978117": {
+    "findings": [
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11099478111": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right rear door: Minor scratches",
+      "Front windshield: Rubber blade broken or missing",
+      "Ceiling: Roof lining minor dirty",
+      "Lock system: Minor damage, Door Handle RHS Rear Sensor not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-11122391177": {
+    "findings": [
+      "Right rear door: Slightly dented",
+      "Bonnet (hood): Slightly dented",
+      "Left headlight: Faded"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11201373163": {
+    "findings": [
+      "Right rear-view mirror: Minor scratches",
+      "Infotainment system: Reverse camera not working",
+      "Instrument cluster: Non-critical warning light is on",
+      "Driver seat: Seat minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-11201470127": {
+    "findings": [
+      "Left fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-11211375145": {
+    "findings": [
+      "Right rear-view mirror: Orvm Motor Noise",
+      "Left rear-view mirror: Orvm Motor Noise"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-11214173105": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11216862732": {
+    "findings": [
+      "Roof: Sunroof / Moonroof-Motor / Control module noise but working",
+      "Right running board: Paint is slightly faded",
+      "Front windshield: Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-11218793126": {
+    "findings": [
+      "Flooring: Mat missing",
+      "Front left seat (passenger seat): Seat cover minor torn"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11220293156": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Front bumper: Minor damage, Fins broken",
+      "Left fender: Lining missing, Cladding has minor damage, Minor scratches",
+      "Left rear tyre: Tyre has a minor cut or chip",
+      "Right rear tyre: Minor tyre crack"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11220878123": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11225670147": {
+    "findings": [
+      "Front passenger door: Slightly dented",
+      "Combination switch: Combination switch is faded",
+      "Ceiling: Roof lining minor dirty",
+      "Dashboard: CNG switch has minor damage, Minor scratches",
+      "AC Unit: Blower motor makes a noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11225872129": {
+    "findings": [
+      "Left quarter panel: Quarter Panel Scratched Minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11227373106": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11230578162": {
+    "findings": [
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11232979109": {
+    "findings": [
+      "Front passenger door: Slightly dented",
+      "Bonnet (hood): Slightly dented, Minor scratches",
+      "Right B pillar: Slightly dented",
+      "Left running board: Slightly dented",
+      "Right headlight: Headlight focus out"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11234100753": {
+    "findings": [
+      "Front passenger door: Minor Scratches",
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Dicky (Boot door): Minor scratches",
+      "Right A pillar: Slightly rusted, Slightly dented",
+      "Left quarter panel: Minor scratches",
+      "Right quarter panel: Minor scratches",
+      "Left headlight: LED not working",
+      "Right headlight: LED not working",
+      "Right rear tyre: Tyre wear",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11236371131": {
+    "findings": [
+      "Instrument cluster: Non Critical Light coming in Cluster Meter",
+      "Driver seat: Seat cover minor torn"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11245772141": {
+    "findings": [
+      "Engine: Engine cover missing"
+    ],
+    "flags": [
+      "Engine & Transmission",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11246877178": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right rear door: Slightly rusted"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11247463701": {
+    "findings": [
+      "Rear left door: Minor scratches",
+      "Front bumper: Minor scratches, Size > 1 Inch, Tow hook cover is missing",
+      "Rear bumper: Size > 1 Inch",
+      "Right quarter panel: Minor scratches",
+      "Right headlight: Minor scratches",
+      "Steering wheel: Horn pad has minor damage, Horn not functional",
+      "AC Unit: Directional switch has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11248071124": {
+    "findings": [
+      "Right headlight: Scratches minor / faded minor",
+      "Left headlight: Minor scratched / minor faded",
+      "Front windshield: Minor spot / scratch",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Right rear-view mirror: Scratches",
+      "Left rear-view mirror: Scratches",
+      "Right fender: Fender Scratched",
+      "Dicky (Boot door): Dicky cover missing",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Rear windshield: Rear wiper rubber scratches the glass and makes a noise",
+      "AC Unit: AC Filter Dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-11248476175": {
+    "findings": [
+      "Front windshield: Minor spot / scratch",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Right rear-view mirror: Scratches",
+      "Dicky (Boot door): Dicky Scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-11252470135": {
+    "findings": [
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-11254579109": {
+    "findings": [
+      "Right headlight: Clamp has minor damage",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11258077108": {
+    "findings": [
+      "Front passenger door: Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11259870197": {
+    "findings": [
+      "Front bumper: Minor scratches, Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11261078143": {
+    "findings": [
+      "Dashboard: Dashboard scratched / faded",
+      "Tail Light LHS: Light minor broken",
+      "Front windshield: Minor spot / scratch",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Driver-side door: Scratched minor",
+      "Dicky (Boot door): Dicky Scratched",
+      "Bonnet (hood): Minor scratched",
+      "Front windshield: Rubber blade broken or missing",
+      "Infotainment system: Reverse camera not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11266778161": {
+    "findings": [
+      "Right headlight: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11268893116": {
+    "findings": [
+      "Battery: Battery cover damage",
+      "Number plate light: Bulb missing",
+      "Right rear-view mirror: Scratches",
+      "Driver-side door: Scratched minor",
+      "Left rear-view mirror: Scratches",
+      "Left fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Engine & Transmission",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-11269971145": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Left front tyre: Tyre tread is below 1 mm"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11269978150": {
+    "findings": [
+      "Tail Light RHS: Light minor broken",
+      "Front windshield: Minor spot / scratch",
+      "Left rear-view mirror: Scratches",
+      "Right fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-11274879180": {
+    "findings": [
+      "Left fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-11286678141": {
+    "findings": [
+      "AC Unit: Damaged vent",
+      "Left rear-view mirror: Folding motor not working",
+      "Right rear-view mirror: Folding motor not working",
+      "Left headlight: Faded, Minor damage",
+      "Right headlight: Minor scratches, Faded",
+      "Right fog light: Not working/Broken"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11286874160": {
+    "findings": [
+      "Right fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11290976162": {
+    "findings": [
+      "Right rear-view mirror: Minor folding noise",
+      "Left front tyre: Tyre has a minor cut or chip",
+      "Right front tyre: Tyre has a minor cut or chip",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-11294678157": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11432997104": {
+    "findings": [
+      "Driver-side door: Slightly rusted",
+      "Right rear door: Slightly Dented, Paint minor damage",
+      "Dicky (Boot door): Jack missing",
+      "Left quarter panel: Quarter panel lining is missing",
+      "Infotainment system: Front speakers missing / not working, Rear speakers missing / not working",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)",
+      "Flooring: Floor mat is missing or torn",
+      "Left front window switch / handle: Switch/handle not functional",
+      "AC Unit: Directional switch has minor damage, Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 60000
+  },
+  "C24-11483873144": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Rear left door: Minor scratches",
+      "Dicky (Boot door): Boot shocker is weak",
+      "Roof: Slightly dented, Minor scratches",
+      "Front windshield: Noise From Wiper System",
+      "Right fog light: Fog light not working",
+      "Ceiling: Roof lining minor dirty, Rear-view mirror is loose",
+      "Driver seat: Seat minor damage",
+      "Second-row left seat: Seat cover minor torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11555472121": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11561597110": {
+    "findings": [
+      "Front bumper: Tow hook cover is missing",
+      "Roof: Antenna Broken",
+      "Infotainment system: Reverse Camera Display Blurred"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-11598106715": {
+    "findings": [
+      "Front bumper: Bumper chrome strip damage",
+      "Front passenger door: Paint has faded, Minor Scratches",
+      "Driver-side door: Hinges are slightly loose",
+      "Front bumper: Tow hook cover is missing",
+      "Left fender: Lining loose, Cladding has minor damage",
+      "Roof: Slightly dented",
+      "Left running board: Cladding has minor damage, Minor scratches, Slightly dented",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Left headlight: Minor scratches",
+      "Infotainment system: Reverse Camera Display Blurred",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-11603899142": {
+    "findings": [
+      "Rear left door: Scratched minor",
+      "Left rear-view mirror: Scratches",
+      "Front passenger door: Scratched",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-11612374198": {
+    "findings": [
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-11659291148": {
+    "findings": [
+      "Battery: Battery cover damage"
+    ],
+    "flags": [
+      "Engine & Transmission",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-12025074131": {
+    "findings": [
+      "Front passenger door: Cladding has minor damage",
+      "Left fender: Cladding has minor damage, Slightly dented",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Front windshield: Nozzle alignment, Wiper blade not fixed properly"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-12040978154": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-12078279158": {
+    "findings": [
+      "Left tail light: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-12090471127": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Right A pillar: Slightly dented",
+      "Right headlight: Faded"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-12291371120": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Bonnet (hood): Cowl vent panel has minor damage",
+      "Lock system: Remote key not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-12830895164": {
+    "findings": [
+      "Right rear door: Slightly Dented",
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13202479125": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13204091122": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-13216671184": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13226665760": {
+    "findings": [
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-13231070103": {
+    "findings": [
+      "Spare wheel: Spare tyre has major damage"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13258974169": {
+    "findings": [
+      "Tail Light RHS: Light minor broken",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Right fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13284079117": {
+    "findings": [
+      "Tail Light RHS: Light minor broken",
+      "Left quarter panel: Quarter Panel Scratched Minor",
+      "Left fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-13304992135": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right front window switch / handle: Switch/handle not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-13306792120": {
+    "findings": [
+      "Front bumper: Size > 1 Inch, Minor scratches",
+      "Rear bumper: Paint is slightly damaged, Minor scratches",
+      "Flooring: Floor mat is missing or torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-13312474151": {
+    "findings": [
+      "Roof: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13314767731": {
+    "findings": [
+      "Front passenger door: Minor scratches",
+      "Rear left door: Minor scratches",
+      "Dicky (Boot door): Minor scratches",
+      "Left fender: Minor scratches",
+      "Right fender: Minor scratches",
+      "Left C pillar: Minor scratches",
+      "Right A pillar: Slightly dented, Minor scratches",
+      "Right C pillar: Slightly dented, Minor scratches",
+      "Left quarter panel: Minor scratches",
+      "Right quarter panel: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-13316873182": {
+    "findings": [
+      "Front bumper: Bumper scratched",
+      "Right rear door: Trim has minor damage",
+      "Dicky (Boot door): Boot shocker is weak",
+      "Left fender: Slight discoloration, Fender lining is loose"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-13346364762": {
+    "findings": [
+      "Front passenger door: Hinges are slightly loose",
+      "Driver-side door: Trim has minor damage",
+      "Right rear door: Cladding has minor damage, Minor scratches",
+      "Dicky (Boot door): Size <= 2 inch, Slightly rusted, Boot trim is broken",
+      "Left fender: Slightly dented",
+      "Bonnet (hood): Slight discolouration",
+      "Left B pillar: Trim cover damaged",
+      "Roof: Antenna Broken, Beading has minor damage, Slightly dented",
+      "Right running board: Size <= 1 inch",
+      "Right rear-view mirror: Minor folding noise",
+      "Left tail light: Minor damage",
+      "Right tail light: Clamp has minor damage",
+      "Left front tyre: Minor crack",
+      "Spare wheel: Spare tyre has major damage",
+      "Infotainment system: Rear speakers missing / not working",
+      "Dashboard: Glove Box cover minor damage, Dashboard trim missing",
+      "Front left seat (passenger seat): Seat adjuster makes minor noise",
+      "AC Unit: Directional switch has minor damage, Minor issue in the heater switch",
+      "Upper cross member: Minor surface rust"
+    ],
+    "flags": [
+      "Exteriors",
+      "Engine & Transmission",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-13362096149": {
+    "findings": [
+      "Front passenger door: Paint has faded, Minor scratches",
+      "Driver-side door: Door handle has minor damage",
+      "Right fender: Cladding has minor damage",
+      "Bonnet (hood): Size <= 2 inch",
+      "Left quarter panel: Cladding has minor damage",
+      "Left rear-view mirror: Mirror broken",
+      "Left tail light: Minor damage",
+      "Front windshield: Minor spot on windshield",
+      "Left rear tyre: Tyre tread is below 1 mm",
+      "Ceiling: Roof lining minor dirty",
+      "AC Unit: Directional switch missing, directional Switch not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-13369297132": {
+    "findings": [
+      "Roof: >3 inch diameter",
+      "Infotainment system: Display is damaged",
+      "AC Unit: Directional switch has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13380376119": {
+    "findings": [
+      "Rear left door: Checker assembly is not working",
+      "Right rear door: Checker assembly is not working",
+      "Dicky (Boot door): Boot floor cover is damaged",
+      "Right front tyre: Tyre wear",
+      "Right rear tyre: Tyre wear",
+      "Spare wheel: Spare tyre has major damage",
+      "Ceiling: Roof lining minor dirty",
+      "Dashboard: Dashboard minor damage",
+      "AC Unit: Car heater not working, Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13380674143": {
+    "findings": [
+      "Right tail light: Minor damage",
+      "Infotainment system: Reverse Camera Display Blurred",
+      "AC Unit: AC flap motor makes a noise, Blower motor makes a noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13382879154": {
+    "findings": [
+      "Driver seat: Seat adjuster not functional"
+    ],
+    "flags": [
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-13386161730": {
+    "findings": [
+      "Driver-side door: Slightly rusted",
+      "Rear bumper: Minor scratches",
+      "Right rear-view mirror: ORVM knob broken and not working",
+      "Right tail light: Tail light broken",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-13387976186": {
+    "findings": [
+      "Boot floor: Slightly dented",
+      "Left C pillar: Paint is slightly faded",
+      "Right A pillar: Paint is slightly faded",
+      "Right C pillar: Paint is slightly faded",
+      "Roof: <3 inch diameter",
+      "Right rear-view mirror: Minor scratches",
+      "Front windshield: Minor spot on windshield",
+      "AC Unit: Directional switch has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-13390565784": {
+    "findings": [
+      "Driver-side door: Cladding has minor damage",
+      "Dicky (Boot door): Slightly dented",
+      "AC Unit: directional Switch not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13393473113": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right rear door: Door Stopper rubber missing",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13421894115": {
+    "findings": [
+      "Front passenger door: Paint has faded",
+      "Driver-side door: Paint has faded",
+      "Dicky (Boot door): Boot Carpet not available",
+      "Left rear-view mirror: ORVM knob broken and not working",
+      "Right headlight: Parking light bulb is fused",
+      "Front windshield: Wiper blade not fixed properly",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13450494168": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13477179195": {
+    "findings": [
+      "Right headlight: Parking light bulb is fused, Daytime running light not functional",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-13558195133": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13697872149": {
+    "findings": [
+      "Dicky (Boot door): Boot floor cover is damaged, Trim lock has minor damage",
+      "Right rear-view mirror: Minor scratches",
+      "Right front tyre: Wheel hub cap is missing or damaged"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-13801394142": {
+    "findings": [
+      "Rear left door: Paint has faded",
+      "Right rear door: Paint minor damage",
+      "Dicky (Boot door): Slightly rusted, Slightly dented",
+      "Bonnet (hood): Slightly dented, Slight discoloration",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right headlight: Minor damage",
+      "Left tail light: Faded",
+      "Right fog light: Not working"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-13809477128": {
+    "findings": [
+      "Driver-side door: Scratched minor",
+      "Right headlight: Clamp has minor damage, Minor scratches",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13809962749": {
+    "findings": [
+      "Right rear door: Minor scratches",
+      "Front bumper: Tow hook cover broken",
+      "Left tail light: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-13811290178": {
+    "findings": [
+      "Dicky (Boot door): Slightly rusted",
+      "Bonnet (hood): Slight discolouration, Minor scratches",
+      "Left Apron: Apron minor rusted",
+      "Right Apron: Apron minor rusted",
+      "Right A pillar: Slightly rusted",
+      "Left quarter panel: Minor scratches",
+      "Roof: Slightly dented",
+      "Front windshield: Wiper Blade Broken/Rusted, Wiper bottle cap missing",
+      "Firewall: Slight discoloration",
+      "Upper cross member: Minor surface rust"
+    ],
+    "flags": [
+      "Exteriors",
+      "Engine & Transmission",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13813878130": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 55000
+  },
+  "C24-13820898151": {
+    "findings": [
+      "Left A pillar: Paint is slightly faded",
+      "Left rear-view mirror: ORVM has multiple scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-13822873182": {
+    "findings": [
+      "Roof: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13830772134": {
+    "findings": [
+      "Right rear-view mirror: Orvm Motor Noise",
+      "Left rear-view mirror: Orvm Motor Noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-13837197149": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-13838774194": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Right tail light: Minor damage",
+      "Right fog light: Fog light not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13838978185": {
+    "findings": [],
+    "flags": [],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-13841375191": {
+    "findings": [
+      "Roof: Antenna Broken"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13844198119": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-13844495189": {
+    "findings": [
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Dicky (Boot door): Dicky Scratched",
+      "Front passenger door: Scratched",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-13848778115": {
+    "findings": [
+      "Rear bumper: Bumper scratched",
+      "Front bumper: Minor damage, Minor scratches",
+      "Rear bumper: Minor scratches",
+      "Right fender: Cladding has minor damage",
+      "Infotainment system: Reverse camera not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-13852890130": {
+    "findings": [
+      "Roof: Minor scratches, Slightly dented",
+      "Instrument cluster: Some cluster lights are not working",
+      "Steering wheel: Phone control not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13858074121": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13861674176": {
+    "findings": [
+      "Front bumper: Slightly dented, Fins broken",
+      "Rear bumper: Minor scratches",
+      "Right quarter panel: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 60000
+  },
+  "C24-13862678111": {
+    "findings": [
+      "AC Unit: Damaged vent",
+      "Right fender: Minor scratches",
+      "Steering wheel: Horn not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-13872379121": {
+    "findings": [
+      "Left headlight: LED not working, Cornering lights not working, Daytime running light not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-13882590123": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-13886472198": {
+    "findings": [
+      "Left quarter panel: Rusted",
+      "Right tail light: Indicator light is not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-13897779120": {
+    "findings": [
+      "Dicky (Boot door): Dicky Scratched",
+      "Bonnet (hood): Minor scratched",
+      "Right quarter panel: Quarter Panel damaged/repaired",
+      "Right rear-view mirror: Minor scratches, Cover has minor damage",
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-14733775142": {
+    "findings": [
+      "Rear left door: Paint has faded, Cladding has minor damage",
+      "Dicky (Boot door): Minor scratches",
+      "Left headlight: Minor scratches",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter",
+      "AC Unit: AC flap motor makes a noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-14739072122": {
+    "findings": [
+      "Front windshield: Minor spot on windshield, Noise From Wiper System, Nozzle alignment"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-14742998108": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Right fender: Lining loose",
+      "Right quarter panel: Slightly dented",
+      "Roof: <3 inch diameter, Cracked/holes",
+      "Driver seat: Seat minor damage, Seat cover minor torn",
+      "Right front window switch / handle: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-14780973156": {
+    "findings": [
+      "Left fender: Cladding has minor damage, Fender lining is loose",
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-15113776130": {
+    "findings": [
+      "Left rear-view mirror: Orvm Motor Noise",
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-15129179139": {
+    "findings": [
+      "Front windshield: Rubber blade broken or missing"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15135577197": {
+    "findings": [
+      "Left tail light: Parking light bulb is fused, Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-15142770174": {
+    "findings": [
+      "Rear bumper: Rear bumper has an external repair",
+      "Infotainment system: Reverse Camera Display Blurred"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-15146578170": {
+    "findings": [
+      "Right rear-view mirror: Cover has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15151696126": {
+    "findings": [
+      "Rear bumper: Minor scratches",
+      "Infotainment system: Reverse Camera Display Blurred",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-15151874104": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-15154473104": {
+    "findings": [
+      "Driver-side door: Scratched minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-15156597142": {
+    "findings": [
+      "Tail Light RHS: Tail Light scratches",
+      "Right quarter panel: Quarter Panel Scratched Minor",
+      "Rear left door: Scratched minor",
+      "Driver-side door: Scratched minor"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-15159476161": {
+    "findings": [
+      "Driver-side door: Scratched minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-15164379118": {
+    "findings": [
+      "Right quarter panel: Quarter Panel Scratched Minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15164699122": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15164878157": {
+    "findings": [
+      "Bonnet (hood): Minor scratched"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-15168177187": {
+    "findings": [
+      "AC Unit: AC flap motor makes a noise",
+      "Right headlight: Scratches minor / faded minor",
+      "Left headlight: Minor scratched / minor faded",
+      "Driver-side door: Scratched minor"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15171690165": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-15181696161": {
+    "findings": [
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-15184172108": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-15188273167": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15197371189": {
+    "findings": [
+      "Left fender: Fender Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-15386173173": {
+    "findings": [
+      "Driver-side door: Paint has faded, Minor scratches",
+      "Right headlight: Parking light bulb is fused",
+      "Front windshield: Minor damage, Wiper nozzle not functional",
+      "Left fog light: Missing, Fog lights are not working",
+      "Ceiling: Roof lining minor dirty",
+      "AC Unit: directional Switch not functional, Front vent has minor damage, Airflow from AC vents is low"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15505597170": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-15564994150": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-15570372127": {
+    "findings": [
+      "Front passenger door: Scratched, Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-15595104763": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Dicky (Boot door): Boot floor cover is damaged, Minor scratches",
+      "Right fender: Minor scratches",
+      "Right B pillar: Rusted",
+      "Left running board: Slightly dented, Minor scratches",
+      "Right running board: Paint has minor damage, Minor scratches",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Front windshield: Minor spot on windshield, Noise From Wiper System"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-16316174180": {
+    "findings": [
+      "Driver-side door: Paint has faded",
+      "Right rear door: Paint has faded",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken, Boot shocker is weak",
+      "Roof: Slightly dented",
+      "Left headlight: Faded",
+      "Front windshield: Wiper blade not fixed properly",
+      "Instrument cluster: Non-critical warning light is on",
+      "AC Unit: AC cooling is less effective",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-16320561730": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented, Minor scratches",
+      "Right fender: Slightly dented",
+      "Front windshield: Minor spot on windshield",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)",
+      "AC Unit: Car heater not working"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-16320576153": {
+    "findings": [
+      "Front bumper: Minor scratches, Minor damage",
+      "Left fender: Slightly dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-16324478193": {
+    "findings": [
+      "Driver-side door: Minor scratches",
+      "Right rear door: Minor scratches, Paint has faded",
+      "Front bumper: Fins broken",
+      "Rear bumper: Slightly dented",
+      "Bonnet (hood): Slightly dented",
+      "Front windshield: Rubber blade broken or missing",
+      "Rear windshield: Rear wiper rubber scratches the glass and makes a noise",
+      "Ceiling: Roof lining minor dirty"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-16331570132": {
+    "findings": [
+      "Dicky (Boot door): Slightly dented",
+      "Right fender: Minor scratches",
+      "Instrument cluster: Non-critical warning light is on"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-16332294167": {
+    "findings": [
+      "Dicky (Boot door): Boot shocker is weak, Boot door damaged/repaired",
+      "Left fender: Lining loose",
+      "Right tail light: < 2 inches,no. = 2",
+      "Front windshield: Wiper blade not fixed properly, Noise From Wiper System",
+      "Infotainment system: Reverse Camera Display Blurred",
+      "Steering: Column Sticky/Noisy"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 10000
+  },
+  "C24-16334378146": {
+    "findings": [
+      "Right fender: Slightly dented",
+      "Roof: Sunroof / Moonroof-Motor / Control module noise but working",
+      "Instrument cluster: Critical Lights Glowing: Powertrain Light,Pre Heat Light,EPC,EPS,Air Suspension,Catalytic convertor,Alternator,Air Bag,Temperature warning,ABS wanring,Automatic Gearbox warning,Oil pressure Low,Engine Warning (MIL)"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-16343695199": {
+    "findings": [
+      "Right A pillar: Paint is slightly faded, Slightly dented",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-16345275136": {
+    "findings": [
+      "Right headlight: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-16348292161": {
+    "findings": [
+      "Front passenger door: Slightly dented",
+      "Driver-side door: Minor scratches",
+      "Dicky (Boot door): Slightly dented",
+      "Front windshield: Rubber blade broken or missing",
+      "Infotainment system: Reverse camera not working, Reverse Camera Display Blurred",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-16357475126": {
+    "findings": [
+      "Front passenger door: Slight discoloration, Minor scratches",
+      "Rear left door: Minor scratches, Slight discoloration, Slightly dented",
+      "Driver-side door: Minor scratches, Hinges are slightly loose",
+      "Right rear door: Slightly rusted, Drain hole has minor blockage, Minor scratches",
+      "Dicky (Boot door): Minor scratches",
+      "Right fender: Minor scratches, Slightly dented",
+      "Bonnet (hood): Slightly dented, Minor scratches",
+      "Right A pillar: Slightly dented",
+      "Left quarter panel: Minor scratches",
+      "Right quarter panel: Slightly dented, Minor scratches",
+      "Roof: Slightly dented",
+      "Left running board: Slightly dented, Minor scratches",
+      "Right running board: Slightly dented",
+      "Left rear-view mirror: Folding motor not working, ORVM has multiple scratches",
+      "Right headlight: Minor scratches",
+      "Front windshield: Minor spot on windshield",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter",
+      "Brakes: Major Worn out"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-16383573197": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Ceiling: Roof lining minor dirty",
+      "Left front window switch / handle: Switch/handle not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-16390778148": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Right headlight: Parking light bulb is fused",
+      "Right tail light: Number plate light bulb is fused",
+      "Front windshield: Noise From Wiper System, Minor spot on windshield",
+      "Driver seat: Seat cover minor torn"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-16399494115": {
+    "findings": [
+      "Left fender: Cladding has minor damage",
+      "Right fender: Lining loose, Cladding has minor damage",
+      "Left quarter panel: Quarter panel lining is loose",
+      "Left rear-view mirror: Mirror motor not working",
+      "Right rear-view mirror: Minor folding noise, Mirror motor not working",
+      "AC Unit: Directional switch has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-16536071128": {
+    "findings": [
+      "Right headlight: Scratches minor / faded minor",
+      "Left headlight: Minor scratched / minor faded"
+    ],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-18563770193": {
+    "findings": [
+      "Flooring: Mat missing"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-19161672123": {
+    "findings": [
+      "Right rear door: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-19743191124": {
+    "findings": [
+      "Right headlight: Parking light bulb is fused, Minor scratches",
+      "Front windshield: Minor damage, Minor spot on windshield",
+      "Rear windshield: Rear wiper rubber scratches the glass and makes a noise",
+      "Ceiling: Roof lining minor dirty",
+      "AC Unit: Front vent has minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-19758597101": {
+    "findings": [
+      "Front passenger door: Paint has faded",
+      "Front bumper: Bumper cladding minor damage/missing",
+      "Rear bumper: Minor scratches",
+      "Dicky (Boot door): Boot shocker is weak",
+      "Right fender: Cladding has minor damage",
+      "Bonnet (hood): Insulation cover has minor damage",
+      "Right A pillar: Slightly dented",
+      "Right quarter panel: Paint has minor damage",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Front windshield: Wiper blade not fixed properly",
+      "Left front tyre: Wheel hub cap is missing or damaged",
+      "Left rear tyre: Wheel hub cap is missing or damaged",
+      "Right rear tyre: Wheel hub cap is missing or damaged",
+      "Ceiling: Roof lining minor dirty, Roof light switch minor crack",
+      "Flooring: Floor mat is missing or torn",
+      "Right front window switch / handle: Window making noise/ moving slow"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-20005991162": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-23390476194": {
+    "findings": [
+      "Tail Light LHS: Light minor broken",
+      "Right headlight: Scratches minor / faded minor",
+      "Driver-side door: Scratched minor, Scratched minor, Minor dented",
+      "Left rear-view mirror: Scratches",
+      "Dicky (Boot door): Dicky Scratched",
+      "Front passenger door: Minor dented, Scratched"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-24996907761": {
+    "findings": [
+      "Front passenger door: Minor scratches, Paint has faded, Chrome on handle has slight discoularation",
+      "Rear left door: Minor scratches, Hinges are slightly loose.",
+      "Driver-side door: Slightly dented",
+      "Right rear door: Chrome on handle has slight discoularation, Minor scratches",
+      "Dicky (Boot door): Tool missing, Minor scratches",
+      "Left fender: Minor scratches",
+      "Right fender: Lining loose",
+      "Bonnet (hood): Slight discolouration, Minor scratches",
+      "Left A pillar: Paint is slightly faded, Minor scratches",
+      "Left C pillar: Minor scratches, Paint is slightly faded",
+      "Left quarter panel: Minor scratches, Paint has minor damage",
+      "Right quarter panel: Minor scratches, Slightly dented",
+      "Right running board: Slightly dented",
+      "Left rear-view mirror: Minor scratches",
+      "Right rear-view mirror: Minor scratches",
+      "Left headlight: Minor scratches",
+      "Front windshield: Noise From Wiper System, Nozzle alignment, Minor spot on windshield, Wiper blade not fixed properly",
+      "Gear lever: Boot cover slightly torn",
+      "Right front window switch / handle: Power window makes minor noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-25251978150": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-25253395108": {
+    "findings": [
+      "Right quarter panel: Quarter Panel Scratched Minor"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-29586294175": {
+    "findings": [
+      "Right headlight: Scratches minor / faded minor",
+      "Left quarter panel: Quarter Panel Scratched Minor, Quarter Panel Scratched Minor",
+      "Right rear-view mirror: Scratches",
+      "Left rear-view mirror: Scratches",
+      "Front passenger door: Minor dented"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 15000
+  },
+  "C24-29600974164": {
+    "findings": [],
+    "flags": [],
+    "repainted": false,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-29626770105": {
+    "findings": [
+      "Dicky (Boot door): Minor scratches, Slightly dented",
+      "Bonnet (hood): Slightly dented",
+      "Left C pillar: Slightly dented",
+      "Right front tyre: Minor tyre crack"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-29640169791": {
+    "findings": [
+      "Rear left door: Minor scratches",
+      "Right rear door: Minor scratches",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken, Minor scratches, Jack missing",
+      "Right fender: Lining loose",
+      "Left quarter panel: Minor scratches",
+      "Right quarter panel: Minor scratches",
+      "Left running board: Slightly dented, Minor scratches",
+      "Right running board: Minor scratches",
+      "Left rear-view mirror: ORVM has multiple scratches",
+      "Right tail light: Minor damage"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": false,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-29826776123": {
+    "findings": [
+      "Rear left door: Minor scratches",
+      "Driver-side door: Paint has faded, Minor scratches",
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken, Slightly dented",
+      "Bonnet (hood): Minor scratches",
+      "Left front tyre: Mudfalps Broken"
+    ],
+    "flags": [
+      "Exteriors"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-29834393108": {
+    "findings": [
+      "Dicky (Boot door): Wiper washer nozzle is not working",
+      "Left fender: Minor scratches, Cladding has minor damage",
+      "Infotainment system: Parking sensor not working",
+      "Ceiling: Roof lining is minor torn",
+      "AC Unit: directional Switch not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-31539574191": {
+    "findings": [
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-32888796162": {
+    "findings": [],
+    "flags": [
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-32894772199": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Rear bumper: Minor scratches, RHS Rear Reflector Broken",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-32894870179": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Bonnet (hood): Minor scratches",
+      "Front windshield: Minor damage, Minor spot on windshield"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 30000
+  },
+  "C24-41124570158": {
+    "findings": [
+      "Rear left door: Slightly dented",
+      "Driver-side door: Slightly dented",
+      "Right rear door: Slightly dented",
+      "Right A pillar: Slightly dented",
+      "Left quarter panel: Slightly dented",
+      "Right quarter panel: Minor scratches, Slightly dented",
+      "Right rear-view mirror: Minor scratches",
+      "Instrument cluster: Non Critical Light coming in Cluster Meter"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-41359574139": {
+    "findings": [
+      "Dicky (Boot door): Parcel tray clips or rope are missing or broken",
+      "Front windshield: Noise From Wiper System",
+      "Infotainment system: Reverse Camera Display Blurred",
+      "AC Unit: AC cooling is less effective"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  },
+  "C24-44501490156": {
+    "findings": [
+      "Right quarter panel: Slightly dented",
+      "Right rear tyre: Tyre has a minor cut or chip"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 25000
+  },
+  "C24-44568679118": {
+    "findings": [
+      "Right headlight: Indicator Light not working",
+      "Instrument cluster: Non-critical warning light is on",
+      "Right front suspension: Strut noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 35000
+  },
+  "C24-46231275189": {
+    "findings": [
+      "Front passenger door: Door visor damaged",
+      "Driver-side door: Paint has faded, Minor scratches",
+      "Front bumper: Minor scratches",
+      "Left headlight: Faded, Washer not functional",
+      "Right headlight: Washer not functional",
+      "Right tail light: Reverse gear light not functional",
+      "Ceiling: Roof handle is broken, Roof lining minor dirty",
+      "AC Unit: directional Switch not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 40000
+  },
+  "C24-46247178161": {
+    "findings": [
+      "Bonnet (hood): Slightly dented, Minor scratches",
+      "Right rear-view mirror: Minor scratches"
+    ],
+    "flags": [
+      "Exteriors",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 20000
+  },
+  "C24-46249492145": {
+    "findings": [
+      "Front bumper: Minor scratches",
+      "Right tail light: Reverse gear light not functional",
+      "Front windshield: Noise From Wiper System",
+      "Dashboard: Dashboard Noise",
+      "Lock system: Remote key not working",
+      "AC Unit: AC flap motor makes a noise, Car heater not working, AC cooling is less effective",
+      "Brakes: Caliper Pin Noise"
+    ],
+    "flags": [
+      "Exteriors",
+      "Air-Conditioning",
+      "Electricals & Interior",
+      "Steering, Suspension & Brakes",
+      "Tyres(Life Remaining)"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 50000
+  },
+  "C24-46390475123": {
+    "findings": [
+      "Right headlight: Faded",
+      "Front windshield: Noise From Wiper System",
+      "Rear windshield: Noise From Wiper System",
+      "Left front tyre: Alloy wheel damaged",
+      "Infotainment system: Reverse Camera Display Blurred",
+      "Dashboard: Glove box cover not functional"
+    ],
+    "flags": [
+      "Exteriors",
+      "Electricals & Interior"
+    ],
+    "repainted": true,
+    "minimum_tyre_life_km": 45000
+  }
+}
