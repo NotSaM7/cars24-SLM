@@ -63,7 +63,7 @@ def fetch_results(query):
         try:
             response = requests.post(
                 API_URL, json={"query": query or "All cars", "force_mock": not query},
-                timeout=7,
+                timeout=12,
             )
             response.raise_for_status()
             return response.json()

@@ -6,6 +6,7 @@ Unit and integration tests for Cars24 SLM Stage 2:
 - Purpose-based matching and reasoning
 """
 
+import json
 import os
 import sqlite3
 from shutil import copyfile
@@ -85,6 +86,29 @@ def test_price_comparisons(query, lower, upper, strict_lower, strict_upper):
     assert (intent.min_budget_inr, intent.max_budget_inr) == (lower, upper)
     assert (intent.min_budget_exclusive, intent.max_budget_exclusive) == (strict_lower, strict_upper)
     assert not intent.search_keywords
+
+
+@pytest.mark.parametrize("valid", [True, False])
+def test_groq_ranks_only_eligible_inventory(valid, setup_test_database, tmp_path):
+    database = tmp_path / "alloys.db"
+    copyfile(setup_test_database, database)
+    with sqlite3.connect(database) as conn:
+        conn.execute("""UPDATE cars SET features = '["alloy_wheels"]' WHERE car_id IN ('C24-1006', 'C24-1008')""")
+    conn.close()
+    query = "car with alloy wheels"
+    local = search_by_query(query, force_mock=True, db_path=str(database))
+    count = min(len(local.cars), 30)
+    assert count > 1
+    order = list(reversed(range(count)))
+    if not valid:
+        order[0] = count
+    with patch("app.services.extractor.groq_json", return_value={}), \
+            patch("app.services.search.groq_json", return_value={"order": order}) as rank:
+        result = search_by_query(query, groq_api_key="mock_key", db_path=str(database))
+    assert json.loads(rank.call_args.args[1])["query"] == query
+    expected = local.cars[:count][::-1] + local.cars[count:] if valid else local.cars
+    assert [car.car_id for car in result.cars] == [car.car_id for car in expected]
+    assert all("alloy_wheels" in car.features for car in result.cars)
 
 
 def test_explicit_minimum_price_clears_conflicting_groq_ceiling():
