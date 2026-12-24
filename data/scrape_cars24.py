@@ -17,7 +17,6 @@ import sys
 import csv
 import time
 import json
-import sqlite3
 import logging
 import argparse
 from typing import List, Dict, Any, Optional, Set
@@ -27,8 +26,10 @@ from bs4 import BeautifulSoup
 
 if __package__:
     from .listing_features import extract_listing_features
+    from .seed_inventory import write_inventory
 else:
     from listing_features import extract_listing_features
+    from seed_inventory import write_inventory
 
 logging.basicConfig(
     level=logging.INFO,
@@ -39,7 +40,6 @@ logger = logging.getLogger("cars24_scraper")
 
 DEFAULT_DB_PATH = os.path.join(os.path.dirname(__file__), "inventory.db")
 DEFAULT_JSON_PATH = os.path.join(os.path.dirname(__file__), "real_cars24_listings.json")
-DEFAULT_CSV_PATH = os.path.join(os.path.dirname(__file__), "real_cars24_listings.csv")
 
 # Standard browser headers to ensure reliable responses
 HTTP_HEADERS = {
@@ -302,53 +302,7 @@ def save_to_database(cars: List[Dict[str, Any]], db_path: str = DEFAULT_DB_PATH)
     if not cars:
         return 0
 
-    conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
-
-    cursor.execute("""
-    CREATE TABLE IF NOT EXISTS cars (
-        car_id TEXT PRIMARY KEY,
-        title TEXT NOT NULL,
-        reg_year INTEGER NOT NULL,
-        fuel_type TEXT NOT NULL,
-        transmission TEXT NOT NULL,
-        body_type TEXT NOT NULL,
-        km_driven INTEGER NOT NULL,
-        price_inr INTEGER NOT NULL,
-        city TEXT NOT NULL,
-        rto_code TEXT NOT NULL,
-        image_url TEXT NOT NULL,
-        cars24_url TEXT NOT NULL,
-        make TEXT NOT NULL,
-        model TEXT NOT NULL,
-        tyre_life_pct INTEGER NOT NULL,
-        engine_health TEXT NOT NULL,
-        scratches INTEGER NOT NULL,
-        non_accidental_cert INTEGER NOT NULL,
-        liquidity_tier TEXT NOT NULL,
-        features TEXT NOT NULL
-    )
-    """)
-
-    insert_sql = """
-    INSERT OR REPLACE INTO cars (
-        car_id, title, reg_year, fuel_type, transmission, body_type,
-        km_driven, price_inr, city, rto_code, image_url, cars24_url, make, model,
-        tyre_life_pct, engine_health, scratches, non_accidental_cert, liquidity_tier,
-        features
-    ) VALUES (
-        :car_id, :title, :reg_year, :fuel_type, :transmission, :body_type,
-        :km_driven, :price_inr, :city, :rto_code, :image_url, :cars24_url, :make, :model,
-        :tyre_life_pct, :engine_health, :scratches, :non_accidental_cert, :liquidity_tier,
-        :features
-    )
-    """
-
-    cursor.executemany(insert_sql, cars)
-    conn.commit()
-    total_in_db = cursor.execute("SELECT COUNT(*) FROM cars").fetchone()[0]
-    conn.close()
-    return total_in_db
+    return write_inventory(cars, db_path, reset=False)
 
 
 def run_pipeline(
