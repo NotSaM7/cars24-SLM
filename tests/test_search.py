@@ -124,6 +124,8 @@ def test_explicit_minimum_price_clears_conflicting_groq_ceiling():
     ("car in Delhi or Bengaluru", {"buyer_city_options": ["Delhi", "Bengaluru"]}),
     ("Swift in London under 5 lakh", {"buyer_city": "London", "preferred_model": "Swift"}),
     ("car with rear camera", {"required_features": ["rear_camera"]}),
+    ("car with alloy wheels", {"required_features": ["alloy_wheels"]}),
+    ("car without alloy rims", {"excluded_features": ["alloy_wheels"]}),
     ("paddle shifters", {"required_features": ["paddle_shifters"]}),
     ("360 camera", {"required_features": ["surround_view_camera"]}),
     ("car with Apple CarPlay and Android Auto", {"required_features": ["apple_carplay", "android_auto"]}),

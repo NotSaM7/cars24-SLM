@@ -57,7 +57,11 @@ def extract_listing_features(html: str) -> list[str] | None:
 def equipment_tags(specs: Iterable[tuple[object, object]]) -> list[str]:
     """Map confirmed equipment values to the search tags."""
     found = set()
+    alloy_rims = set()
     for key, value in specs:
+        if key in ("RimTypeFrontWheels", "RimTypeRearWheels") and isinstance(value, str):
+            if value.strip().casefold() == "alloy":
+                alloy_rims.add(key)
         if isinstance(key, str) and key in FEATURE_BY_KEY and value is True:
             found.add(FEATURE_BY_KEY[key])
         elif key in ("ParkingAssistRear", "ParkingAssistFront") and isinstance(value, str):
@@ -66,4 +70,6 @@ def equipment_tags(specs: Iterable[tuple[object, object]]) -> list[str]:
                 found.add("parking_sensors")
             if key == "ParkingAssistRear" and equipment.intersection({"camera", "rear camera"}):
                 found.add("rear_camera")
+    if len(alloy_rims) == 2:
+        found.add("alloy_wheels")
     return sorted(found)

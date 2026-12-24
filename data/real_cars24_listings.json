@@ -129,7 +129,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"parking_sensors\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10333378144",
@@ -151,7 +151,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"parking_sensors\", \"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10306176103",
@@ -173,7 +173,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"air_purifier\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10772279180",
@@ -195,7 +195,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10787298102",
@@ -239,7 +239,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"android_auto\", \"apple_carplay\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10039172159",
@@ -283,7 +283,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-13231070103",
@@ -349,7 +349,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-13421894115",
@@ -459,7 +459,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"parking_sensors\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10025770153",
@@ -525,7 +525,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"air_purifier\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\", \"surround_view_camera\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\", \"surround_view_camera\"]"
   },
   {
     "car_id": "C24-10021077115",
@@ -613,7 +613,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"android_auto\", \"apple_carplay\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10082474138",
@@ -635,7 +635,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10736994163",
@@ -679,7 +679,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10024277122",
@@ -701,7 +701,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-13838774194",
@@ -745,7 +745,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10157879122",
@@ -811,7 +811,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10022777132",
@@ -855,7 +855,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11234100753",
@@ -899,7 +899,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"cruise_control\", \"rear_ac\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10799395161",
@@ -921,7 +921,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"parking_sensors\", \"rear_ac\", \"rear_camera\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"rear_ac\", \"rear_camera\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10036573105",
@@ -943,7 +943,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10796878123",
@@ -965,7 +965,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10086697190",
@@ -987,7 +987,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10053576110",
@@ -1031,7 +1031,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10183376102",
@@ -1075,7 +1075,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"air_purifier\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10042972157",
@@ -1097,7 +1097,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10049277131",
@@ -1119,7 +1119,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\"]"
   },
   {
     "car_id": "C24-10167196109",
@@ -1141,7 +1141,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\"]"
+    "features": "[\"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\"]"
   },
   {
     "car_id": "C24-10122297131",
@@ -1163,7 +1163,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10046079122",
@@ -1185,7 +1185,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10026171121",
@@ -1251,7 +1251,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"infotainment_display\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11047177137",
@@ -1273,7 +1273,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"android_auto\", \"apple_carplay\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"android_auto\", \"apple_carplay\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10062765781",
@@ -1317,7 +1317,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"parking_sensors\", \"rear_camera\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"rear_camera\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10035871173",
@@ -1405,7 +1405,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10005397134",
@@ -1427,7 +1427,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10005778109",
@@ -1449,7 +1449,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"parking_sensors\", \"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"push_button_start\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10090874124",
@@ -1471,7 +1471,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"parking_sensors\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10150374107",
@@ -1493,7 +1493,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10039912194",
@@ -1603,7 +1603,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"ambient_lighting\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"ambient_lighting\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10004890129",
@@ -1691,7 +1691,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10143276145",
@@ -1713,7 +1713,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11068090142",
@@ -1735,7 +1735,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10136772122",
@@ -1757,7 +1757,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"air_purifier\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10072475141",
@@ -1801,7 +1801,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10022976128",
@@ -1823,7 +1823,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10004099183",
@@ -1845,7 +1845,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"cruise_control\", \"paddle_shifters\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"paddle_shifters\", \"push_button_start\", \"rear_ac\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10584478143",
@@ -1867,7 +1867,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"ambient_lighting\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10514178131",
@@ -1889,7 +1889,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[\"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"parking_sensors\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10084376161",
@@ -1911,7 +1911,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"cruise_control\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10012378143",
@@ -1955,7 +1955,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10080671168",
@@ -2021,7 +2021,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"parking_sensors\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10045879138",
@@ -2043,7 +2043,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"push_button_start\", \"rear_ac\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"push_button_start\", \"rear_ac\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-11612374198",
@@ -2065,7 +2065,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10017275164",
@@ -2087,7 +2087,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[\"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"push_button_start\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10008677188",
@@ -2109,7 +2109,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"parking_sensors\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"alloy_wheels\", \"parking_sensors\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10011073143",
@@ -2131,7 +2131,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-19758597101",
@@ -2153,7 +2153,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10506773165",
@@ -2351,7 +2351,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10074978105",
@@ -2461,7 +2461,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10003192180",
@@ -2483,7 +2483,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10055470124",
@@ -2505,7 +2505,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10003871144",
@@ -2527,7 +2527,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11220878123",
@@ -2549,7 +2549,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13697872149",
@@ -2571,7 +2571,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10050373125",
@@ -2593,7 +2593,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11009371169",
@@ -2615,7 +2615,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10018975142",
@@ -2659,7 +2659,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10057872136",
@@ -2703,7 +2703,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-19161672123",
@@ -2791,7 +2791,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13822873182",
@@ -2901,7 +2901,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10554274188",
@@ -2945,7 +2945,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13811290178",
@@ -2989,7 +2989,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15146578170",
@@ -3055,7 +3055,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-25251978150",
@@ -3077,7 +3077,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10585476146",
@@ -3099,7 +3099,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10053778133",
@@ -3121,7 +3121,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10522472188",
@@ -3143,7 +3143,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10500579140",
@@ -3165,7 +3165,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10040777120",
@@ -3187,7 +3187,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10592874153",
@@ -3363,7 +3363,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10037178104",
@@ -3429,7 +3429,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10074873135",
@@ -3473,7 +3473,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13844198119",
@@ -3495,7 +3495,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-19743191124",
@@ -3517,7 +3517,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10055174156",
@@ -3539,7 +3539,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10070479137",
@@ -3561,7 +3561,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13284079117",
@@ -3583,7 +3583,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10559494124",
@@ -3605,7 +3605,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10035175173",
@@ -3627,7 +3627,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11220293156",
@@ -3649,7 +3649,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10016193127",
@@ -3671,7 +3671,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15154473104",
@@ -3693,7 +3693,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10587673126",
@@ -3715,7 +3715,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10531975146",
@@ -3737,7 +3737,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11290976162",
@@ -3781,7 +3781,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10020963727",
@@ -4023,7 +4023,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10005579150",
@@ -4133,7 +4133,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[\"air_purifier\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
+    "features": "[\"air_purifier\", \"alloy_wheels\", \"ambient_lighting\", \"android_auto\", \"apple_carplay\", \"cruise_control\", \"paddle_shifters\", \"parking_sensors\", \"push_button_start\", \"rear_ac\", \"rear_camera\", \"smart_key\", \"steering_mounted_controls\"]"
   },
   {
     "car_id": "C24-10064673162",
@@ -4199,7 +4199,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11268893116",
@@ -4221,7 +4221,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10019195177",
@@ -4243,7 +4243,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10147579179",
@@ -4287,7 +4287,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11555472121",
@@ -4309,7 +4309,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11201373163",
@@ -4331,7 +4331,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10019172110",
@@ -4353,7 +4353,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10562972129",
@@ -4375,7 +4375,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10084277147",
@@ -4485,7 +4485,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10064572122",
@@ -4507,7 +4507,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10555160729",
@@ -4529,7 +4529,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10021264762",
@@ -4573,7 +4573,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13886472198",
@@ -4595,7 +4595,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15188273167",
@@ -4661,7 +4661,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15184172108",
@@ -4683,7 +4683,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10009573162",
@@ -4771,7 +4771,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10021270144",
@@ -4815,7 +4815,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11254579109",
@@ -4837,7 +4837,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10030473192",
@@ -4881,7 +4881,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10060376122",
@@ -4925,7 +4925,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10529970140",
@@ -4947,7 +4947,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10526095101",
@@ -4969,7 +4969,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10102671199",
@@ -5013,7 +5013,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10599077111",
@@ -5035,7 +5035,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10552498184",
@@ -5057,7 +5057,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11259870197",
@@ -5079,7 +5079,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10561595199",
@@ -5123,7 +5123,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-31539574191",
@@ -5145,7 +5145,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10059677175",
@@ -5211,7 +5211,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10051174103",
@@ -5233,7 +5233,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13380376119",
@@ -5277,7 +5277,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13316873182",
@@ -5343,7 +5343,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10031671189",
@@ -5475,7 +5475,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-12291371120",
@@ -5541,7 +5541,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10007299187",
@@ -5563,7 +5563,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10377094168",
@@ -5585,7 +5585,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10136375117",
@@ -5629,7 +5629,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10072778189",
@@ -5651,7 +5651,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10188275114",
@@ -5673,7 +5673,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10091393130",
@@ -5695,7 +5695,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-32894870179",
@@ -5717,7 +5717,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13387976186",
@@ -5739,7 +5739,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16399494115",
@@ -5761,7 +5761,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11598106715",
@@ -5783,7 +5783,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16348292161",
@@ -5805,7 +5805,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16320561730",
@@ -5827,7 +5827,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10218878137",
@@ -5849,7 +5849,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-46390475123",
@@ -5871,7 +5871,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10082173196",
@@ -5893,7 +5893,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-29834393108",
@@ -5915,7 +5915,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10164078177",
@@ -5959,7 +5959,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13861674176",
@@ -6003,7 +6003,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10018640743",
@@ -6025,7 +6025,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10098174149",
@@ -6047,7 +6047,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10051696136",
@@ -6091,7 +6091,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10155871134",
@@ -6113,7 +6113,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11054490187",
@@ -6135,7 +6135,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10134074182",
@@ -6157,7 +6157,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10159871168",
@@ -6179,7 +6179,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16368891139",
@@ -6597,7 +6597,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16383573197",
@@ -6619,7 +6619,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16334378146",
@@ -6641,7 +6641,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10148590127",
@@ -6663,7 +6663,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10010472109",
@@ -6685,7 +6685,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11603899142",
@@ -6707,7 +6707,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10079871124",
@@ -6729,7 +6729,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11561597110",
@@ -6751,7 +6751,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10590274137",
@@ -6773,7 +6773,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16390778148",
@@ -6817,7 +6817,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-41359574139",
@@ -7059,7 +7059,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-14742998108",
@@ -7081,7 +7081,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10138477102",
@@ -7103,7 +7103,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-24996907761",
@@ -7147,7 +7147,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10055775103",
@@ -7191,7 +7191,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13848778115",
@@ -7213,7 +7213,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10187772137",
@@ -7235,7 +7235,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10159573125",
@@ -7323,7 +7323,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-29600974164",
@@ -7367,7 +7367,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10041871108",
@@ -7543,7 +7543,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13882590123",
@@ -7565,7 +7565,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13226665760",
@@ -7587,7 +7587,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-41124570158",
@@ -7609,7 +7609,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13450494168",
@@ -7631,7 +7631,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13830772134",
@@ -7653,7 +7653,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10087590188",
@@ -7719,7 +7719,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11274879180",
@@ -7741,7 +7741,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15156597142",
@@ -7763,7 +7763,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13558195133",
@@ -7785,7 +7785,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13872379121",
@@ -7807,7 +7807,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13813878130",
@@ -7829,7 +7829,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15570372127",
@@ -7851,7 +7851,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13837197149",
@@ -7873,7 +7873,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15113776130",
@@ -7895,7 +7895,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13838978185",
@@ -7961,7 +7961,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15171690165",
@@ -8005,7 +8005,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11216862732",
@@ -8027,7 +8027,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11245772141",
@@ -8049,7 +8049,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10034699156",
@@ -8071,7 +8071,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10041695104",
@@ -8115,7 +8115,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10522975172",
@@ -8137,7 +8137,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-15181696161",
@@ -8159,7 +8159,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11299778141",
@@ -8225,7 +8225,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11230571135",
@@ -8247,7 +8247,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11065074124",
@@ -8291,7 +8291,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11249575142",
@@ -8313,7 +8313,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11258077108",
@@ -8665,7 +8665,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10012770138",
@@ -8775,7 +8775,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10593491160",
@@ -8797,7 +8797,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11218793126",
@@ -8863,7 +8863,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10017492120",
@@ -8885,7 +8885,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11286874160",
@@ -8907,7 +8907,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10588778125",
@@ -8995,7 +8995,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10080090147",
@@ -9039,7 +9039,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10044175176",
@@ -9061,7 +9061,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13858074121",
@@ -9215,7 +9215,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10047570147",
@@ -9237,7 +9237,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10512979146",
@@ -9259,7 +9259,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11269978150",
@@ -9325,7 +9325,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10536095159",
@@ -9347,7 +9347,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10071870146",
@@ -9369,7 +9369,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10082374142",
@@ -9391,7 +9391,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10022478102",
@@ -9413,7 +9413,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16324478193",
@@ -9435,7 +9435,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11246877178",
@@ -9479,7 +9479,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10561870163",
@@ -9501,7 +9501,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13393473113",
@@ -9523,7 +9523,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16343695199",
@@ -9545,7 +9545,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13390565784",
@@ -9589,7 +9589,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10008378155",
@@ -9611,7 +9611,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10028372146",
@@ -9655,7 +9655,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-16345275136",
@@ -9677,7 +9677,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-13312474151",
@@ -9699,7 +9699,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10193874150",
@@ -9721,7 +9721,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11074771130",
@@ -9765,7 +9765,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-46231275189",
@@ -9875,7 +9875,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10121073105",
@@ -9919,7 +9919,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10032472106",
@@ -9985,7 +9985,7 @@
     "scratches": 0,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10165675108",
@@ -10029,7 +10029,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-29586294175",
@@ -10073,7 +10073,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10115018192",
@@ -10117,7 +10117,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10077274163",
@@ -10161,7 +10161,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11056373129",
@@ -10183,7 +10183,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11001678125",
@@ -10249,7 +10249,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11006674127",
@@ -10315,7 +10315,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11062473133",
@@ -10425,7 +10425,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11040874144",
@@ -10469,7 +10469,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11001876176",
@@ -10491,7 +10491,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10120979154",
@@ -10711,7 +10711,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11015974126",
@@ -10755,7 +10755,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10141371127",
@@ -10777,7 +10777,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "Moderate",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10185070176",
@@ -10887,7 +10887,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10154371134",
@@ -10909,7 +10909,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "Niche",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10032175155",
@@ -10953,7 +10953,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10110274128",
@@ -11173,7 +11173,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-10009598131",
@@ -11195,7 +11195,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11073677130",
@@ -11261,7 +11261,7 @@
     "scratches": 1,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11090475165",
@@ -11327,7 +11327,7 @@
     "scratches": 2,
     "non_accidental_cert": 1,
     "liquidity_tier": "High",
-    "features": "[]"
+    "features": "[\"alloy_wheels\"]"
   },
   {
     "car_id": "C24-11007460760",

@@ -47,6 +47,7 @@ ALL_KNOWN_CITIES = sorted(
 
 # Feature detection regex patterns
 FEATURE_PATTERNS = {
+    "alloy_wheels": [r"\balloy(?:[\s-]+(?:wheels?|rims?)|s)\b"],
     "push_button_start": [
         r"\bpush\s*(?:button)?\s*start\b",
         r"\bbutton\s*start\b",

@@ -22,6 +22,13 @@ def test_feature_text_without_listing_specs_is_ignored():
     assert extract_listing_features("<p>Shop cars with paddle shifters</p>") is None
 
 
+def test_alloy_wheels_require_both_axles():
+    front = ("RimTypeFrontWheels", "Alloy")
+    assert equipment_tags([front, ("RimTypeRearWheels", "Alloy")]) == ["alloy_wheels"]
+    assert equipment_tags([front, ("RimTypeRearWheels", "Steel")]) == []
+    assert equipment_tags([front]) == []
+
+
 def test_camera_and_connectivity_specs_are_distinct():
     assert equipment_tags([
         ("AndroidAuto", True),

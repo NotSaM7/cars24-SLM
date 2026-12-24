@@ -34,6 +34,7 @@ DEFAULT_DB_PATH = os.path.join(
 )
 
 FEATURE_DISPLAY_NAMES: Dict[str, str] = {
+    "alloy_wheels": "Alloy Wheels",
     "push_button_start": "Push-Button Start",
     "smart_key": "Smart Key",
     "rear_camera": "Rear Camera",
