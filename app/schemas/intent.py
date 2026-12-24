@@ -119,12 +119,3 @@ class UserCarIntent(BaseModel):
             v_clean = v.strip().title()
             return v_clean
         return v
-
-
-class UserIntentRequest(BaseModel):
-    """API request payload to extract intent from natural language query."""
-    query: str = Field(..., description="Unstructured user query string.")
-    force_mock: bool = Field(
-        default=False,
-        description="If True, bypasses LLM API and uses local rule-based extractor."
-    )

@@ -9,14 +9,14 @@ Exposes:
 
 import os
 import sqlite3
-from typing import Dict, Any, Optional
+from typing import Dict, Any
 from fastapi import FastAPI, HTTPException, Request, status
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
-from app.schemas.intent import UserCarIntent, UserIntentRequest
+from app.schemas.intent import UserCarIntent
 from app.schemas.response import SearchResponse
 from app.services.search import load_catalog, search_by_query, DEFAULT_DB_PATH
 from app.services.extractor import InvalidSearchQuery, extract_intent
@@ -121,6 +121,16 @@ def health_check() -> HealthResponse:
     )
 
 
+def _clean_query(request: SearchQueryRequest) -> str:
+    clean_query = request.query.strip() if request.query else ""
+    if not clean_query:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Query string cannot be empty."
+        )
+    return clean_query
+
+
 @app.post(
     "/api/v1/search",
     response_model=SearchResponse,
@@ -133,13 +143,7 @@ def search_cars(request: SearchQueryRequest) -> SearchResponse:
     Parses unstructured user input into structured intent, applies Delhi-NCR NGT statutory rules,
     enriches with compound resale depreciation & 140-point inspection summaries, and returns ranked cars.
     """
-    clean_query = request.query.strip() if request.query else ""
-    if not clean_query:
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="Query string cannot be empty."
-        )
-
+    clean_query = _clean_query(request)
     try:
         response = search_by_query(
             query=clean_query,
@@ -165,13 +169,7 @@ def search_cars(request: SearchQueryRequest) -> SearchResponse:
 )
 def extract_car_intent(request: SearchQueryRequest) -> UserCarIntent:
     """Utility endpoint to extract structured intent from unstructured natural language query without querying inventory."""
-    clean_query = request.query.strip() if request.query else ""
-    if not clean_query:
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="Query string cannot be empty."
-        )
-
+    clean_query = _clean_query(request)
     try:
         return extract_intent(
             query=clean_query, force_mock=request.force_mock, catalog=load_catalog()
